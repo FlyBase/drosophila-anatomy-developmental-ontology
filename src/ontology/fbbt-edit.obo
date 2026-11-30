@@ -71722,16 +71722,25 @@ property_value: http://purl.org/dc/terms/date "2018-09-20T12:00:00Z" xsd:dateTim
 [Term]
 id: FBbt:00047654
 name: descending neuron of the posterior brain DNp21
-def: "Descending neuron belonging to the DNp group, having a cell body on the posterior surface of the brain. This neuron crosses the midline and descends on the contralateral side of the cervical connective. It has neurites in the inferior posterior slope, superior posterior slope, gnathal ganglion and intermediate tectulum. It fasciculates with the median tract of the dorsal cervical fascicle in the ventral nerve cord. There is one of these cells per hemisphere." [FlyBase:FBrf0239335]
+def: "Descending neuron belonging to the DNp group, having a cell body on the posterior surface of the brain, posterior-dorsal to the inferior posterior slope (Namiki et al., 2018; Schlegel et al., 2024; Dorkenwald et al., 2024). This neuron crosses the midline and descends on the contralateral side of the cervical connective (Namiki et al., 2018). It has neurites in the inferior posterior slope, superior posterior slope, gnathal ganglion and intermediate tectulum (Namiki et al., 2018). It fasciculates with the median tract of the dorsal cervical fascicle in the ventral nerve cord (Namiki et al., 2018). It is a putative embryonic-born neuron (Schlegel et al., 2024; Dorkenwald et al., 2024). It has postsynapses in the ipsilateral inferior posterior slope and the ipsilateral superior posterior slope (Schlegel et al., 2024; Dorkenwald et al., 2024). It has presynapses in the gnathal ganglia (Schlegel et al., 2024; Dorkenwald et al., 2024). Its predicted neurotransmitter is acetylcholine (Eckstein et al., 2024). There is one of these cells per hemisphere (Namiki et al., 2018)." [doi:10.1016/j.cell.2026.08.015, FlyBase:FBrf0239335, FlyBase:FBrf0259490, FlyBase:FBrf0260535, FlyBase:FBrf0260546]
+comment: Hemibrain type PS236 (Scheffer et al., 2020), formerly a separate term (FBbt:20001991) defined using FlyWire data (Schlegel et al., 2024; Dorkenwald et al., 2024), was matched to this type in the male CNS (Berg et al., 2026) and FlyWire (Schlegel et al., 2024) connectomes.
+synonym: "adult posterior slope neuron 236" EXACT []
 synonym: "DNp40" EXACT [FlyBase:FBrf0262850]
 synonym: "DNxn036" EXACT [FlyBase:FBrf0262850]
+synonym: "PS236" EXACT [FlyBase:FBrf0246888]
+is_a: FBbt:00047097 ! primary neuron
 is_a: FBbt:00047517 ! descending neuron of the posterior brain
 relationship: RO:0000053 PATO:0000618 ! has characteristic bilateral
+relationship: RO:0002100 FBbt:00048404 ! has soma location cell body rind of adult inferior posterior slope
 relationship: RO:0002101 FBbt:00053282 ! fasciculates with adult median tract of dorsal cervical fasciculus
+relationship: RO:0002215 GO:0014055 ! capable of acetylcholine secretion, neurotransmission
 relationship: RO:0013001 FBbt:00014013 ! has synaptic IO in region adult gnathal ganglion
 relationship: RO:0013001 FBbt:00045040 ! has synaptic IO in region superior posterior slope
 relationship: RO:0013001 FBbt:00045046 ! has synaptic IO in region inferior posterior slope
 relationship: RO:0013001 FBbt:00047519 ! has synaptic IO in region intermediate tectulum
+relationship: RO:0013002 FBbt:00045040 ! receives synaptic input in region superior posterior slope
+relationship: RO:0013002 FBbt:00045046 ! receives synaptic input in region inferior posterior slope
+relationship: RO:0013003 FBbt:00014013 ! sends synaptic output to region adult gnathal ganglion
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2018-09-20T12:00:00Z" xsd:dateTime
 
@@ -178498,6 +178507,16 @@ relationship: RO:0013003 FBbt:00110173 ! sends synaptic output to region adult a
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2020-07-30T12:00:00Z" xsd:dateTime
 property_value: IAO:0000233 "https://github.com/FlyBase/drosophila-anatomy-developmental-ontology/issues/2233" xsd:anyURI
+
+[Term]
+id: FBbt:20001991
+name: obsolete adult posterior slope neuron 236
+def: "Adult descending neuron of the PS236 group, with its soma in the brain, posterior-dorsal to the inferior posterior slope (Schlegel et al., 2024; Dorkenwald et al., 2024). It is a putative embryonic-born neuron (Schlegel et al., 2024; Dorkenwald et al., 2024). It has postsynapses in the ipsilateral inferior posterior slope and the ipsilateral superior posterior slope (Schlegel et al., 2024; Dorkenwald et al., 2024). It has presynapses in the gnathal ganglia (Schlegel et al., 2024; Dorkenwald et al., 2024). Its predicted neurotransmitter is acetylcholine (Eckstein et al., 2024). There are approximately 2 of these cells per organism (Schlegel et al., 2024; Dorkenwald et al., 2024)." [FlyBase:FBrf0246888, FlyBase:FBrf0259490, FlyBase:FBrf0260535, FlyBase:FBrf0260546]
+comment: Uncharacterized putative cell type based on Hemibrain data (Scheffer et al., 2020) and updated using FlyWire (FAFB) data (Dorkenwald et al., 2024; Schlegel et al., 2024). Soma locations are based on the closest annotated neuropil region. Pre- or post-synapse locations are the fewest regions that collectively contain at least 80 percent of all pre- or post-synapses of these neurons in FlyWire. Neurotransmitter predictions are from Eckstein et al. (2024). Other annotations are based on annotations in FlyWire and are available in the supplemental material of Schlegel et al. (2024). Obsoleted: the same cell type as descending neuron of the posterior brain DNp21 (FBbt:00047654), matched in the male CNS (Berg et al., 2026) and FlyWire (Schlegel et al., 2024) connectomes.
+property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
+property_value: http://purl.org/dc/terms/date "2020-07-30T12:00:00Z" xsd:dateTime
+is_obsolete: true
+replaced_by: FBbt:00047654
 
 [Term]
 id: FBbt:20002030
