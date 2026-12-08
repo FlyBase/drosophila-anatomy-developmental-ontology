@@ -85006,11 +85006,14 @@ property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002
 property_value: http://purl.org/dc/terms/date "2020-02-20T12:00:00Z" xsd:dateTime
 
 [Term]
-id: FBbt:00048915 ! lineage 20 secondary neuron
+id: FBbt:00048915
+name: obsolete lineage 20 secondary neuron
 def: "Any neuron that develops from neuroblast NB5-7 during the postembryonic phase of neurogenesis. A much larger number of the A hemilineage neurons survive, compared to the B hemilineage (Lacin et al., 2019). Neurons of each hemilineage signal via different neurotransmitters (Lacin et al., 2019)." [FlyBase:FBrf0231327, FlyBase:FBrf0242251]
-comment: Lacin et al. (2019) cite Lacin and Truman (2016) to say that NBs 5-4 and 5-7 make lineages 20 and 22, respectively, but this is the wrong way round according to the latter.
+comment: Lacin et al. (2019) cite Lacin and Truman (2016) to say that NBs 5-4 and 5-7 make lineages 20 and 22, respectively, but this is the wrong way round according to the latter. Obsoleted and merged into NB5-7 lineage neuron, as NB5-7 does not produce any progeny during the embryonic stage (Lacin and Truman, 2016), so all of its neurons are secondary neurons.
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2020-02-20T12:00:00Z" xsd:dateTime
+is_obsolete: true
+replaced_by: FBbt:00048941
 
 [Term]
 id: FBbt:00048916 ! lineage 12 secondary neuron
@@ -85166,7 +85169,8 @@ property_value: http://purl.org/dc/terms/date "2020-02-20T12:00:00Z" xsd:dateTim
 
 [Term]
 id: FBbt:00048941 ! NB5-7 lineage neuron
-def: "Any neuron that develops from neuroblast NB5-7 at any stage of life." [FlyBase:FBrf0231327]
+def: "Any neuron that develops from neuroblast NB5-7. These are all secondary neurons, as NB5-7 does not produce any progeny during the embryonic stage (Lacin and Truman, 2016). A much larger number of the A hemilineage neurons survive, compared to the B hemilineage (Lacin et al., 2019). Neurons of each hemilineage signal via different neurotransmitters (Lacin et al., 2019)." [FlyBase:FBrf0231327, FlyBase:FBrf0242251]
+comment: Lacin et al. (2019) cite Lacin and Truman (2016) to say that NBs 5-4 and 5-7 make lineages 20 and 22, respectively, but this is the wrong way round according to the latter.
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2020-02-20T12:00:00Z" xsd:dateTime
 
@@ -129960,112 +129964,112 @@ property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002
 property_value: http://purl.org/dc/terms/date "2026-12-03T12:00:00Z" xsd:dateTime
 
 [Term]
-id: FBbt:00053735
+id: FBbt:00053735 ! MNB Notch ON hemilineage primary neuron
 def: "Any primary neuron that belongs to the Notch ON hemilineage of neuroblast MNB (Marin et al., 2024; Cachero et al., 2026)." [doi:10.1038/s41586-026-10797-w, doi:10.7554/eLife.97766.1]
 comment: Primary neurons in the adult VNC connectome (MANC) were assigned to this hemilineage on the basis of their soma tract and morphology (Marin et al., 2024). Cachero et al. (2026) annotated cells of this hemilineage among primary neurons in single-nucleus RNA-seq data from the developing VNC, using a classifier trained on secondary neurons.
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2026-12-08T17:48:08Z" xsd:dateTime
 
 [Term]
-id: FBbt:00053736
+id: FBbt:00053736 ! MNB Notch OFF hemilineage primary neuron
 def: "Any primary neuron that belongs to the Notch OFF hemilineage of neuroblast MNB (Marin et al., 2024). These neurons are octopaminergic (Pop et al., 2020)." [doi:10.7554/eLife.97766.1, FlyBase:FBrf0246832]
 comment: Primary neurons in the adult VNC connectome (MANC) were assigned to this hemilineage on the basis of their soma tract and morphology (Marin et al., 2024).
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2026-12-08T17:48:08Z" xsd:dateTime
 
 [Term]
-id: FBbt:00053737
+id: FBbt:00053737 ! NB3-1 Notch ON hemilineage primary neuron
 def: "Any primary neuron that belongs to the Notch ON hemilineage of neuroblast NB3-1 (Marin et al., 2024)." [doi:10.7554/eLife.97766.1]
 comment: Primary neurons in the adult VNC connectome (MANC) were assigned to this hemilineage on the basis of their soma tract and morphology (Marin et al., 2024).
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2026-12-08T17:48:08Z" xsd:dateTime
 
 [Term]
-id: FBbt:00053738
+id: FBbt:00053738 ! NB3-1 Notch OFF hemilineage primary neuron
 def: "Any primary neuron that belongs to the Notch OFF hemilineage of neuroblast NB3-1 (Marin et al., 2024; Cachero et al., 2026)." [doi:10.1038/s41586-026-10797-w, doi:10.7554/eLife.97766.1]
 comment: Primary neurons in the adult VNC connectome (MANC) were assigned to this hemilineage on the basis of their soma tract and morphology (Marin et al., 2024). Cachero et al. (2026) annotated cells of this hemilineage among primary neurons in single-nucleus RNA-seq data from the developing VNC, using a classifier trained on secondary neurons.
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2026-12-08T17:48:08Z" xsd:dateTime
 
 [Term]
-id: FBbt:00053739
+id: FBbt:00053739 ! NB3-3 Notch ON hemilineage primary neuron
 def: "Any primary neuron that belongs to the Notch ON hemilineage of neuroblast NB3-3 (Marin et al., 2024; Cachero et al., 2026)." [doi:10.1038/s41586-026-10797-w, doi:10.7554/eLife.97766.1]
 comment: Primary neurons in the adult VNC connectome (MANC) were assigned to this hemilineage on the basis of their soma tract and morphology (Marin et al., 2024). Cachero et al. (2026) annotated cells of this hemilineage among primary neurons in single-nucleus RNA-seq data from the developing VNC, using a classifier trained on secondary neurons. Mark et al. (2021) found that all embryonic neuronal progeny of NB3-3 in abdominal segment A1 belong to the Notch OFF hemilineage, so these neurons may be restricted to thoracic segments.
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2026-12-08T17:48:08Z" xsd:dateTime
 
 [Term]
-id: FBbt:00053740
+id: FBbt:00053740 ! NB3-3 Notch OFF hemilineage primary neuron
 def: "Any primary neuron that belongs to the Notch OFF hemilineage of neuroblast NB3-3 (Marin et al., 2024; Cachero et al., 2026). In abdominal segment A1, all embryonic neuronal progeny of NB3-3 belong to this hemilineage (Mark et al., 2021)." [doi:10.1038/s41586-026-10797-w, doi:10.7554/eLife.97766.1, FlyBase:FBrf0249021]
 comment: Primary neurons in the adult VNC connectome (MANC) were assigned to this hemilineage on the basis of their soma tract and morphology (Marin et al., 2024). Cachero et al. (2026) annotated cells of this hemilineage among primary neurons in single-nucleus RNA-seq data from the developing VNC, using a classifier trained on secondary neurons.
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2026-12-08T17:48:08Z" xsd:dateTime
 
 [Term]
-id: FBbt:00053741
+id: FBbt:00053741 ! NB3-5 Notch ON hemilineage primary neuron
 def: "Any primary neuron that belongs to the Notch ON hemilineage of neuroblast NB3-5 (Marin et al., 2024; Cachero et al., 2026)." [doi:10.1038/s41586-026-10797-w, doi:10.7554/eLife.97766.1]
 comment: Primary neurons in the adult VNC connectome (MANC) were assigned to this hemilineage on the basis of their soma tract and morphology (Marin et al., 2024). Cachero et al. (2026) annotated cells of this hemilineage among primary neurons in single-nucleus RNA-seq data from the developing VNC, using a classifier trained on secondary neurons.
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2026-12-08T17:48:08Z" xsd:dateTime
 
 [Term]
-id: FBbt:00053742
+id: FBbt:00053742 ! NB3-5 Notch OFF hemilineage primary neuron
 def: "Any primary neuron that belongs to the Notch OFF hemilineage of neuroblast NB3-5 (Marin et al., 2024; Cachero et al., 2026)." [doi:10.1038/s41586-026-10797-w, doi:10.7554/eLife.97766.1]
 comment: Primary neurons in the adult VNC connectome (MANC) were assigned to this hemilineage on the basis of their soma tract and morphology (Marin et al., 2024). Cachero et al. (2026) annotated cells of this hemilineage among primary neurons in single-nucleus RNA-seq data from the developing VNC, using a classifier trained on secondary neurons.
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2026-12-08T17:48:08Z" xsd:dateTime
 
 [Term]
-id: FBbt:00053743
+id: FBbt:00053743 ! NB7-2 Notch ON hemilineage primary neuron
 def: "Any primary neuron that belongs to the Notch ON hemilineage of neuroblast NB7-2 (Marin et al., 2024; Cachero et al., 2026)." [doi:10.1038/s41586-026-10797-w, doi:10.7554/eLife.97766.1]
 comment: Primary neurons in the adult VNC connectome (MANC) were assigned to this hemilineage on the basis of their soma tract and morphology (Marin et al., 2024). Cachero et al. (2026) annotated cells of this hemilineage among primary neurons in single-nucleus RNA-seq data from the developing VNC, using a classifier trained on secondary neurons.
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2026-12-08T17:48:08Z" xsd:dateTime
 
 [Term]
-id: FBbt:00053744
+id: FBbt:00053744 ! NB7-2 Notch OFF hemilineage primary neuron
 def: "Any primary neuron that belongs to the Notch OFF hemilineage of neuroblast NB7-2 (Marin et al., 2024; Cachero et al., 2026)." [doi:10.1038/s41586-026-10797-w, doi:10.7554/eLife.97766.1]
 comment: Primary neurons in the adult VNC connectome (MANC) were assigned to this hemilineage on the basis of their soma tract and morphology (Marin et al., 2024). Cachero et al. (2026) annotated cells of this hemilineage among primary neurons in single-nucleus RNA-seq data from the developing VNC, using a classifier trained on secondary neurons.
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2026-12-08T17:48:08Z" xsd:dateTime
 
 [Term]
-id: FBbt:00053745
+id: FBbt:00053745 ! NB6-1 Notch ON hemilineage primary neuron
 def: "Any primary neuron that belongs to the Notch ON hemilineage of neuroblast NB6-1 (Marin et al., 2024; Cachero et al., 2026)." [doi:10.1038/s41586-026-10797-w, doi:10.7554/eLife.97766.1]
 comment: Primary neurons in the adult VNC connectome (MANC) were assigned to this hemilineage on the basis of their soma tract and morphology (Marin et al., 2024). Cachero et al. (2026) annotated cells of this hemilineage among primary neurons in single-nucleus RNA-seq data from the developing VNC, using a classifier trained on secondary neurons.
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2026-12-08T17:48:08Z" xsd:dateTime
 
 [Term]
-id: FBbt:00053746
+id: FBbt:00053746 ! NB6-1 Notch OFF hemilineage primary neuron
 def: "Any primary neuron that belongs to the Notch OFF hemilineage of neuroblast NB6-1 (Marin et al., 2024; Cachero et al., 2026). A subset of these neurons expresses Fer3 (Drake et al., 2025)." [doi:10.1038/s41586-026-10797-w, doi:10.1242/dev.205118, doi:10.7554/eLife.97766.1]
 comment: Primary neurons in the adult VNC connectome (MANC) were assigned to this hemilineage on the basis of their soma tract and morphology (Marin et al., 2024). Cachero et al. (2026) annotated cells of this hemilineage among primary neurons in single-nucleus RNA-seq data from the developing VNC, using a classifier trained on secondary neurons.
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2026-12-08T17:48:08Z" xsd:dateTime
 
 [Term]
-id: FBbt:00053747
+id: FBbt:00053747 ! NB4-2 Notch ON hemilineage primary neuron
 def: "Any primary neuron that belongs to the Notch ON hemilineage of neuroblast NB4-2 (Marin et al., 2024; Cachero et al., 2026)." [doi:10.1038/s41586-026-10797-w, doi:10.7554/eLife.97766.1]
 comment: Primary neurons in the adult VNC connectome (MANC) were assigned to this hemilineage on the basis of their soma tract and morphology (Marin et al., 2024). Cachero et al. (2026) annotated cells of this hemilineage among primary neurons in single-nucleus RNA-seq data from the developing VNC, using a classifier trained on secondary neurons.
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2026-12-08T17:48:08Z" xsd:dateTime
 
 [Term]
-id: FBbt:00053748
+id: FBbt:00053748 ! NB4-2 Notch OFF hemilineage primary neuron
 def: "Any primary neuron that belongs to the Notch OFF hemilineage of neuroblast NB4-2 (Marin et al., 2024; Cachero et al., 2026)." [doi:10.1038/s41586-026-10797-w, doi:10.7554/eLife.97766.1]
 comment: Primary neurons in the adult VNC connectome (MANC) were assigned to this hemilineage on the basis of their soma tract and morphology (Marin et al., 2024). Cachero et al. (2026) annotated cells of this hemilineage among primary neurons in single-nucleus RNA-seq data from the developing VNC, using a classifier trained on secondary neurons.
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2026-12-08T17:48:08Z" xsd:dateTime
 
 [Term]
-id: FBbt:00053749
+id: FBbt:00053749 ! NB6-2 Notch ON hemilineage primary neuron
 def: "Any primary neuron that belongs to the Notch ON hemilineage of neuroblast NB6-2 (Marin et al., 2024; Cachero et al., 2026)." [doi:10.1038/s41586-026-10797-w, doi:10.7554/eLife.97766.1]
 comment: Primary neurons in the adult VNC connectome (MANC) were assigned to this hemilineage on the basis of their soma tract and morphology (Marin et al., 2024). Cachero et al. (2026) annotated cells of this hemilineage among primary neurons in single-nucleus RNA-seq data from the developing VNC, using a classifier trained on secondary neurons.
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2026-12-08T17:48:08Z" xsd:dateTime
 
 [Term]
-id: FBbt:00053750
+id: FBbt:00053750 ! NB6-2 Notch OFF hemilineage primary neuron
 def: "Any primary neuron that belongs to the Notch OFF hemilineage of neuroblast NB6-2 (Marin et al., 2024; Cachero et al., 2026)." [doi:10.1038/s41586-026-10797-w, doi:10.7554/eLife.97766.1]
 comment: Primary neurons in the adult VNC connectome (MANC) were assigned to this hemilineage on the basis of their soma tract and morphology (Marin et al., 2024). Cachero et al. (2026) annotated cells of this hemilineage among primary neurons in single-nucleus RNA-seq data from the developing VNC, using a classifier trained on secondary neurons.
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
