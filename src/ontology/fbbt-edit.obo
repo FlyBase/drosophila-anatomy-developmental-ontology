@@ -56250,6 +56250,7 @@ name: primary pigment cell precursor
 def: "Precursor of the primary pigment cells of the retina. From 10 hours after puparium formation, these cells are part of an unstructured pool of undifferentiated cells surrounding each developing ommatidial core. Around 20-23 hours APF, the primary pigment cell precursors leave this pool and become part of the ommatidia." [FlyBase:FBrf0103328]
 comment: DISAMBIGUATION: The term interommatidial precursor cell is sometimes used to refer to precursors of primary pigment cells as well as secondary and tertiary pigment cells (e.g. Larson et al., 2008), even though primary pigment cells are not interommatidial cells. This is not the case here.
 is_a: FBbt:00007008 ! somatic precursor cell
+relationship: RO:0002202 FBbt:00053751 ! develops from eye disc morphogenetic furrow cell
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-7073-9172
 property_value: http://purl.org/dc/terms/date "2009-10-02T10:49:52Z" xsd:dateTime
 
@@ -76059,6 +76060,7 @@ synonym: "developing photoreceptor" EXACT [FlyBase:FBrf0064798]
 synonym: "future photoreceptor" EXACT [FlyBase:FBrf0064798]
 synonym: "immature eye photoreceptor" EXACT []
 relationship: BFO:0000050 FBbt:00001770 ! part of ommatidial precursor cluster
+relationship: RO:0002202 FBbt:00053751 ! develops from eye disc morphogenetic furrow cell
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2018-12-07T15:22:38Z" xsd:dateTime
 
@@ -76066,6 +76068,7 @@ property_value: http://purl.org/dc/terms/date "2018-12-07T15:22:38Z" xsd:dateTim
 id: FBbt:00048003
 name: photoreceptor R1 precursor cell
 def: "Immature neuron of the eye disc that will develop into a photoreceptor cell R1 of the adult eye. It forms during the second mitotic wave and joins the precursor cells of the five-cell ommatidial precursor cluster to form the eight-cell ommatidial precursor cluster." [FlyBase:FBrf0064798, FlyBase:FBrf0222590]
+relationship: RO:0002202 FBbt:00053751 ! develops from eye disc morphogenetic furrow cell
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2018-12-07T15:30:15Z" xsd:dateTime
 
@@ -130099,7 +130102,8 @@ synonym: "pre-proneural cell" EXACT [FlyBase:FBrf0111888]
 is_a: FBbt:00058170 ! epithelial cell of eye-antennal disc
 is_a: FBbt:00059300 ! eye disc visual progenitor cell
 relationship: BFO:0000050 FBbt:00007142 ! part of eye disc anterior to the morphogenetic furrow
-relationship: RO:0002292 http://flybase.org/reports/FBgn0001168 ! expresses
+relationship: RO:0002203 FBbt:00053751 ! develops into eye disc morphogenetic furrow cell
+relationship: RO:0002292 http://flybase.org/reports/FBgn0001168 ! expresses hry
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2026-12-09T12:58:09Z" xsd:dateTime
 property_value: IAO:0000233 "https://github.com/FlyBase/drosophila-anatomy-developmental-ontology/issues/2265" xsd:anyURI
@@ -130121,8 +130125,8 @@ name: eye-antennal border cell
 def: "Epithelial cell of the eye-antennal disc at the border between the eye and antennal fields that will form head cuticle rather than retina. These cells express the LIM-homeodomain proteins Arrowhead and Lim1 (Roignant et al., 2010)." [FlyBase:FBrf0209594]
 comment: Ariss et al. (2018) identified these cells in single-cell RNA-seq data from the third instar eye disc by Lim1 and cut expression. Roignant et al. (2010) describe the ventral part of this border.
 is_a: FBbt:00058170 ! epithelial cell of eye-antennal disc
-relationship: RO:0002292 http://flybase.org/reports/FBgn0013751 ! expresses
-relationship: RO:0002292 http://flybase.org/reports/FBgn0026411 ! expresses
+relationship: RO:0002292 http://flybase.org/reports/FBgn0013751 ! expresses Awh
+relationship: RO:0002292 http://flybase.org/reports/FBgn0026411 ! expresses Lim1
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2026-12-09T12:58:09Z" xsd:dateTime
 property_value: IAO:0000233 "https://github.com/FlyBase/drosophila-anatomy-developmental-ontology/issues/2265" xsd:anyURI
