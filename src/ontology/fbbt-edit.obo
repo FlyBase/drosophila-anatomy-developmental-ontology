@@ -130132,6 +130132,27 @@ property_value: http://purl.org/dc/terms/date "2026-12-09T12:58:09Z" xsd:dateTim
 property_value: IAO:0000233 "https://github.com/FlyBase/drosophila-anatomy-developmental-ontology/issues/2265" xsd:anyURI
 
 [Term]
+id: FBbt:00053755
+name: adult anterior ventrolateral protocerebrum neuron 710m
+def: "Adult central brain intrinsic neuron of the AVLP710m group (Berg et al., 2026). It receives input in the ipsilateral anterior ventrolateral protocerebrum, inferior clamp, superior clamp, superior intermediate protocerebrum and posterior ventrolateral protocerebrum (Berg et al., 2026). It sends output to the ipsilateral vest and the gnathal ganglion (Berg et al., 2026). There is one of these cells per hemisphere (Berg et al., 2026) and it is GABAergic (Cao and Anderson, 2026). It is required for the turning and charging actions of the male threat display and acts antagonistically to AVLP491 in the control of locomotion (Cao and Anderson, 2026)." [doi:10.1016/j.cell.2026.08.015, FlyBase:FBrf0266774]
+comment: This cell has only been identified in males, where it is annotated as male-specific in the male CNS connectome (Berg et al., 2026), but male-specificity has not been experimentally confirmed. Pre- and post-synapse locations are the regions containing the highest proportions of synapses in both cells of this type; presynapses are more widely distributed than postsynapses, with the vest and gnathal ganglion together accounting for around 40 percent. The male CNS connectome predicts over 1000 synapses from adult clamp neuron 062 (AIP) to this cell, but no calcium response to AIP activation was detected, so this connection is not asserted (Cao and Anderson, 2026).
+is_a: FBbt:00059245 ! adult central brain intrinsic neuron
+relationship: RO:0000053 PATO:0000618 ! has characteristic bilateral
+relationship: RO:0002100 FBbt:00111153 ! has soma location adult posterior brain cell body rind
+relationship: RO:0002215 GO:0061534 ! capable of gamma-aminobutyric acid secretion, neurotransmission
+relationship: RO:0002216 GO:0002118 ! capable of part of aggressive behavior
+relationship: RO:0013002 FBbt:00040042 ! receives synaptic input in region posterior ventrolateral protocerebrum
+relationship: RO:0013002 FBbt:00040043 ! receives synaptic input in region anterior ventrolateral protocerebrum
+relationship: RO:0013002 FBbt:00040048 ! receives synaptic input in region superior clamp
+relationship: RO:0013002 FBbt:00040049 ! receives synaptic input in region inferior clamp
+relationship: RO:0013002 FBbt:00045032 ! receives synaptic input in region superior intermediate protocerebrum
+relationship: RO:0013003 FBbt:00014013 ! sends synaptic output to region adult gnathal ganglion
+relationship: RO:0013003 FBbt:00040041 ! sends synaptic output to region vest
+property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
+property_value: http://purl.org/dc/terms/date "2026-12-10T12:00:00Z" xsd:dateTime
+property_value: IAO:0000233 "https://github.com/FlyBase/drosophila-anatomy-developmental-ontology/issues/2267" xsd:anyURI
+
+[Term]
 id: FBbt:00057000
 name: early-mid elongation-stage spermatid
 def: "An elongating spermatid, 200-500 micrometers in length and in which nuclear shaping has begun. The two parts of the mitochondrial derivative become unequal in size." [FlyBase:FBrf0064778]
