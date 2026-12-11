@@ -177014,6 +177014,26 @@ property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002
 property_value: http://purl.org/dc/terms/date "2020-07-30T12:00:00Z" xsd:dateTime
 
 [Term]
+id: FBbt:20000600
+name: adult anterior ventrolateral protocerebrum neuron 491
+def: "Adult brain-intrinsic neuron of the AVLP491 group, with its soma in the brain, posterior to the posterior lateral protocerebrum (Schlegel et al., 2024; Dorkenwald et al., 2024). It is a putative embryonic-born neuron (Schlegel et al., 2024; Dorkenwald et al., 2024). It has postsynapses in the ipsilateral anterior ventrolateral protocerebrum, the ipsilateral superior intermediate protocerebrum, the ipsilateral inferior clamp, the ipsilateral posterior ventrolateral protocerebrum, the gnathal ganglia and the ipsilateral gorget (Schlegel et al., 2024; Dorkenwald et al., 2024). It has presynapses in the gnathal ganglia (Schlegel et al., 2024; Dorkenwald et al., 2024). Its predicted neurotransmitter is acetylcholine (Eckstein et al., 2024). There are approximately 2 of these cells per organism (Schlegel et al., 2024; Dorkenwald et al., 2024)." [FlyBase:FBrf0246888, FlyBase:FBrf0259490, FlyBase:FBrf0260535, FlyBase:FBrf0260546]
+comment: Cell type based on Hemibrain data (Scheffer et al., 2020) and updated using FlyWire (FAFB) data (Dorkenwald et al., 2024; Schlegel et al., 2024). Soma locations are based on the closest annotated neuropil region. Pre- or post-synapse locations are the fewest regions that collectively contain at least 80 percent of all pre- or post-synapses of these neurons in FlyWire. Neurotransmitter predictions are from Eckstein et al. (2024). Other annotations are based on annotations in FlyWire and are available in the supplemental material of Schlegel et al. (2024).
+is_a: FBbt:00047097 ! primary neuron
+is_a: FBbt:00052046 ! adult interneuron
+relationship: RO:0002100 FBbt:00100203 ! has soma location cell body rind of adult posterior lateral protocerebrum
+relationship: RO:0002215 GO:0014055 ! capable of acetylcholine secretion, neurotransmission
+relationship: RO:0013002 FBbt:00014013 ! receives synaptic input in region adult gnathal ganglion
+relationship: RO:0013002 FBbt:00040039 ! receives synaptic input in region gorget
+relationship: RO:0013002 FBbt:00040042 ! receives synaptic input in region posterior ventrolateral protocerebrum
+relationship: RO:0013002 FBbt:00040043 ! receives synaptic input in region anterior ventrolateral protocerebrum
+relationship: RO:0013002 FBbt:00040049 ! receives synaptic input in region inferior clamp
+relationship: RO:0013002 FBbt:00045032 ! receives synaptic input in region superior intermediate protocerebrum
+relationship: RO:0013003 FBbt:00014013 ! sends synaptic output to region adult gnathal ganglion
+property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
+property_value: http://purl.org/dc/terms/date "2020-07-30T12:00:00Z" xsd:dateTime
+property_value: IAO:0000233 "https://github.com/FlyBase/drosophila-anatomy-developmental-ontology/issues/2267" xsd:anyURI
+
+[Term]
 id: FBbt:20000608
 name: adult descending neuron of the posterior brain DNp66
 def: "Adult descending neuron of the DNp66 group, with its soma in the posterior brain, lateral to the inferior posterior slope (Schlegel et al., 2024; Dorkenwald et al., 2024; Berg et al., 2026). It belongs to the VLPl&p2 posterior hemilineage (Berg et al., 2026; Bates et al., 2026). It receives input in the ipsilateral superior lateral protocerebrum, gorget, epaulette, vest, posterior ventrolateral protocerebrum, anterior ventrolateral protocerebrum, posterior lateral protocerebrum, superior clamp, inferior clamp and wedge, and the gnathal ganglion, saddle, lower tectulum and abdominal neuromere (Berg et al., 2026). It sends output to the ipsilateral accessory mesothoracic neuropil, flange and T1 leg neuropil, the contralateral accessory mesothoracic neuropil and flange, and the gnathal ganglion, saddle, lower tectulum and abdominal neuromere (Berg et al., 2026). It enters the VNC via the cervical connective, fasciculating with the dorsal lateral tract of ventral cervical fasciculus (Takemura et al., 2024; Marin et al., 2024). Its predicted neurotransmitter is acetylcholine (Eckstein et al., 2024; Berg et al., 2026; Bates et al., 2026). There are approximately 2 of these cells per organism (Takemura et al., 2024; Marin et al., 2024; Berg et al., 2026; Bates et al., 2026)." [doi:10.1016/j.cell.2026.08.015, doi:10.1038/s41586-026-10735-w, doi:10.7554/eLife.96084.1, doi:10.7554/eLife.97766.1, doi:10.7554/eLife.97769.1, FlyBase:FBrf0246888, FlyBase:FBrf0259490, FlyBase:FBrf0260535, FlyBase:FBrf0260546]
