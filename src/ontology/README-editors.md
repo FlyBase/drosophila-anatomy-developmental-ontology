@@ -199,6 +199,12 @@ Two components are automatically updated during the release process and do not r
 
 The `qc_assertions` files were historically used to allow some qc checks to pass, but might no longer be needed.
 
+## Axioms added downstream by VFB
+
+Some axioms visible on an FBbt term at [Virtual Fly Brain](https://virtualflybrain.org) are not in this repository and will not be found by grepping it. The main source is [vfb-neuron-functions](https://github.com/VirtualFlyBrain/vfb-neuron-functions), which maps neuron cell types to GO biological process terms (mostly `capable of part of`) from connectome function annotations and the literature, and is loaded into VFB alongside FBbt. For example, FBbt:20011354 (DNp60) is served by VFB with `capable of part of behavioral defense response (GO:0002209)`, from the BANC function annotations, although no such axiom exists here.
+
+So a function axiom that is missing from `fbbt-edit.obo` has not necessarily been overlooked, and one added here may sit alongside a similar assertion made downstream with a different GO term. When curating neuron function, check vfb-neuron-functions as well, and consider contributing the annotation there if it belongs with the connectome data rather than in FBbt.
+
 All components are saved in OWL functional syntax, keeping the `.owl` filename (ROBOT and Protege detect the syntax from the content). This roughly halves their size and gives one-axiom-per-line diffs. ROBOT writes RDF/XML to a `.owl` output by default, so a command that writes a component should end with `convert --add-prefixes component_prefixes.json --format ofn --output components/<component>.owl` (run from `src/ontology`) (the Makefile goals use `$(COMPONENT_OFN)` for this).
 
 ## Claude Code Skills
