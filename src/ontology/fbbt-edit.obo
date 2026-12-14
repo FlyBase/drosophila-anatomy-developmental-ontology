@@ -130132,6 +130132,27 @@ property_value: http://purl.org/dc/terms/date "2026-12-09T12:58:09Z" xsd:dateTim
 property_value: IAO:0000233 "https://github.com/FlyBase/drosophila-anatomy-developmental-ontology/issues/2265" xsd:anyURI
 
 [Term]
+id: FBbt:00053755
+name: adult anterior ventrolateral protocerebrum neuron 710m
+def: "Adult central brain intrinsic neuron of the AVLP710m group (Berg et al., 2026). It receives input in the ipsilateral anterior ventrolateral protocerebrum, inferior clamp, superior clamp, superior intermediate protocerebrum and posterior ventrolateral protocerebrum (Berg et al., 2026). It sends output to the ipsilateral vest and the gnathal ganglion (Berg et al., 2026). There is one of these cells per hemisphere (Berg et al., 2026) and it is GABAergic (Cao and Anderson, 2026). In males, it is required for the turning and charging actions of the threat display and acts antagonistically to AVLP491 in the control of locomotion (Cao and Anderson, 2026)." [doi:10.1016/j.cell.2026.08.015, FlyBase:FBrf0266774]
+comment: This cell has only been identified in males, where it is annotated as male-specific in the male CNS connectome (Berg et al., 2026), but male-specificity has not been experimentally confirmed. Pre- and post-synapse locations are the regions containing the highest proportions of synapses in both cells of this type; presynapses are more widely distributed than postsynapses, with the vest and gnathal ganglion together accounting for around 40 percent. The male CNS connectome predicts over 1000 synapses from adult clamp neuron 062 (AIP) to this cell, but no calcium response to AIP activation was detected, so this connection is not asserted (Cao and Anderson, 2026).
+is_a: FBbt:00059245 ! adult central brain intrinsic neuron
+relationship: RO:0000053 PATO:0000618 ! has characteristic bilateral
+relationship: RO:0002100 FBbt:00111153 ! has soma location adult posterior brain cell body rind
+relationship: RO:0002215 GO:0061534 ! capable of gamma-aminobutyric acid secretion, neurotransmission
+relationship: RO:0002216 GO:0002118 ! capable of part of aggressive behavior
+relationship: RO:0013002 FBbt:00040042 ! receives synaptic input in region posterior ventrolateral protocerebrum
+relationship: RO:0013002 FBbt:00040043 ! receives synaptic input in region anterior ventrolateral protocerebrum
+relationship: RO:0013002 FBbt:00040048 ! receives synaptic input in region superior clamp
+relationship: RO:0013002 FBbt:00040049 ! receives synaptic input in region inferior clamp
+relationship: RO:0013002 FBbt:00045032 ! receives synaptic input in region superior intermediate protocerebrum
+relationship: RO:0013003 FBbt:00014013 ! sends synaptic output to region adult gnathal ganglion
+relationship: RO:0013003 FBbt:00040041 ! sends synaptic output to region vest
+property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
+property_value: http://purl.org/dc/terms/date "2026-12-10T12:00:00Z" xsd:dateTime
+property_value: IAO:0000233 "https://github.com/FlyBase/drosophila-anatomy-developmental-ontology/issues/2267" xsd:anyURI
+
+[Term]
 id: FBbt:00057000
 name: early-mid elongation-stage spermatid
 def: "An elongating spermatid, 200-500 micrometers in length and in which nuclear shaping has begun. The two parts of the mitochondrial derivative become unequal in size." [FlyBase:FBrf0064778]
@@ -176993,6 +177014,29 @@ property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002
 property_value: http://purl.org/dc/terms/date "2020-07-30T12:00:00Z" xsd:dateTime
 
 [Term]
+id: FBbt:20000600
+name: adult anterior ventrolateral protocerebrum neuron 491
+def: "Adult brain-intrinsic neuron of the AVLP491 group, with its soma posterior to the posterior lateral protocerebrum (Schlegel et al., 2024; Dorkenwald et al., 2024). It is a putative embryonic-born neuron (Schlegel et al., 2024; Dorkenwald et al., 2024). It has postsynapses ipsilaterally in the anterior ventrolateral protocerebrum, superior intermediate protocerebrum, inferior clamp, posterior ventrolateral protocerebrum, and gorget the gnathal ganglia and gorget, and pre- and post-synapses in the gnathal ganglion (Schlegel et al., 2024; Dorkenwald et al., 2024). It receives synaptic input from, and is functionally downstream of, adult clamp neuron 062 (Cao and Anderson, 2026). Its activation increases forward and angular locomotion, and in males it is required for the turning and charging actions of the threat display, acting antagonistically to adult anterior ventrolateral protocerebrum neuron 710m in the control of locomotion (Cao and Anderson, 2026). There are approximately 2 of these cells per organism (Schlegel et al., 2024; Dorkenwald et al., 2024) and they are predicted to be cholinergic (Eckstein et al., 2024)." [FlyBase:FBrf0246888, FlyBase:FBrf0259490, FlyBase:FBrf0260535, FlyBase:FBrf0260546, FlyBase:FBrf0266774]
+comment: Cell type identified in Hemibrain (Scheffer et al., 2020), other EM datasets, and at light-level (Cao and Anderson, 2026). Pre- and post-synapse locations are the fewest regions that collectively contain at least 80 percent of all pre- or post-synapses of these neurons in FlyWire. Neurotransmitter predictions are from Eckstein et al. (2024). Cao and Anderson (2026) confirmed by calcium imaging that they are activated by adult clamp neuron 062, as the connectome predicts. Silencing with either Kir2.1 or HfACR1 suppressed the turning and charging induced by activation of adult clamp neuron 062, although silencing in pairs of spontaneously aggressive flies gave no consistent reduction in threat actions. Coactivation with adult anterior ventrolateral protocerebrum neuron 710m at 3 Hz reproduced the stuttering pattern of locomotor bouts seen with continuous activation of adult clamp neuron 062 (Cao and Anderson, 2026).
+is_a: FBbt:00047097 ! primary neuron
+is_a: FBbt:00052046 ! adult interneuron
+relationship: RO:0002100 FBbt:00100203 ! has soma location cell body rind of adult posterior lateral protocerebrum
+relationship: RO:0002215 GO:0014055 ! capable of acetylcholine secretion, neurotransmission
+relationship: RO:0002216 GO:0035178 ! capable of part of turning behavior
+relationship: RO:0002216 GO:0043056 ! capable of part of forward locomotion
+relationship: RO:0013002 FBbt:00014013 ! receives synaptic input in region adult gnathal ganglion
+relationship: RO:0013002 FBbt:00040039 ! receives synaptic input in region gorget
+relationship: RO:0013002 FBbt:00040042 ! receives synaptic input in region posterior ventrolateral protocerebrum
+relationship: RO:0013002 FBbt:00040043 ! receives synaptic input in region anterior ventrolateral protocerebrum
+relationship: RO:0013002 FBbt:00040049 ! receives synaptic input in region inferior clamp
+relationship: RO:0013002 FBbt:00045032 ! receives synaptic input in region superior intermediate protocerebrum
+relationship: RO:0013003 FBbt:00014013 ! sends synaptic output to region adult gnathal ganglion
+relationship: RO:0013008 FBbt:20000767 ! receives synaptic input from neuron adult clamp neuron 062
+property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
+property_value: http://purl.org/dc/terms/date "2020-07-30T12:00:00Z" xsd:dateTime
+property_value: IAO:0000233 "https://github.com/FlyBase/drosophila-anatomy-developmental-ontology/issues/2267" xsd:anyURI
+
+[Term]
 id: FBbt:20000608
 name: adult descending neuron of the posterior brain DNp66
 def: "Adult descending neuron of the DNp66 group, with its soma in the posterior brain, lateral to the inferior posterior slope (Schlegel et al., 2024; Dorkenwald et al., 2024; Berg et al., 2026). It belongs to the VLPl&p2 posterior hemilineage (Berg et al., 2026; Bates et al., 2026). It receives input in the ipsilateral superior lateral protocerebrum, gorget, epaulette, vest, posterior ventrolateral protocerebrum, anterior ventrolateral protocerebrum, posterior lateral protocerebrum, superior clamp, inferior clamp and wedge, and the gnathal ganglion, saddle, lower tectulum and abdominal neuromere (Berg et al., 2026). It sends output to the ipsilateral accessory mesothoracic neuropil, flange and T1 leg neuropil, the contralateral accessory mesothoracic neuropil and flange, and the gnathal ganglion, saddle, lower tectulum and abdominal neuromere (Berg et al., 2026). It enters the VNC via the cervical connective, fasciculating with the dorsal lateral tract of ventral cervical fasciculus (Takemura et al., 2024; Marin et al., 2024). Its predicted neurotransmitter is acetylcholine (Eckstein et al., 2024; Berg et al., 2026; Bates et al., 2026). There are approximately 2 of these cells per organism (Takemura et al., 2024; Marin et al., 2024; Berg et al., 2026; Bates et al., 2026)." [doi:10.1016/j.cell.2026.08.015, doi:10.1038/s41586-026-10735-w, doi:10.7554/eLife.96084.1, doi:10.7554/eLife.97766.1, doi:10.7554/eLife.97769.1, FlyBase:FBrf0246888, FlyBase:FBrf0259490, FlyBase:FBrf0260535, FlyBase:FBrf0260546]
@@ -177753,8 +177797,8 @@ property_value: IAO:0000233 "https://github.com/FlyBase/drosophila-anatomy-devel
 [Term]
 id: FBbt:20001046
 name: adult descending neuron of the posterior brain DNpe050
-def: "Adult descending neuron of the DNpe050 group, with its soma in the posterior brain, posterior-dorsal to the superior posterior slope (Schlegel et al., 2024; Dorkenwald et al., 2024; Berg et al., 2026). It belongs to the DM6 central1 hemilineage (Berg et al., 2026; Bates et al., 2026). It receives input in the ipsilateral gorget, epaulette, vest, posterior ventrolateral protocerebrum, anterior ventrolateral protocerebrum, superior clamp, inferior clamp, superior intermediate protocerebrum and flange, and the gnathal ganglion, saddle and abdominal neuromere (Berg et al., 2026). It sends output to the ipsilateral antennal mechanosensory and motor center, accessory mesothoracic neuropil, vest, flange, T1 leg neuropil and T3 leg neuropil, and the gnathal ganglion, inferior neuropils, lower tectulum and abdominal neuromere (Berg et al., 2026). It enters the VNC via the cervical connective, fasciculating with the ventral median tract of ventral cervical fasciculus (Takemura et al., 2024; Marin et al., 2024). Its predicted neurotransmitter is acetylcholine (Eckstein et al., 2024; Berg et al., 2026; Bates et al., 2026). There are approximately 2 of these cells per organism (Takemura et al., 2024; Marin et al., 2024; Berg et al., 2026; Bates et al., 2026)." [doi:10.1016/j.cell.2026.08.015, doi:10.1038/s41586-026-10735-w, doi:10.7554/eLife.96084.1, doi:10.7554/eLife.97766.1, doi:10.7554/eLife.97769.1, FlyBase:FBrf0246888, FlyBase:FBrf0259490, FlyBase:FBrf0260535, FlyBase:FBrf0260546]
-comment: Cell type identified in multiple EM datasets (Scheffer et al., 2020; Schlegel et al., 2024; Dorkenwald et al., 2024; Marin et al., 2024; Berg et al., 2026). Synapse locations are given where each cell of this type in neuprint has at least 10 connections. Hemilineage information from neuprint, though original source not clear. MANC type DNxn183 (Takemura et al., 2024; Marin et al., 2024), formerly a separate term (FBbt:20008441), was matched to this type in the male CNS (Berg et al., 2026) and BANC (Bates et al., 2026) connectomes. VNC tract and cell count are from MANC v1.2.1 data (Takemura et al., 2024; Marin et al., 2024). Soma position is from FlyWire data, based on the closest annotated neuropil region (Schlegel et al., 2024; Dorkenwald et al., 2024). BANC data (Bates et al., 2026) agree on hemilineage, predicted neurotransmitter and cell count. Cell function in BANC: threat response (Bates et al., 2026).
+def: "Adult descending neuron of the DNpe050 group, with its soma in the posterior brain, posterior-dorsal to the superior posterior slope (Schlegel et al., 2024; Dorkenwald et al., 2024; Berg et al., 2026). It belongs to the DM6 lineage (Berg et al., 2026; Bates et al., 2026). Its main input regions are the ipsilateral inferior clamp and anterior ventrolateral protocerebrum, and its main output regions are the leg neuropils and abdominal neuromere (Berg et al., 2026). It enters the VNC via the cervical connective, fasciculating with the ventral median tract of ventral cervical fasciculus (Takemura et al., 2024; Marin et al., 2024). Its predicted neurotransmitter is acetylcholine (Eckstein et al., 2024; Berg et al., 2026; Bates et al., 2026). There are approximately 2 of these cells per organism (Takemura et al., 2024; Marin et al., 2024; Berg et al., 2026; Bates et al., 2026). In males, its activation elicits wing elevation as part of threat display, acting synergistically with DNp60 dowstream of CL062 (Cao and Anderson, 2026)." [doi:10.1016/j.cell.2026.08.015, doi:10.1038/s41586-026-10735-w, doi:10.7554/eLife.96084.1, doi:10.7554/eLife.97766.1, doi:10.7554/eLife.97769.1, FlyBase:FBrf0246888, FlyBase:FBrf0259490, FlyBase:FBrf0260535, FlyBase:FBrf0260546, FlyBase:FBrf0266774]
+comment: Cell type identified in multiple EM datasets (Scheffer et al., 2020; Schlegel et al., 2024; Dorkenwald et al., 2024; Marin et al., 2024; Berg et al., 2026) and at light level (Cao and Anderson, 2026). MANC type DNxn183 (Takemura et al., 2024; Marin et al., 2024), formerly a separate term (FBbt:20008441), was matched to this type in the male CNS (Berg et al., 2026) and BANC (Bates et al., 2026) connectomes. VNC tract from MANC v1.2.1 data (Takemura et al., 2024; Marin et al., 2024). Soma position is from FlyWire data, based on the closest annotated neuropil region (Schlegel et al., 2024; Dorkenwald et al., 2024). Cao and Anderson (2026) confirmed by calcium imaging that they are activated by CL062, as predicted by male-cns. Silencing reduced the wing elevation and pump induced by activation of adult CL062, without affecting turning or charging. Activation elicited wing elevation in only 10 to 15 percent of flies; coactivation with DNp60 greatly increased the expressivity of both wing elevation and pump, indicating that the two act synergistically (Cao and Anderson, 2026).
 synonym: "adult DNxn183 neuron" EXACT []
 synonym: "CL341" RELATED [doi:10.1016/j.cell.2026.08.015, FlyBase:FBrf0246888]
 synonym: "DNxn183" EXACT [doi:10.1016/j.cell.2026.08.015, doi:10.7554/eLife.97766.1, doi:10.7554/eLife.97769.1]
@@ -177787,6 +177831,7 @@ relationship: RO:0013003 FBbt:00047140 ! sends synaptic output to region adult T
 relationship: RO:0013003 FBbt:00047142 ! sends synaptic output to region adult T3 leg neuropil
 relationship: RO:0013003 FBbt:00047174 ! sends synaptic output to region lower tectulum
 relationship: RO:0013003 FBbt:00110173 ! sends synaptic output to region adult abdominal neuromere
+relationship: RO:0013008 FBbt:20000767 ! receives synaptic input from neuron adult clamp neuron 062
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2020-07-30T12:00:00Z" xsd:dateTime
 property_value: IAO:0000233 "https://github.com/FlyBase/drosophila-anatomy-developmental-ontology/issues/2233" xsd:anyURI
@@ -189219,8 +189264,8 @@ property_value: IAO:0000233 "https://github.com/FlyBase/drosophila-anatomy-devel
 [Term]
 id: FBbt:20011354
 name: descending neuron of the posterior brain DNp60
-def: "Adult descending neuron with its soma in the posterior brain, near to the mushroom body calyx (Schlegel et al., 2024; Dorkenwald et al., 2024). It belongs to the SMPpv2 lineage (Schlegel et al., 2024; Dorkenwald et al., 2024). In the brain, it has postsynapses in the ipsilateral inferior clamp, superior intermediate protocerebrum and gorget, and presynapses in the gnathal ganglion (Schlegel et al., 2024; Dorkenwald et al., 2024). Within the VNC, it fasciculates with the dorsal lateral tract of ventral cervical fasciculus and sends output to multiple regions (Takemura et al., 2024; Marin et al., 2024). Its predicted neurotransmitter is acetylcholine (Eckstein et al., 2024). There are approximately 2 of these cells per organism (Schlegel et al., 2024; Dorkenwald et al., 2024; Sturner et al., 2025)." [doi:10.7554/eLife.96084.1, doi:10.7554/eLife.97766.1, doi:10.7554/eLife.97769.1, FlyBase:FBrf0260535, FlyBase:FBrf0260546, FlyBase:FBrf0262850]
-comment: Type identified at light level and matched across EM datasets by Sturner et al. (2025). Pre- or post-synapse locations are those with the highest total count of these neurons in FlyWire FAFB.
+def: "Adult descending neuron with its soma in the posterior brain, near to the mushroom body calyx (Schlegel et al., 2024; Dorkenwald et al., 2024). It belongs to the SMPpv2 lineage (Schlegel et al., 2024; Dorkenwald et al., 2024). In the brain, it has postsynapses in the ipsilateral inferior clamp, superior intermediate protocerebrum and gorget, and presynapses in the gnathal ganglion (Schlegel et al., 2024; Dorkenwald et al., 2024). Within the VNC, it fasciculates with the dorsal lateral tract of ventral cervical fasciculus and sends output to multiple regions (Takemura et al., 2024; Marin et al., 2024). Its predicted neurotransmitter is acetylcholine (Eckstein et al., 2024). There are approximately 2 of these cells per organism (Schlegel et al., 2024; Dorkenwald et al., 2024; Sturner et al., 2025). In males, its activation elicits wing elevation and pump as part of threat display, acting synergistically with DNpe50 dowstream of CL062 (Cao and Anderson, 2026)." [doi:10.7554/eLife.96084.1, doi:10.7554/eLife.97766.1, doi:10.7554/eLife.97769.1, FlyBase:FBrf0260535, FlyBase:FBrf0260546, FlyBase:FBrf0262850, FlyBase:FBrf0266774]
+comment: Type identified at light level and matched across EM datasets by Sturner et al. (2025). Pre- or post-synapse locations are those with the highest total count of these neurons in FlyWire FAFB. Cao and Anderson (2026) confirmed by calcium imaging that they are activated by CL062, as predicted by male-cns. Activation elicited pump in around 50 percent of flies and wing elevation in around 25 percent, and silencing reduced the wing elevation and pump induced by CL062 activation. Coactivation with adult descending neuron of the posterior brain DNpe050 greatly increased the expressivity of both wing elevation and pump, indicating that the two act synergistically (Cao and Anderson, 2026).
 synonym: "DNxn088" EXACT [FlyBase:FBrf0262850]
 is_a: FBbt:00047517 ! descending neuron of the posterior brain
 relationship: RO:0002100 FBbt:00007112 ! has soma location cell body rind of adult mushroom body calyx
@@ -189232,6 +189277,7 @@ relationship: RO:0013002 FBbt:00040039 ! receives synaptic input in region gorge
 relationship: RO:0013002 FBbt:00040049 ! receives synaptic input in region inferior clamp
 relationship: RO:0013002 FBbt:00045032 ! receives synaptic input in region superior intermediate protocerebrum
 relationship: RO:0013003 FBbt:00014013 ! sends synaptic output to region adult gnathal ganglion
+relationship: RO:0013008 FBbt:20000767 ! receives synaptic input from neuron adult clamp neuron 062
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2024-07-25T12:00:00Z" xsd:dateTime
 
