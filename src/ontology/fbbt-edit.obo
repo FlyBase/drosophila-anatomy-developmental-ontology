@@ -70975,7 +70975,8 @@ property_value: IAO:0006011 FBbt:00111168 {xref="FlyBase:FBrf0239335"}
 [Term]
 id: FBbt:00047619
 name: descending neuron of the gnathal ganglion DNg27
-def: "Descending neuron belonging to the DNg group, having a cell body in the cell body rind around the gnathal ganglion (Namiki et al., 2018). It descends on the ipsilateral side of the cervical connective, but also has contralateral innervation (Namiki et al., 2018). It has neurites in the inferior clamp, inferior bridge, cantle, flange, prow, superior posterior slope, gnathal ganglion and wing neuropil (Namiki et al., 2018). It fasciculates with the median dorsal abdominal tract in the ventral nerve cord (Namiki et al., 2018). There is one of these cells per hemisphere (Namiki et al., 2018). It is cholinergic and glutamatergic (Cheong et al., 2024)." [doi:10.7554/eLife.96084.1, FlyBase:FBrf0239335]
+def: "Descending neuron belonging to the DNg group, having a cell body in the cell body rind around the gnathal ganglion (Namiki et al., 2018). It descends on the ipsilateral side of the cervical connective, but also has contralateral innervation (Namiki et al., 2018). It has neurites in the inferior clamp, inferior bridge, cantle, flange, prow, superior posterior slope, gnathal ganglion and wing neuropil (Namiki et al., 2018). It fasciculates with the median dorsal abdominal tract in the ventral nerve cord (Namiki et al., 2018). There is one of these cells per hemisphere (Namiki et al., 2018). It is cholinergic and glutamatergic (Cheong et al., 2024). It receives synaptic input from corazonin neurons (McKim et al., 2026)." [doi:10.7554/eLife.96084.1, FlyBase:FBrf0239335, FlyBase:FBrf0266611]
+comment: McKim et al. (2026) - FBrf0266611 find that this cell is postsynaptic to four of the six endocrine corazonin neurons of the brain in the FlyWire, BANC and male CNS connectomes. Silencing these cells in females reduces the number of eggs laid, although later in life than silencing corazonin neurons does.
 synonym: "DNut017" EXACT [FlyBase:FBrf0262850]
 is_a: FBbt:00047516 ! descending neuron of the gnathal ganglion
 relationship: RO:0002101 FBbt:00047544 ! fasciculates with median dorsal abdominal tract
@@ -70989,6 +70990,7 @@ relationship: RO:0013001 FBbt:00045040 ! has synaptic IO in region superior post
 relationship: RO:0013001 FBbt:00045050 ! has synaptic IO in region flange
 relationship: RO:0013001 FBbt:00045051 ! has synaptic IO in region cantle
 relationship: RO:0013001 FBbt:00047137 ! has synaptic IO in region wing neuropil
+relationship: RO:0013008 FBbt:00052776 ! receives synaptic input from neuron adult endocrine corazonin neuron of brain
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2018-09-20T12:00:00Z" xsd:dateTime
 
@@ -121399,6 +121401,7 @@ property_value: http://purl.org/dc/terms/date "2024-01-24T14:00:34Z" xsd:dateTim
 id: FBbt:00052776
 name: adult endocrine corazonin neuron of brain
 def: "Adult neuron that expresses corazonin and projects via the nervus corporis cardiaci (Reinhard et al., 2024). It has its soma in the lateral brain (McKim et al., 2026). There are three of these cells per hemisphere (McKim et al., 2026)." [FlyBase:FBrf0266611]
+comment: McKim et al. (2026) - FBrf0266611 find that four of the six cells of this type per brain are presynaptic to DNg27; this is the only output connection from a neurosecretory cell class that is present in the FlyWire, BANC and male CNS connectomes. Silencing corazonin neurons in females reduces the number of eggs laid, as does silencing DNg27, suggesting that this effect is partly mediated by DNg27.
 synonym: "adult l-NSC CRZ" EXACT [FlyBase:FBrf0266611]
 relationship: RO:0002100 FBbt:00003625 ! has soma location adult brain cell body rind
 relationship: RO:0002101 FBbt:00053390 ! fasciculates with adult nervus corporis cardiaci
