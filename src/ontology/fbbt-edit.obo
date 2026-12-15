@@ -90202,19 +90202,21 @@ property_value: http://purl.org/dc/terms/date "2020-05-01T12:00:00Z" xsd:dateTim
 [Term]
 id: FBbt:00049342
 name: adult lateral horn AV2b2 neuron
-def: "Adult lateral horn output neuron of the AV2b2 group that fasciculates with the AV2 primary neurite tract (Dolan et al., 2019). It is a secondary neuron that is part of the BLAv2 (VLPl2) dorsal hemilineage (Bates et al., 2020). It is GABAergic (Dolan et al., 2019) and cholinergic (Dolan et al., 2019; Bates et al., 2020)." [FlyBase:FBrf0242477, FlyBase:FBrf0246460, FlyBase:FBrf0249560]
-comment: Both neurotransmitters detected by antibody staining (Dolan et al., 2019).
+def: "Adult lateral horn output neuron of the AV2b2 group that fasciculates with the AV2 primary neurite tract (Dolan et al., 2019). It is a secondary neuron that is part of the BLAv2 (VLPl2) dorsal hemilineage (Bates et al., 2020). It is cholinergic (Dolan et al., 2019; Bates et al., 2020; Fisher et al., 2026). It expresses fruitless and is sexually dimorphic, with less extensive arborizations in females (Fisher et al., 2026)." [FlyBase:FBrf0242477, FlyBase:FBrf0246460, FlyBase:FBrf0249560, FlyBase:FBrf0266411]
+comment: Dolan et al. (2019) detected both GABA and acetylcholine in these cells by antibody staining. Fisher et al. (2026) found no GABA immunoreactivity using two different antibodies against GABA, and no expression of a glutamic acid decarboxylase driver, in either sex; only a choline acetyltransferase driver was expressed. Electron microscopy reconstructions of these cells in both sexes also predict that they are cholinergic. In males, Fisher et al. (2026) also found that inhibition of LHAV2b2a/b (Maiandros) increased male-male courtship, with no effect on courtship of females.
 synonym: "adult anterior ventral tract 2 neuron b2" EXACT [FlyBase:FBrf0242477]
 synonym: "adult AV2b2 neuron" EXACT []
 synonym: "adult LHAV2b2 neuron" EXACT [FlyBase:FBrf0246460]
+synonym: "Maiandros neuron" NARROW [FlyBase:FBrf0266411]
 synonym: "V2" RELATED [FlyBase:FBrf0239324, FlyBase:FBrf0242477]
 is_a: FBbt:00047096 ! secondary neuron
 is_a: FBbt:00049286 ! adult lateral horn output neuron
 relationship: BFO:0000050 FBbt:00003624 ! part of adult brain
+relationship: RO:0000053 PATO:0002451 ! has characteristic sexually dimorphic
 relationship: RO:0002101 FBbt:00049300 ! fasciculates with adult anterior ventral primary neurite tract 2
 relationship: RO:0002202 FBbt:00100613 ! develops from neuroblast BLAv2
 relationship: RO:0002215 GO:0014055 ! capable of acetylcholine secretion, neurotransmission
-relationship: RO:0002215 GO:0061534 ! capable of gamma-aminobutyric acid secretion, neurotransmission
+relationship: RO:0002292 http://flybase.org/reports/FBgn0004652 ! expresses fru
 relationship: RO:0013002 FBbt:00007053 ! receives synaptic input in region adult lateral horn
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2020-05-01T12:00:00Z" xsd:dateTime
