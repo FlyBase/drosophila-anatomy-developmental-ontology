@@ -73173,8 +73173,10 @@ property_value: http://purl.org/dc/terms/date "2018-10-03T13:44:21Z" xsd:dateTim
 id: FBbt:00047768
 name: leg taste bristle ascending tarsal chemosensory neuron
 def: "Gustatory neuron that innervates a tarsal taste bristle and ascends via the cervical connective to the brain. This includes all gustatory receptor-expressing leg taste bristle chemosensory neurons that do not express Gr5a (Kwon et al., 2014, Thoma et al., 2016, Tsubouchi et al., 2017)." [FlyBase:FBrf0225914, FlyBase:FBrf0231007, FlyBase:FBrf0237124]
+comment: Tastekin et al. (2026) - FlyBase:FBrf0266311 call this class the leg ascending gustatory receptor neurons (lgAGRNs), defined as those that project directly to the subesophageal zone via the cervical connective, and divide it into nine connectivity types, LgAG1-9.
 synonym: "atGRN" EXACT [FlyBase:FBrf0231007]
 synonym: "leg gustatory sensillum primary neuron of brain" EXACT [FlyBase:FBrf0237124]
+synonym: "lgAGRN" EXACT [FlyBase:FBrf0266311]
 synonym: "Lgs1NB" EXACT [FlyBase:FBrf0237124]
 relationship: RO:0002131 FBbt:00003624 ! overlaps adult brain
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
@@ -73184,7 +73186,9 @@ property_value: http://purl.org/dc/terms/date "2018-10-03T13:47:29Z" xsd:dateTim
 id: FBbt:00047769
 name: leg taste bristle segmental tarsal chemosensory neuron
 def: "Gustatory neuron of the adult that innervates a tarsal taste bristle, projects to the ventral part of a single leg neuropil, and does not ascend to the brain (Thoma et al., 2016, Tsubouchi et al., 2017). This includes all leg taste bristle chemosensory neurons that express Gr5a (Kwon et al., 2014, Thoma et al., 2016)." [FlyBase:FBrf0225914, FlyBase:FBrf0231007, FlyBase:FBrf0237124]
+comment: Tastekin et al. (2026) - FlyBase:FBrf0266311 call this class the leg local gustatory receptor neurons (lgLGRNs), defined as those that terminate in the leg neuropils of the three thoracic neuromeres, and divide it into eight types, LgLG1-8. LgLG1-4 are found in all legs, while LgLG5-8 are foreleg-specific.
 synonym: "leg gustatory sensillum primary neuron of thorax" EXACT []
+synonym: "lgLGRN" EXACT [FlyBase:FBrf0266311]
 synonym: "Lgs1NT" EXACT [FlyBase:FBrf0237124]
 synonym: "non-ascending leg taste bristle chemosensory neuron" EXACT [FlyBase:FBrf0237124]
 synonym: "stGRN" EXACT [FlyBase:FBrf0231007]
@@ -77590,6 +77594,7 @@ property_value: http://purl.org/dc/terms/date "2019-02-12T09:51:54Z" xsd:dateTim
 id: FBbt:00048152
 name: bitter-sensing neuron of labellar taste bristle
 def: "Gustatory receptor neuron of the labellum that responds to bitter stimuli and innervates a bitter-sensitive (short or intermediate) taste bristle. All of these cells express Gr66a, usually in combination with Gr32a, Gr33a and Gr89a (Weiss et al., 2011). Some of them also respond to high, aversive concentrations of salts (Liman et al., 2014; Freeman and Dahanukar, 2015; Jaeger et al., 2018). A subset also express TRPA1 and respond to hydrogen peroxide (Guntur et al., 2017)." [FlyBase:FBrf0212834, FlyBase:FBrf0229299, FlyBase:FBrf0229608, FlyBase:FBrf0234674, FlyBase:FBrf0240353, FlyBase:FBrf0248270]
+comment: Tastekin et al. (2026) - FlyBase:FBrf0266311 divide these cells into four connectivity types, LB1a-d, which they report as consistent with the four known functional classes found in most S- and I-type bristles. The correspondence between these connectivity types and the bristle-based subtypes of this term is not known.
 synonym: "bitter-sensing neuron of the labellum" EXACT []
 synonym: "Gr66a neuron of the labellum" EXACT []
 synonym: "labellar taste bristle type B gustatory receptor neuron" EXACT [FlyBase:FBrf0248270]
@@ -78217,9 +78222,10 @@ property_value: http://purl.org/dc/terms/date "2019-02-12T15:00:00Z" xsd:dateTim
 [Term]
 id: FBbt:00048209
 name: bitter-sensing neuron of the leg
-def: "Sensory neuron that responds to bitter stimuli and innervates a taste bristle in the leg. These are characterized by expression of gustatory receptors Gr33a, Gr39a.a, Gr58c and Gr89a (Ling et al., 2014)." [FlyBase:FBrf0225125]
-comment: Gr expression determined by an exhaustive Gr-GAL4 expression screen of all Gr genes (although Gr68a expression could not be reliably mapped) in neurons of all tarsal taste bristles of all legs (Ling et al., 2014).
+def: "Sensory neuron that responds to bitter stimuli and innervates a taste bristle in the leg. These are characterized by expression of gustatory receptors Gr33a, Gr39a.a, Gr58c and Gr89a (Ling et al., 2014). They also express Gr32a and have unbranched projections in the subesophageal zone (Tastekin et al., 2026)." [FlyBase:FBrf0225125, FlyBase:FBrf0266311]
+comment: Gr expression determined by an exhaustive Gr-GAL4 expression screen of all Gr genes (although Gr68a expression could not be reliably mapped) in neurons of all tarsal taste bristles of all legs (Ling et al., 2014). Tastekin et al. (2026) - FlyBase:FBrf0266311 match these cells to the LgAG1 type of their leg ascending gustatory receptor neuron classification, based on the Gr33a-GAL4 expression pattern and its uniquely unbranched subesophageal zone projections. They are found in all legs and sense secreted cuticular hydrocarbons that inhibit conspecific male and interspecies courtship. Their top reciprocal partner is AN05B023a, a GABAergic neuron that inhibits the courtship-promoting neuron PPN1 (AN05B102a), which the authors propose as the route by which these cells suppress courtship. These are the ascending bitter-sensing cells, and are distinct from the ppk23-expressing leg pheromone-sensing neurons.
 synonym: "category IIIS neuron" BROAD [FlyBase:FBrf0225914]
+synonym: "LgAG1" EXACT [FlyBase:FBrf0266311]
 is_a: FBbt:00048301 ! adult ascending neuron
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2019-02-21T12:21:19Z" xsd:dateTime
@@ -78228,7 +78234,7 @@ property_value: http://purl.org/dc/terms/date "2019-02-21T12:21:19Z" xsd:dateTim
 id: FBbt:00048210
 name: sugar-sensing neuron of the leg
 def: "Sensory neuron that responds to sugars and innervates a taste bristle in the leg. These are characterized by expression of gustatory receptors Gr61a and Gr64f, with varying combinations of other Gr64 genes, Gr5a and Gr43a (Ling et al., 2014)." [FlyBase:FBrf0225125]
-comment: Gr expression determined by an exhaustive Gr-GAL4 expression screen of all Gr genes (although Gr68a expression could not be reliably mapped) in neurons of all tarsal taste bristles of all legs (Ling et al., 2014).
+comment: Gr expression determined by an exhaustive Gr-GAL4 expression screen of all Gr genes (although Gr68a expression could not be reliably mapped) in neurons of all tarsal taste bristles of all legs (Ling et al., 2014). Tastekin et al. (2026) - FlyBase:FBrf0266311 assign Gr61a-GAL4 expression to their LgAG2 type, which ascends to the subesophageal zone, and Gr64f-GAL4 and Ir56b-GAL4 expression to their LgLG4 type, which terminates in the leg neuropils. This suggests that the Gr61a- and Gr64f-expressing cells covered by this term differ in whether they ascend to the brain.
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2019-02-21T13:47:00Z" xsd:dateTime
 
@@ -117132,7 +117138,7 @@ property_value: http://purl.org/dc/terms/date "2022-08-22T15:48:51Z" xsd:dateTim
 id: FBbt:00052294
 name: adult pheromone-sensing neuron of leg
 def: "Gustatory neuron of the leg that detects pheromones (Thistle et al., 2012). It expresses ppk23, which is necessary, but not sufficient, for pheromone detection (Thistle et al., 2012). In each bristle where these cells are found, generally one cell will respond to male pheromones and a second will respond to female pheromones (Thistle et al., 2012; Kallman et al., 2015)." [FlyBase:FBrf0218411, FlyBase:FBrf0218960, FlyBase:FBrf0230436]
-comment: Distinct from the Gr68a and Gr32a cells (Thistle et al., 2012; Toda et al., 2012).
+comment: Distinct from the Gr68a and Gr32a cells (Thistle et al., 2012; Toda et al., 2012). Tastekin et al. (2026) - FlyBase:FBrf0266311 match these cells to the LgLG1 type of their leg local gustatory receptor neuron classification, which has the courtship-promoting neuron PPN1 as its top downstream partner. They subtype LgLG1 into LgLG1a and LgLG1b by predicted neurotransmitter release, acetylcholine or glutamate, and assign these to the ppk25-negative and ppk25-positive populations respectively by elimination. These subtypes may correspond to the male and female pheromone-sensing neurons of the leg, but their projection fields overlap, cells without a neurotransmitter prediction are left unassigned, and the relative numbers of the two subtypes are not consistent between connectomes.
 subset: cur
 synonym: "leg ppk23 neuron" EXACT [FlyBase:FBrf0218411]
 relationship: RO:0002292 http://flybase.org/reports/FBgn0030844 ! expresses ppk23
@@ -119294,9 +119300,11 @@ property_value: http://purl.org/dc/terms/date "2023-01-25T12:56:47Z" xsd:dateTim
 id: FBbt:00052561
 name: high salt-sensing neuron of labellar taste bristle
 def: "Gustatory receptor neuron that innervates a taste bristle of the labellum and responds to high concentrations of cations, including sodium and potassium (Montell, 2021). These neurons can be found innervating short and large sensilla and they express ppk23 (Montell, 2021)." [FlyBase:FBrf0248270]
+comment: Tastekin et al. (2026) - FlyBase:FBrf0266311 match these cells to the LB3d type of their labellar bristle gustatory receptor neuron classification. They report that LB3d putatively matches the glutamatergic Ir7c-GAL4 and ppk23-GAL4 neurons involved in high salt avoidance, and that it is morphologically similar to Ir47a-GAL4 neurons, which overlap with ppk23-GAL4 expression. Although LB3d is aversive, its downstream connectivity overlaps with that of appetitive labellar subtypes, and the authors suggest it may inhibit neurons in attractive circuits by glutamatergic signaling.
 synonym: "cation-sensing GRN of labellum" EXACT [FlyBase:FBrf0248270]
 synonym: "cation-sensing gustatory receptor neuron of labellum" EXACT [FlyBase:FBrf0248270]
 synonym: "labellar taste bristle type D gustatory receptor neuron" EXACT [FlyBase:FBrf0248270]
+synonym: "LB3d" EXACT [FlyBase:FBrf0266311]
 synonym: "type D GRN of labellum" EXACT [FlyBase:FBrf0248270]
 is_a: FBbt:00100044 ! high salt/bitter-sensing neuron
 relationship: RO:0002292 http://flybase.org/reports/FBgn0030844 ! expresses ppk23
@@ -132101,6 +132109,7 @@ property_value: IAO:0000233 "https://github.com/FlyBase/drosophila-anatomy-devel
 id: FBbt:00058156
 name: sugar-sensing neuron of labellar taste bristle
 def: "A sugar-sensing neuron that innervates a taste bristle of the labellum (Montell, 2009). There is one such neuron in each sensillum of the labellum and they all express Gr5a and Gr64f (Weiss et al., 2011)." [FlyBase:FBrf0208984, FlyBase:FBrf0212834, FlyBase:FBrf0240353]
+comment: Tastekin et al. (2026) - FlyBase:FBrf0266311 divide these cells into connectivity types including LB3b and LB3c, which differ in their downstream partners rather than in the bristles they innervate, so their correspondence to the bristle-based subtypes of this term is not known. They match LB3b to both Gr64f-GAL4 and Ir56b-GAL4 expression, and note that Ir56b neurons overlap with sugar receptor-expressing neurons.
 subset: cur
 synonym: "category IS neuron" BROAD [FlyBase:FBrf0225914]
 synonym: "Gr64f neuron" BROAD [FlyBase:FBrf0240353]
