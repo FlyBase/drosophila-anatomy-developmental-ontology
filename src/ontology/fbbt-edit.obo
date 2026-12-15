@@ -76158,7 +76158,10 @@ property_value: http://purl.org/dc/terms/date "2018-12-14T11:51:27Z" xsd:dateTim
 [Term]
 id: FBbt:00048014
 name: adult Ir56d neuron of labellar taste peg
-def: "Adult Ir56d-expressing neuron that innervates labellar taste pegs. It responds to carbonated solutions and short- and medium-chain fatty acids and projects to anterior maxillary sensory zone 1 (AMS1) of the subesophageal zone (Tauber et al., 2017; Sanchez-Alcaniz et al., 2018)." [FlyBase:FBrf0237287, FlyBase:FBrf0240321]
+def: "Adult Ir56d-expressing neuron that innervates labellar taste pegs. It responds to carbonated solutions and short- and medium-chain fatty acids and projects to anterior maxillary sensory zone 1 (AMS1) of the subesophageal zone (Tauber et al., 2017; Sanchez-Alcaniz et al., 2018). Its projections have a claw-like pattern (Tastekin et al., 2026)." [FlyBase:FBrf0237287, FlyBase:FBrf0240321, FlyBase:FBrf0266311]
+comment: Tastekin et al. (2026) - FlyBase:FBrf0266311 match these cells to the claw taste peg gustatory receptor neuron (claw tpGRN) type, whose projections match both Ir56d-GAL4 and Gr64e-GAL4 patterns. They propose that the additional row of taste pegs found in females is innervated exclusively by these cells.
+synonym: "claw tpGRN" EXACT [FlyBase:FBrf0266311]
+synonym: "ctpGRN" EXACT [FlyBase:FBrf0266311]
 synonym: "E409 neuron" RELATED [FlyBase:FBrf0200608, FlyBase:FBrf0240321]
 intersection_of: FBbt:00048013 ! adult ionotropic receptor neuron Ir56d
 intersection_of: RO:0013007 FBbt:00004163 ! has sensory dendrite in labellar taste peg
@@ -115872,8 +115875,10 @@ property_value: http://purl.org/dc/terms/date "2022-05-24T10:31:54Z" xsd:dateTim
 [Term]
 id: FBbt:00052186
 name: Ir94e neuron of large labellar taste bristle
-def: "Labellar gustatory receptor neuron that expresses Ir94e (Jaeger et al., 2018). There is one of these in each large taste bristle of the labellum and it is responsive to low concentrations of salt (Jaeger et al., 2018) and compounds found on male genitals (Taisz et al., 2023)." [FlyBase:FBrf0240353, FlyBase:FBrf0256726]
+def: "Labellar gustatory receptor neuron that expresses Ir94e (Jaeger et al., 2018). There is one of these in each large taste bristle of the labellum and it is responsive to low concentrations of salt (Jaeger et al., 2018) and compounds found on male genitals (Taisz et al., 2023). Its projections are mostly ipsilateral, with a single distinctive dorsolateral branch (Tastekin et al., 2026)." [FlyBase:FBrf0240353, FlyBase:FBrf0256726, FlyBase:FBrf0266311]
+comment: Tastekin et al. (2026) - FlyBase:FBrf0266311 match these cells to the LB1e type of their labellar bristle gustatory receptor neuron classification, based on the resemblance of the Ir94e-GAL4 projection pattern to LB1e. Although these cells mediate attraction to low salt, LB1e clusters with the canonical bitter-sensing labellar gustatory receptor neurons by downstream connectivity and shares their synaptic partners, which the authors relate to the mild aversion to amino acids such as glutamate.
 synonym: "labellar taste bristle type E gustatory receptor neuron" EXACT [FlyBase:FBrf0248270]
+synonym: "LB1e" EXACT [FlyBase:FBrf0266311]
 synonym: "type E GRN of labellum" EXACT [FlyBase:FBrf0248270]
 is_a: FBbt:00100043 ! low salt-sensing neuron of labellar taste bristle
 intersection_of: FBbt:00005106 ! neuron
@@ -146144,8 +146149,10 @@ property_value: http://purl.org/dc/terms/date "2010-03-09T11:09:32Z" xsd:dateTim
 id: FBbt:00100042
 name: water-sensing neuron of labellar taste bristle
 def: "A water-sensing neuron that innervates a sensillum of the labellum (Montell, 2009). One of these neurons is found innervating every L-type sensillum and some S-type sensilla, but they are absent from I-type sensilla (Jaeger et al., 2018). They express the osmosensitive ion channel ppk28 (Freeman and Dahanukar, 2015)." [FlyBase:FBrf0208984, FlyBase:FBrf0229608, FlyBase:FBrf0248270]
+comment: Tastekin et al. (2026) - FlyBase:FBrf0266311 match these cells to the LB3a type of their labellar bristle gustatory receptor neuron classification, based on the ppk28-GAL4 projection pattern. They note that reconstruction of this subtype in the male CNS volume was affected by segmentation difficulties.
 subset: cur
 synonym: "labellar taste bristle type C gustatory receptor neuron" EXACT [FlyBase:FBrf0248270]
+synonym: "LB3a" EXACT [FlyBase:FBrf0266311]
 synonym: "type C GRN of labellum" EXACT [FlyBase:FBrf0248270]
 synonym: "W cell" BROAD [FlyBase:FBrf0208984]
 synonym: "water-sensing neuron of the labellum" EXACT []
