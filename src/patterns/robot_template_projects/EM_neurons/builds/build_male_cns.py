@@ -77,6 +77,8 @@ TEMPLATE_SEED = OrderedDict([
     ("outputs", "SC 'sends synaptic output to region' some % SPLIT=|"),
     ("laterality", "SC 'has characteristic' some %"),
     ("neuroblast", "SC 'develops from' some %"),
+    ("sens_dend", "SC 'has sensory dendrite in' some % SPLIT=|"),
+    ("fasciculates_with", "SC 'fasciculates with' some % SPLIT=|"),
 ])
 
 
@@ -107,6 +109,19 @@ def build_template(db_path):
     # ROI->FBbt mapping from the shared EM_neuropils v1.0 region table (adult/
     # segment-specific terms; '-unspecified' catch-alls are left blank -> excluded,
     # which is lossless since they are part-of ancestors of the specific regions).
+    # Peripheral neurons (sensory and motor): sense organ and nerve. The cache
+    # is written by fetch_male_cns.py; an older cache without it just means no
+    # peripheral axioms.
+    ann_path = _cache("male_cns_annotations.tsv")
+    if os.path.exists(ann_path):
+        annotations = pd.read_csv(ann_path, sep="\t", dtype=str)
+    else:
+        annotations = pd.DataFrame(columns=["mcns_type", "subclass", "entry_nerve", "exit_nerve"])
+    subclass_map = pd.read_csv(_proj("EM_neurons", "sources", "male_cns", "subclass_FBbt_map.tsv"),
+                               sep="\t", dtype=str).set_index("term")
+    nerve_map = pd.read_csv(_proj("EM_neurons", "sources", "shared", "nerve_FBbt_map.tsv"),
+                            sep="\t", dtype=str).set_index("term")
+
     mcns_rois = pd.read_csv(_proj("EM_neuropils", "male-cns_regions.tsv"), sep="\t", dtype=str)
     mcns_rois = mcns_rois[mcns_rois["FBbt_id"].notna() & (mcns_rois["FBbt_id"] != "")]
     # Nerves and the cervical connective are fibre tracts, not synaptic
@@ -244,6 +259,46 @@ def build_template(db_path):
             return f"Adult {broad_type} of the {mcns_type} group ({type_citation(mcns_type)})."
         return f"Adult {broad_type} neuron of the {mcns_type} group ({type_citation(mcns_type)})."
 
+    def _ann(mcns_type, column):
+        """Distinct non-empty values of an annotation column for a type."""
+        rows = annotations[annotations["mcns_type"] == mcns_type]
+        if rows.empty:
+            return []
+        vals = [v for v in rows[column].tolist() if isinstance(v, str) and v.strip()]
+        return sorted(set(vals))
+
+    def _lookup(values, table, col):
+        out = []
+        for v in values:
+            if v in table.index:
+                hit = table.loc[v, col]
+                if isinstance(hit, str) and hit.strip():
+                    out.append(hit)
+        return sorted(set(out))
+
+    def sens_dend_ids(mcns_type):
+        return _lookup(_ann(mcns_type, "subclass"), subclass_map, "FBbt_id")
+
+    def nerve_ids(mcns_type):
+        nerves = _ann(mcns_type, "entry_nerve") + _ann(mcns_type, "exit_nerve")
+        return _lookup(nerves, nerve_map, "FBbt_id")
+
+    def peripheral_writer(mcns_type):
+        """Sense organ and nerve sentence for sensory and motor neurons."""
+        organs = _lookup(_ann(mcns_type, "subclass"), subclass_map, "FBbt_name")
+        entry = _lookup(_ann(mcns_type, "entry_nerve"), nerve_map, "FBbt_name")
+        exit_ = _lookup(_ann(mcns_type, "exit_nerve"), nerve_map, "FBbt_name")
+        parts = []
+        if organs:
+            parts.append(f"has its sensory dendrite in a {em.name_lister(organs, sort=True)}")
+        if entry:
+            parts.append(f"enters the central nervous system via the {em.name_lister(entry, sort=True)}")
+        if exit_:
+            parts.append(f"leaves the central nervous system via the {em.name_lister(exit_, sort=True)}")
+        if not parts:
+            return ""
+        return f" It {' and '.join(parts)} (Berg et al., 2026)."
+
     def def_writer(mcns_type):
         ipsi_post = get_region_ids(mcns_type, "ipsilateral", "inputs")
         contra_post = get_region_ids(mcns_type, "contralateral", "inputs")
@@ -289,7 +344,7 @@ def build_template(db_path):
             hemilineage = ""
 
         definition = opening_writer(mcns_type)
-        definition += hemilineage + input_def + output_def
+        definition += peripheral_writer(mcns_type) + hemilineage + input_def + output_def
         if cell_types["transmitter_pred"].notna().loc[mcns_type]:
             definition += (f" Its predicted neurotransmitter is {em.neurotransmitter_display(cell_types.loc[mcns_type, 'transmitter_pred'])} "
                            "(Eckstein et al., 2024; Berg et al., 2026).")
@@ -344,6 +399,8 @@ def build_template(db_path):
     cell_types["definition"] = cell_types.index.to_series().apply(def_writer)
     cell_types["Xref_def"] = cell_types.index.to_series().apply(xref_generator)
     cell_types["comment"] = cell_types.index.to_series().apply(comment_writer)
+    cell_types["sens_dend"] = cell_types.index.to_series().apply(lambda t: "|".join(sens_dend_ids(t)))
+    cell_types["fasciculates_with"] = cell_types.index.to_series().apply(lambda t: "|".join(nerve_ids(t)))
     cell_types["NT"] = (cell_types["transmitter_pred"].apply(em.neurotransmitter_go)
                         .replace("", np.nan))
 

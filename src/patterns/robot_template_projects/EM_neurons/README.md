@@ -29,9 +29,9 @@ EM_neurons/
 │   ├── hemibrain/          # new_cell_types, new_ALLNs, hemibrain_1-1_ROI_mapping, glomerulus_names
 │   ├── flywire/            # FBbt_ID-cell_type, neuropil_map, superclasses, lineage_map,
 │   │                       #   + gitignored: Supplemental_file1_neuron_annotations.tsv, *.feather
-│   ├── male_cns/           # new_types, broad_type_map, source_map
+│   ├── male_cns/           # new_types, broad_type_map, source_map, subclass_FBbt_map
 │   ├── optic_lobe/         # new_types, broad_type_map, OL_ROI_mapping
-│   └── shared/             # maps used by more than one dataset: nerve_FBbt_map
+│   └── shared/             # maps used by more than one dataset: nerve_FBbt_map, nt_GO_map
 ├── fetch/                  # opt-in neuPrint/FlyWire fetch scripts
 │   ├── neuprint_common.py
 │   └── fetch_{hemibrain,male_cns,optic_lobe,flywire_neuropils}.py
@@ -106,6 +106,18 @@ other connectomes:
 | `cross_check_comment` | appended to the comment (e.g. conflicting neurotransmitter predictions) |
 | `transmitter_pred` | left blank when the datasets disagree |
 | `type_source` | key into `sources/male_cns/source_map.tsv` naming the publication that defined the type, where that is not the male-CNS dataset paper; blank defaults to `male_cns`. The definition opening and the comment cite that paper and its xrefs are added, while the connectivity, hemilineage and neurotransmitter statements keep the male-CNS citation, since they are read off the volume |
+
+Peripheral neurons (sensory and motor) carry a sense organ and a nerve.
+`fetch_male_cns.py` caches `subclass`, `entryNerve` and `exitNerve` per type
+in `data/male_cns_annotations.tsv`; the builder maps `subclass` through
+`sources/male_cns/subclass_FBbt_map.tsv` to a `has sensory dendrite in`
+axiom and the nerves through `sources/shared/nerve_FBbt_map.tsv` to
+`fasciculates with`. A type found in several segments enters through several
+nerves, so every distinct value is asserted. A blank row in the subclass map
+means no axiom: `pharyngeal sensillum` is left blank because the parent
+already entails a dendrite in the adult pharynx and the value does not say
+which sensillum, and `pm` because motor neurons have no sensory dendrite.
+Without the cache the build still runs and asserts neither.
 
 In `sources/male_cns/broad_type_map.tsv`, `label_style` sets the label: blank
 (default) gives `adult <text> neuron <type>`; `number` gives

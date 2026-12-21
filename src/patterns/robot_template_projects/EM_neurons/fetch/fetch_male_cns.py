@@ -57,6 +57,14 @@ def main():
     nc.record_provenance("male_cns_hemilineage.tsv", args.dataset, "neuprint.janelia.org", len(hl))
     print(f"Wrote {len(hl)} hemilineage rows -> {out_hl}")
 
+    ann = nc.fetch_peripheral_annotations(client, types, out_type_col="mcns_type")
+    ann["mcns_type"] = ann["mcns_type"].map(member_of)
+    ann = ann.drop_duplicates()
+    out_ann = nc.data_path("male_cns_annotations.tsv")
+    ann.to_csv(out_ann, sep="\t", index=False)
+    nc.record_provenance("male_cns_annotations.tsv", args.dataset, "neuprint.janelia.org", len(ann))
+    print(f"Wrote {len(ann)} sense organ/nerve rows -> {out_ann}")
+
 
 if __name__ == "__main__":
     main()

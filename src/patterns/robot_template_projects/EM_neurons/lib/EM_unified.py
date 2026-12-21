@@ -136,6 +136,7 @@ COLUMN_MAPS = {
         "parents": "parents", "capable_of": "NT",
         "receives_input": "inputs", "sends_output": "outputs",
         "has_characteristic": "laterality", "develops_from": "neuroblast",
+        "sensory_dendrites": "sens_dend", "fasciculates_with": "fasciculates_with",
     },
     "optic_lobe": {
         "obo_id": "obo_id", "obo_namespace": "obo_namespace",
