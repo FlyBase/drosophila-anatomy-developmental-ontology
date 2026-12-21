@@ -39,9 +39,11 @@ NT_CVS = {"acetylcholine": "GO:0014055", "GABA": "GO:0061534", "glutamate": "GO:
 # under one term), banc_type (BANC name, for citation), exclude_inputs /
 # exclude_outputs ('|' FBbt region ids another connectome contradicts),
 # exclude_hemilineage (TRUE to drop it), cross_check_comment (appended to the
-# comment).
+# comment), type_source (key into source_map.tsv naming the publication that
+# defined the type, where that is not the male-CNS dataset paper itself).
 OPTIONAL_COLUMNS = ["mcns_members", "banc_type", "exclude_inputs", "exclude_outputs",
-                    "exclude_hemilineage", "cross_check_comment"]
+                    "exclude_hemilineage", "cross_check_comment", "type_source"]
+DEFAULT_TYPE_SOURCE = "male_cns"
 
 
 def _proj(*parts):
@@ -96,6 +98,11 @@ def build_template(db_path):
             cell_types[col] = np.nan
     if "label_style" not in parent_types:
         parent_types["label_style"] = np.nan
+    # Publication that defined each type. A type taken from a paper other
+    # than the male-CNS dataset paper cites that paper for the type itself
+    # and keeps the male-CNS citation for connectivity read off the volume.
+    source_map = pd.read_csv(_proj("EM_neurons", "sources", "male_cns", "source_map.tsv"),
+                             sep="\t", low_memory=False, index_col="source")
 
     def _split(value):
         return [x for x in str(value).split("|") if x] if pd.notna(value) else []
@@ -220,6 +227,14 @@ def build_template(db_path):
             return f"adult {broad_type} {suffix}"
         return f"adult {broad_type} neuron {suffix}"
 
+    def type_source(mcns_type):
+        key = cell_types.loc[mcns_type, "type_source"]
+        key = str(key).strip() if pd.notna(key) else ""
+        return key if key else DEFAULT_TYPE_SOURCE
+
+    def type_citation(mcns_type):
+        return source_map.loc[type_source(mcns_type), "citation"]
+
     def opening_writer(mcns_type):
         """Definition opening. 'number'/'symbol' prefixes name a region or
         nothing, not a class, so these open with the first parent's label."""
@@ -227,10 +242,10 @@ def build_template(db_path):
         if label_style(mcns_type) != "type":
             parent = _split(cell_types.loc[mcns_type, "additional_parents"])[0]
             name = fbbt.label(parent)
-            return f"{name[0].upper()}{name[1:]} of the {mcns_type} group (Berg et al., 2026)."
+            return f"{name[0].upper()}{name[1:]} of the {mcns_type} group ({type_citation(mcns_type)})."
         if "neuron" in broad_type:
-            return f"Adult {broad_type} of the {mcns_type} group (Berg et al., 2026)."
-        return f"Adult {broad_type} neuron of the {mcns_type} group (Berg et al., 2026)."
+            return f"Adult {broad_type} of the {mcns_type} group ({type_citation(mcns_type)})."
+        return f"Adult {broad_type} neuron of the {mcns_type} group ({type_citation(mcns_type)})."
 
     def def_writer(mcns_type):
         ipsi_post = get_region_ids(mcns_type, "ipsilateral", "inputs")
@@ -303,12 +318,16 @@ def build_template(db_path):
                     f"neuprint has at least {CONNECTIVITY_THRESHOLD} connections.")
         if mcns_type in mapped_hemilineages.index:
             comment += " Hemilineage information from neuprint, though original source not clear."
+        if type_source(mcns_type) != DEFAULT_TYPE_SOURCE:
+            comment += f" Cell type defined by {type_citation(mcns_type)}."
         if pd.notna(cell_types.loc[mcns_type, "cross_check_comment"]):
             comment += " " + cell_types.loc[mcns_type, "cross_check_comment"]
         return comment
 
     def xref_generator(mcns_type):
         def_xrefs = ["doi:10.1016/j.cell.2026.08.015"]
+        if type_source(mcns_type) != DEFAULT_TYPE_SOURCE:
+            def_xrefs.extend(source_map.loc[type_source(mcns_type), "xrefs"].split("|"))
         if cell_types["transmitter_pred"].notnull()[mcns_type]:
             def_xrefs.append("FlyBase:FBrf0259490")
         if cell_types["flywire_type"].notnull()[mcns_type]:

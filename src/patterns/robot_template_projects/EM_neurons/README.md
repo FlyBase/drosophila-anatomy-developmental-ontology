@@ -104,6 +104,7 @@ other connectomes:
 | `exclude_hemilineage` | `TRUE` drops the hemilineage (also dropped when grouped members disagree) |
 | `cross_check_comment` | appended to the comment (e.g. conflicting neurotransmitter predictions) |
 | `transmitter_pred` | left blank when the datasets disagree |
+| `type_source` | key into `sources/male_cns/source_map.tsv` naming the publication that defined the type, where that is not the male-CNS dataset paper; blank defaults to `male_cns`. The definition opening and the comment cite that paper and its xrefs are added, while the connectivity, hemilineage and neurotransmitter statements keep the male-CNS citation, since they are read off the volume |
 
 In `sources/male_cns/broad_type_map.tsv`, `label_style` sets the label: blank
 (default) gives `adult <text> neuron <type>`; `number` gives
