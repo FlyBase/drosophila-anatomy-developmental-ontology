@@ -119,6 +119,17 @@ already entails a dendrite in the adult pharynx and the value does not say
 which sensillum, and `pm` because motor neurons have no sensory dendrite.
 Without the cache the build still runs and asserts neither.
 
+A peripheral sensory neuron takes its input at the dendrite, not at a
+synapse, so no `receives synaptic input in region` axiom or sentence is made
+for one, even where the volume shows postsynapses on its terminals. The test
+is the cached `superclass` containing "sensory"; motor and central neurons
+are unaffected.
+
+`broad_type_map.tsv` `text` is wrapped by the builder as
+"adult <text> neuron <type>", so write it without "adult" and without
+"neuron": "pharyngeal gustatory receptor" gives
+"adult pharyngeal gustatory receptor neuron PhG2".
+
 In `sources/male_cns/broad_type_map.tsv`, `label_style` sets the label: blank
 (default) gives `adult <text> neuron <type>`; `number` gives
 `adult <text> neuron <digits>` (as hemibrain/FlyWire `AVLP001`); `symbol` gives

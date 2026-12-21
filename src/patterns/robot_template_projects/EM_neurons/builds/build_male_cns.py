@@ -116,7 +116,8 @@ def build_template(db_path):
     if os.path.exists(ann_path):
         annotations = pd.read_csv(ann_path, sep="\t", dtype=str)
     else:
-        annotations = pd.DataFrame(columns=["mcns_type", "subclass", "entry_nerve", "exit_nerve"])
+        annotations = pd.DataFrame(columns=["mcns_type", "superclass", "subclass",
+                                            "entry_nerve", "exit_nerve"])
     subclass_map = pd.read_csv(_proj("EM_neurons", "sources", "male_cns", "subclass_FBbt_map.tsv"),
                                sep="\t", dtype=str).set_index("term")
     nerve_map = pd.read_csv(_proj("EM_neurons", "sources", "shared", "nerve_FBbt_map.tsv"),
@@ -276,6 +277,12 @@ def build_template(db_path):
                     out.append(hit)
         return sorted(set(out))
 
+    def is_sensory(mcns_type):
+        """A peripheral sensory neuron. Its input is the stimulus at the
+        dendrite, not a synapse, so no receives-input axiom is asserted even
+        where the volume shows postsynapses on its terminals."""
+        return any("sensory" in v for v in _ann(mcns_type, "superclass"))
+
     def sens_dend_ids(mcns_type):
         return _lookup(_ann(mcns_type, "subclass"), subclass_map, "FBbt_id")
 
@@ -300,9 +307,10 @@ def build_template(db_path):
         return f" It {' and '.join(parts)} (Berg et al., 2026)."
 
     def def_writer(mcns_type):
-        ipsi_post = get_region_ids(mcns_type, "ipsilateral", "inputs")
-        contra_post = get_region_ids(mcns_type, "contralateral", "inputs")
-        nolat_post = get_region_ids(mcns_type, "no_laterality", "inputs")
+        sensory = is_sensory(mcns_type)
+        ipsi_post = [] if sensory else get_region_ids(mcns_type, "ipsilateral", "inputs")
+        contra_post = [] if sensory else get_region_ids(mcns_type, "contralateral", "inputs")
+        nolat_post = [] if sensory else get_region_ids(mcns_type, "no_laterality", "inputs")
         ipsi_pre = get_region_ids(mcns_type, "ipsilateral", "outputs")
         contra_pre = get_region_ids(mcns_type, "contralateral", "outputs")
         nolat_pre = get_region_ids(mcns_type, "no_laterality", "outputs")
@@ -413,6 +421,9 @@ def build_template(db_path):
         lambda row: "|".join(p for p in (row["additional_parents"], row["type_parent"]) if pd.notna(p) and p), axis=1)
 
     cell_types["inputs"] = connectivity_inputs_nolat.apply(lambda x: "|".join(x))
+    # Peripheral sensory neurons: see is_sensory(). Their postsynapses are not
+    # how they take their input, so no receives-input axiom is asserted.
+    cell_types.loc[[t for t in cell_types.index if is_sensory(t)], "inputs"] = ""
     cell_types["outputs"] = connectivity_outputs_nolat.apply(lambda x: "|".join(x))
     cell_types["laterality"] = laterality.apply(lambda x: "PATO:0000618" if "contralateral" in x else "")
 
