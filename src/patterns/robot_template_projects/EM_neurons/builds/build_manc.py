@@ -274,6 +274,11 @@ def build_template():
             definition_components.append(f"{soma_text} in the {region} (Berg et al., 2026).")
             row["Def_xrefs"] += "|doi:10.1016/j.cell.2026.08.015"
 
+        if "asserted_parents" in new_cell_FBbt_ids.columns:
+            extra = new_cell_FBbt_ids["asserted_parents"][i]
+            if isinstance(extra, str) and extra.strip():
+                Parents_list.extend(extra.split("|"))
+
         row["Parents"] = "|".join([x for x in Parents_list if isinstance(x, str)])
         row["Projection_bundles"] = "|".join([x for x in projection_bundles if isinstance(x, str)])
         row["Definition"] = " ".join(definition_components)
