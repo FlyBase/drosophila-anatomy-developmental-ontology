@@ -100,7 +100,7 @@ def build_template():
     region_FBbt_map = pd.read_csv(_src("region_FBbt_map.tsv"), sep="\t", index_col="term")
     region_FBbt_map.loc["multi", "FBbt_name"] = "multiple regions"
     tract_FBbt_map = pd.read_csv(_src("tract_FBbt_map.tsv"), sep="\t", index_col="term")
-    nt_go_map = pd.read_csv(_src("nt_GO_map.tsv"), sep="\t", index_col="term")
+    nt_go_map = pd.read_csv(_shared("nt_GO_map.tsv"), sep="\t", index_col="term")
     # Brain soma locations for DN types from the male CNS (fetch/fetch_manc_dn_soma.py);
     # MANC itself has no brain, so DNs otherwise get no soma location.
     dn_soma_path = _src("dn_soma_male_cns.tsv")

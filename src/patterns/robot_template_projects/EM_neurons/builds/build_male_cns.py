@@ -32,9 +32,6 @@ import EM_common as em  # noqa: E402
 
 CONNECTIVITY_THRESHOLD = 10
 TRACT_RE = r"\bconnective\b|\bnerve\b(?! cord)"   # region names that are fibre tracts
-NT_CVS = {"acetylcholine": "GO:0014055", "GABA": "GO:0061534", "glutamate": "GO:0061535",
-          "dopamine": "GO:0061527", "serotonin": "GO:0060096", "octopamine": "GO:0061540",
-          "tyramine": "GO:0061546"}
 # Optional new_types.tsv columns: mcns_members ('|' male-CNS types grouped
 # under one term), banc_type (BANC name, for citation), exclude_inputs /
 # exclude_outputs ('|' FBbt region ids another connectome contradicts),
@@ -294,7 +291,7 @@ def build_template(db_path):
         definition = opening_writer(mcns_type)
         definition += hemilineage + input_def + output_def
         if cell_types["transmitter_pred"].notna().loc[mcns_type]:
-            definition += (f" Its predicted neurotransmitter is {cell_types.loc[mcns_type, 'transmitter_pred']} "
+            definition += (f" Its predicted neurotransmitter is {em.neurotransmitter_display(cell_types.loc[mcns_type, 'transmitter_pred'])} "
                            "(Eckstein et al., 2024; Berg et al., 2026).")
         return definition
 
@@ -347,7 +344,8 @@ def build_template(db_path):
     cell_types["definition"] = cell_types.index.to_series().apply(def_writer)
     cell_types["Xref_def"] = cell_types.index.to_series().apply(xref_generator)
     cell_types["comment"] = cell_types.index.to_series().apply(comment_writer)
-    cell_types["NT"] = cell_types["transmitter_pred"].map(NT_CVS)
+    cell_types["NT"] = (cell_types["transmitter_pred"].apply(em.neurotransmitter_go)
+                        .replace("", np.nan))
 
     cell_types["broad_type"] = cell_types.index.to_series().apply(get_name_trunk)
     cell_types = cell_types.reset_index(drop=False)

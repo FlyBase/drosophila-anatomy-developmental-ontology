@@ -25,7 +25,6 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 import EM_common as em  # noqa: E402
 
 CONNECTIVITY_THRESHOLD = 10
-NT_CVS = {"acetylcholine": "GO:0014055", "GABA": "GO:0061534", "glutamate": "GO:0061535"}
 MATSLIAH_REVISED_OL_TYPES = {
     "Cm18", "Cm20", "Cm29", "Cm31a", "Cm31b", "Cm32", "Cm34", "Cm35",
     "Li31", "Li32", "Li33", "Li38", "Li39",
@@ -187,7 +186,7 @@ def build_template(db_path):
             definition = f"Adult {broad_type} neuron of the {OL_type} group (Nern et al., 2025)."
         definition += hemilineage + input_def + output_def
         if cell_types["transmitter_pred"].notna().loc[OL_type]:
-            definition += (f" Its predicted neurotransmitter is {cell_types.loc[OL_type, 'transmitter_pred']} "
+            definition += (f" Its predicted neurotransmitter is {em.neurotransmitter_display(cell_types.loc[OL_type, 'transmitter_pred'])} "
                            "(Eckstein et al., 2024; Nern et al., 2025).")
         if int(round(av_cells, 0)) == 1:
             definition += " There is one of these cells per hemisphere (Nern et al., 2025)."
@@ -245,7 +244,8 @@ def build_template(db_path):
     cell_types["definition"] = cell_types.index.to_series().apply(def_writer)
     cell_types["Xref_def"] = cell_types.index.to_series().apply(xref_generator)
     cell_types["comment"] = cell_types.index.to_series().apply(comment_writer)
-    cell_types["NT"] = cell_types["transmitter_pred"].map(NT_CVS)
+    cell_types["NT"] = (cell_types["transmitter_pred"].apply(em.neurotransmitter_go)
+                        .replace("", pd.NA))
 
     cell_types["broad_type"] = cell_types.index.to_series().apply(get_name_trunk)
     cell_types = cell_types.reset_index(drop=False)
