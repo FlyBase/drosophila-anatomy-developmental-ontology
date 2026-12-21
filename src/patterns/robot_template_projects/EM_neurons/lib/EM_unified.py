@@ -201,6 +201,12 @@ def to_unified(native_df, connectome):
     out = pd.DataFrame("", index=range(len(src)), columns=UNIFIED_COLS)
     out["TYPE"] = "owl:Class"
     for unified_col, spec in COLUMN_MAPS[connectome].items():
+        # A native column a builder only writes for some datasets (the
+        # peripheral ones, say) may be absent from an older template; treat a
+        # missing column as blank rather than failing the whole build.
+        wanted = spec if isinstance(spec, (list, tuple)) else [spec]
+        if any(c not in src.columns for c in wanted):
+            continue
         if isinstance(spec, (list, tuple)):
             out[unified_col] = [
                 _join(vals) for vals in zip(*[src[c] for c in spec])
