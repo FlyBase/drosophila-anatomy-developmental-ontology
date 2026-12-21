@@ -29,8 +29,9 @@ EM_neurons/
 │   ├── hemibrain/          # new_cell_types, new_ALLNs, hemibrain_1-1_ROI_mapping, glomerulus_names
 │   ├── flywire/            # FBbt_ID-cell_type, neuropil_map, superclasses, lineage_map,
 │   │                       #   + gitignored: Supplemental_file1_neuron_annotations.tsv, *.feather
-│   ├── male_cns/           # new_types, broad_type_map
-│   └── optic_lobe/         # new_types, broad_type_map, OL_ROI_mapping
+│   ├── male_cns/           # new_types, broad_type_map, source_map
+│   ├── optic_lobe/         # new_types, broad_type_map, OL_ROI_mapping
+│   └── shared/             # maps used by more than one dataset: nerve_FBbt_map
 ├── fetch/                  # opt-in neuPrint/FlyWire fetch scripts
 │   ├── neuprint_common.py
 │   └── fetch_{hemibrain,male_cns,optic_lobe,flywire_neuropils}.py

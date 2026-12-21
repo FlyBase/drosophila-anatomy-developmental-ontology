@@ -29,6 +29,12 @@ def _src(*parts):
     return os.path.normpath(os.path.join(here, "..", "sources", "manc", *parts))
 
 
+def _shared(*parts):
+    """Path to a file in sources/shared/ (maps used by more than one dataset)."""
+    here = os.path.dirname(os.path.abspath(__file__))
+    return os.path.normpath(os.path.join(here, "..", "sources", "shared", *parts))
+
+
 def cv_lookup(term, mapping):
     try:
         fbbt_id = mapping.loc[term, "FBbt_id"]
@@ -89,7 +95,7 @@ def build_template():
     hemilineage_notch_FBbt_map = pd.read_csv(_src("hemilineage_notch_FBbt_map.tsv"), sep="\t", index_col="term")
     hemilineage_nb_FBbt_map = pd.read_csv(_src("hemilineage_nb_FBbt_map.tsv"), sep="\t", index_col="term")
     birthtime_FBbt_map = pd.read_csv(_src("birthtime_FBbt_map.tsv"), sep="\t", index_col="term")
-    nerve_FBbt_map = pd.read_csv(_src("nerve_FBbt_map.tsv"), sep="\t", index_col="term")
+    nerve_FBbt_map = pd.read_csv(_shared("nerve_FBbt_map.tsv"), sep="\t", index_col="term")
     neuromere_FBbt_map = pd.read_csv(_src("neuromere_FBbt_map.tsv"), sep="\t", index_col="term")
     region_FBbt_map = pd.read_csv(_src("region_FBbt_map.tsv"), sep="\t", index_col="term")
     region_FBbt_map.loc["multi", "FBbt_name"] = "multiple regions"
