@@ -130207,19 +130207,6 @@ property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002
 property_value: http://purl.org/dc/terms/date "2026-12-16T10:00:00Z" xsd:dateTime
 
 [Term]
-id: FBbt:00053757
-name: Ir52a neuron of leg tarsal taste bristle
-def: "Gustatory receptor neuron that innervates a tarsal taste bristle of the leg and terminates in the leg neuropils of the thoracic neuromeres without ascending to the brain (Tastekin et al., 2026). It expresses Ir52a and Ir52b and can detect pheromones, but does not express fruitless (Luo et al., 2024; Tastekin et al., 2026)." [FlyBase:FBrf0261101, FlyBase:FBrf0266311]
-comment: Tastekin et al. (2026) show the correspondence of LgLG2 to the fruitless-negative, Ir52a- and Ir52b-expressing neurons described by Luo et al. (2024), by matching EM morphologies to light images of cells expressing Ir52a-GAL4.
-synonym: "LgLG2" EXACT [FlyBase:FBrf0266311]
-is_a: FBbt:00047769 ! leg taste bristle segmental tarsal chemosensory neuron
-relationship: RO:0002215 GO:0043695 ! capable of detection of pheromone
-relationship: RO:0002292 http://flybase.org/reports/FBgn0034023 ! expresses Ir52a
-relationship: RO:0002292 http://flybase.org/reports/FBgn0050469 ! expresses Ir52b
-property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
-property_value: http://purl.org/dc/terms/date "2026-12-16T10:00:00Z" xsd:dateTime
-
-[Term]
 id: FBbt:00053758
 name: Gr64e neuron of the adult pharynx
 def: "Gustatory receptor neuron of the adult pharynx that expresses Gr64e (Chen and Dahanukar, 2017; Tastekin et al., 2026)." [FlyBase:FBrf0237413, FlyBase:FBrf0266311]
@@ -188823,6 +188810,29 @@ property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002
 property_value: http://purl.org/dc/terms/date "2024-05-10T12:00:00Z" xsd:dateTime
 is_obsolete: true
 replaced_by: FBbt:20011189
+
+[Term]
+id: FBbt:20011233
+name: obsolete adult SNch05 neuron
+def: "Adult chemosensory neuron of the SNch05 group (Takemura et al., 2024; Marin et al., 2024). It receives input in the leg and sends output to the leg neuropil (Takemura et al., 2024; Marin et al., 2024). Its predicted neurotransmitter is glutamate (Eckstein et al., 2024). There are approximately 240 of these cells per organism (Takemura et al., 2024; Marin et al., 2024)." [doi:10.7554/eLife.96084.1, doi:10.7554/eLife.97766.1, doi:10.7554/eLife.97769.1, FlyBase:FBrf0259490]
+comment: Uncharacterized putative cell type from Marin et al. (2024), based on MANC v1.2.1 data (Takemura et al., 2024) from NeuPrint. Obsoleted: Tastekin et al. (2026) - FlyBase:FBrf0266311 assign all of these cells to their LgLG1 type, the pheromone-sensing neurons of the leg (FBbt:00052294). SNch05 accounts for most but not all of the LgLG1 cells, the remainder falling in MANC SNch07 and in cells MANC leaves unnamed.
+property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
+property_value: http://purl.org/dc/terms/date "2024-05-10T12:00:00Z" xsd:dateTime
+is_obsolete: true
+replaced_by: FBbt:00052294
+
+[Term]
+id: FBbt:20011234
+name: Ir52a neuron of leg tarsal taste bristle
+def: "Gustatory receptor neuron that innervates a tarsal taste bristle of the leg and terminates in the leg neuropils of the thoracic neuromeres without ascending to the brain (Tastekin et al., 2026). It expresses Ir52a and Ir52b and can detect pheromones, but does not express fruitless (Luo et al., 2024; Tastekin et al., 2026)." [FlyBase:FBrf0261101, FlyBase:FBrf0266311]
+comment: Tastekin et al. (2026) show the correspondence of LgLG2 to the fruitless-negative, Ir52a- and Ir52b-expressing neurons described by Luo et al. (2024), by matching EM morphologies to light images of cells expressing Ir52a-GAL4.
+synonym: "LgLG2" EXACT [FlyBase:FBrf0266311]
+is_a: FBbt:00047769 ! leg taste bristle segmental tarsal chemosensory neuron
+relationship: RO:0002215 GO:0043695 ! capable of detection of pheromone
+relationship: RO:0002292 http://flybase.org/reports/FBgn0034023 ! expresses Ir52a
+relationship: RO:0002292 http://flybase.org/reports/FBgn0050469 ! expresses Ir52b
+property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
+property_value: http://purl.org/dc/terms/date "2026-12-16T10:00:00Z" xsd:dateTime
 
 [Term]
 id: FBbt:20011330
