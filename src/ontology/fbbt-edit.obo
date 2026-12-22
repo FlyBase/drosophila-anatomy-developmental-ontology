@@ -117117,7 +117117,7 @@ def: "Male-specific gustatory receptor neuron of the prothoracic leg that expres
 comment: No fru/ppk23 cells in T2 or T3 legs (Toda et al., 2012) or proboscis (Thistle et al., 2012) or female T1 legs (Toda et al., 2012). Includes some cells that detect female pheromones (Toda et al., 2012) and some that detect male pheromones (Zhang et al., 2022 - FBrf0252940).
 subset: cur
 synonym: "male ppk23+fru+ neuron" EXACT [FlyBase:FBrf0218960]
-is_a: FBbt:00005106 ! neuron
+is_a: FBbt:00052294 ! adult pheromone-sensing ppk23 neuron of leg
 relationship: RO:0000053 PATO:0060002 ! has characteristic male-specific
 relationship: RO:0002100 FBbt:00004663 ! has soma location prothoracic leg
 relationship: RO:0002216 GO:0008049 ! capable of part of male courtship behavior
@@ -117159,21 +117159,24 @@ property_value: http://purl.org/dc/terms/date "2022-08-22T15:48:51Z" xsd:dateTim
 
 [Term]
 id: FBbt:00052294
-name: adult pheromone-sensing neuron of leg
-def: "Gustatory neuron of the leg that detects pheromones (Thistle et al., 2012). It expresses ppk23, which is necessary, but not sufficient, for pheromone detection (Thistle et al., 2012). In each bristle where these cells are found, generally one cell will respond to male pheromones and a second will respond to female pheromones (Thistle et al., 2012; Kallman et al., 2015)." [FlyBase:FBrf0218411, FlyBase:FBrf0218960, FlyBase:FBrf0230436]
+name: adult pheromone-sensing ppk23 neuron of leg
+def: "Gustatory neuron of the leg that detects pheromones and expresses ppk23 (Thistle et al., 2012). In each bristle where these cells are found, generally one cell will respond to male pheromones and a second will respond to female pheromones (Thistle et al., 2012; Kallman et al., 2015)." [FlyBase:FBrf0218411, FlyBase:FBrf0218960, FlyBase:FBrf0230436]
 comment: Distinct from the Gr68a and Gr32a cells (Thistle et al., 2012; Toda et al., 2012). Tastekin et al. (2026) - FlyBase:FBrf0266311 match these cells to the LgLG1 type of their leg local gustatory receptor neuron classification, which has the courtship-promoting neuron PPN1 as its top downstream partner. They subtype LgLG1 into LgLG1a and LgLG1b by predicted neurotransmitter release, acetylcholine or glutamate, and assign these to the ppk25-negative and ppk25-positive populations respectively by elimination. These subtypes may correspond to the male and female pheromone-sensing neurons of the leg, but their projection fields overlap, cells without a neurotransmitter prediction are left unassigned, and the relative numbers of the two subtypes are not consistent between connectomes.
 subset: cur
 synonym: "leg ppk23 neuron" EXACT [FlyBase:FBrf0218411]
+is_a: FBbt:00047095 ! adult neuron
+relationship: RO:0002100 FBbt:00004640 ! has soma location leg
 relationship: RO:0002292 http://flybase.org/reports/FBgn0030844 ! expresses ppk23
+relationship: RO:0013007 FBbt:00007409 ! has sensory dendrite in leg taste bristle
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2022-08-23T10:56:11Z" xsd:dateTime
 
 [Term]
 id: FBbt:00052295
-name: adult pheromone-sensing neuron of mesothoracic leg
-def: "Adult pheromone sensing neuron that has its soma and sensory dendrite in the mesothoracic leg (Thistle et al., 2012). There are approximately 18 of these per male mesothoracic leg (Toda et al., 2012)." [FlyBase:FBrf0218411, FlyBase:FBrf0218960]
+name: adult pheromone-sensing ppk23 neuron of mesothoracic leg
+def: "Adult pheromone sensing ppk23 neuron that has its soma and sensory dendrite in the mesothoracic leg (Thistle et al., 2012). There are approximately 18 of these per male mesothoracic leg (Toda et al., 2012)." [FlyBase:FBrf0218411, FlyBase:FBrf0218960]
 subset: cur
-intersection_of: FBbt:00058247 ! adult pheromone-sensing neuron
+intersection_of: FBbt:00052294 ! adult pheromone-sensing ppk23 neuron of leg
 intersection_of: RO:0002100 FBbt:00004685 ! has soma location mesothoracic leg
 relationship: RO:0013007 FBbt:00004253 ! has sensory dendrite in prothoracic leg taste bristle
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
@@ -117181,10 +117184,10 @@ property_value: http://purl.org/dc/terms/date "2022-08-23T11:03:11Z" xsd:dateTim
 
 [Term]
 id: FBbt:00052296
-name: adult pheromone-sensing neuron of prothoracic leg
-def: "Adult pheromone sensing neuron that has its soma and sensory dendrite in the prothoracic leg (Thistle et al., 2012). There are approximately 42 of these per male prothoracic leg and 28 per female prothoracic leg (Toda et al., 2012)." [FlyBase:FBrf0218411, FlyBase:FBrf0218960]
+name: adult pheromone-sensing ppk23 neuron of prothoracic leg
+def: "Adult pheromone sensing ppk23 neuron that has its soma and sensory dendrite in the prothoracic leg (Thistle et al., 2012). There are approximately 42 of these per male prothoracic leg and 28 per female prothoracic leg (Toda et al., 2012)." [FlyBase:FBrf0218411, FlyBase:FBrf0218960]
 subset: cur
-intersection_of: FBbt:00058247 ! adult pheromone-sensing neuron
+intersection_of: FBbt:00052294 ! adult pheromone-sensing ppk23 neuron of leg
 intersection_of: RO:0002100 FBbt:00004663 ! has soma location prothoracic leg
 relationship: RO:0013007 FBbt:00004363 ! has sensory dendrite in mesothoracic leg taste bristle
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
@@ -117192,10 +117195,10 @@ property_value: http://purl.org/dc/terms/date "2022-08-23T11:21:29Z" xsd:dateTim
 
 [Term]
 id: FBbt:00052297
-name: adult pheromone-sensing neuron of metathoracic leg
-def: "Adult pheromone sensing neuron that has its soma and sensory dendrite in the metathoracic leg (Thistle et al., 2012). There are approximately 23 of these per male metathoracic leg (Toda et al., 2012)." [FlyBase:FBrf0218411, FlyBase:FBrf0218960]
+name: adult pheromone-sensing ppk23 neuron of metathoracic leg
+def: "Adult pheromone sensing ppk23 neuron that has its soma and sensory dendrite in the metathoracic leg (Thistle et al., 2012). There are approximately 23 of these per male metathoracic leg (Toda et al., 2012)." [FlyBase:FBrf0218411, FlyBase:FBrf0218960]
 subset: cur
-intersection_of: FBbt:00058247 ! adult pheromone-sensing neuron
+intersection_of: FBbt:00052294 ! adult pheromone-sensing ppk23 neuron of leg
 intersection_of: RO:0002100 FBbt:00004707 ! has soma location metathoracic leg
 relationship: RO:0013007 FBbt:00004421 ! has sensory dendrite in metathoracic leg taste bristle
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
@@ -117213,12 +117216,12 @@ property_value: http://purl.org/dc/terms/date "2022-08-23T12:07:26Z" xsd:dateTim
 
 [Term]
 id: FBbt:00052299
-name: adult female pheromone-sensing neuron of leg
-def: "Adult gustatory neuron of the leg that detects female pheromones (Thistle et al., 2012; Kallman et al., 2015). It can be distinguished from male-pheromone-detecting cells based on its expression of ppk25 (Kallman et al., 2015). It is glutamatergic (Kallman et al., 2015). These cells do not ascend to the brain (Kallman et al., 2015)." [FlyBase:FBrf0218411, FlyBase:FBrf0230436]
+name: adult female pheromone-sensing ppk23 neuron of leg
+def: "Adult gustatory ppk23+ neuron of the leg that detects female pheromones (Thistle et al., 2012; Kallman et al., 2015). It can be distinguished from male-pheromone-detecting ppk23+ cells based on its expression of ppk25 (Kallman et al., 2015). It is glutamatergic (Kallman et al., 2015). These cells do not ascend to the brain (Kallman et al., 2015)." [FlyBase:FBrf0218411, FlyBase:FBrf0230436]
 subset: cur
 synonym: "F cell of leg" EXACT [FlyBase:FBrf0230436]
 synonym: "leg PPK23+ PPK25+ neuron" EXACT [FlyBase:FBrf0230436]
-is_a: FBbt:00052294 ! adult pheromone-sensing neuron of leg
+is_a: FBbt:00052294 ! adult pheromone-sensing ppk23 neuron of leg
 relationship: RO:0002215 GO:0061535 ! capable of glutamate secretion, neurotransmission
 relationship: RO:0002292 http://flybase.org/reports/FBgn0053349 ! expresses ppk25
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
@@ -117226,23 +117229,23 @@ property_value: http://purl.org/dc/terms/date "2022-08-23T15:47:18Z" xsd:dateTim
 
 [Term]
 id: FBbt:00052300
-name: adult male pheromone-sensing neuron of leg
-def: "Adult gustatory neuron of the leg that detects male pheromones (Thistle et al., 2012; Kallman et al., 2015). It can be distinguished from female pheromone-detecting cells based on its lack of expression of ppk25 (Kallman et al., 2015). Some of these cells project to the subesophageal zone (Kallman et al., 2015)." [FlyBase:FBrf0218411, FlyBase:FBrf0230436]
+name: adult male pheromone-sensing ppk23 neuron of leg
+def: "Adult ppk23+ gustatory neuron of the leg that detects male pheromones (Thistle et al., 2012; Kallman et al., 2015). It can be distinguished from female pheromone-detecting ppk23+ cells based on its lack of expression of ppk25 (Kallman et al., 2015). Some of these cells project to the subesophageal zone (Kallman et al., 2015)." [FlyBase:FBrf0218411, FlyBase:FBrf0230436]
 comment: Not glutamatergic (Kallman et al., 2015).
 subset: cur
 synonym: "leg PPK23+ PPK25- neuron" EXACT [FlyBase:FBrf0230436]
 synonym: "M cell of leg" EXACT [FlyBase:FBrf0230436]
-is_a: FBbt:00052294 ! adult pheromone-sensing neuron of leg
+is_a: FBbt:00052294 ! adult pheromone-sensing ppk23 neuron of leg
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2022-08-23T15:52:00Z" xsd:dateTime
 
 [Term]
 id: FBbt:00052301
-name: adult pheromone-sensing CCAP neuron of leg
-def: "Adult pheromone-sensing neuron of the leg that expresses crustacean cardioactive peptide (CCAP), which it releases in the ventral nerve cord (Zhang et al., 2022)." [FlyBase:FBrf0252940]
+name: adult pheromone-sensing ppk23/CCAP neuron of leg
+def: "Adult pheromone-sensing ppk23 neuron of the leg that expresses crustacean cardioactive peptide (CCAP), which it releases in the ventral nerve cord (Zhang et al., 2022)." [FlyBase:FBrf0252940]
 comment: Some of these cells express fruitless and some are male pheromone-detecting (Zhang et al., 2022). Only studied in males by Zhang et al. (2022).
 synonym: "CCAP/PPK23 cell of leg" EXACT [FlyBase:FBrf0252940]
-intersection_of: FBbt:00052294 ! adult pheromone-sensing neuron of leg
+intersection_of: FBbt:00052294 ! adult pheromone-sensing ppk23 neuron of leg
 intersection_of: RO:0002292 http://flybase.org/reports/FBgn0039007 ! expresses CCAP
 relationship: RO:0002131 FBbt:00004052 ! overlaps adult ventral nerve cord
 relationship: RO:0002215 GO:0030072 ! capable of peptide hormone secretion
@@ -130207,19 +130210,6 @@ property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002
 property_value: http://purl.org/dc/terms/date "2026-12-16T10:00:00Z" xsd:dateTime
 
 [Term]
-id: FBbt:00053757
-name: Ir52a neuron of leg tarsal taste bristle
-def: "Gustatory receptor neuron that innervates a tarsal taste bristle of the leg and terminates in the leg neuropils of the thoracic neuromeres without ascending to the brain (Tastekin et al., 2026). It expresses Ir52a and Ir52b and can detect pheromones, but does not express fruitless (Luo et al., 2024; Tastekin et al., 2026)." [FlyBase:FBrf0261101, FlyBase:FBrf0266311]
-comment: Tastekin et al. (2026) show the correspondence of LgLG2 to the fruitless-negative, Ir52a- and Ir52b-expressing neurons described by Luo et al. (2024), by matching EM morphologies to light images of cells expressing Ir52a-GAL4.
-synonym: "LgLG2" EXACT [FlyBase:FBrf0266311]
-is_a: FBbt:00047769 ! leg taste bristle segmental tarsal chemosensory neuron
-relationship: RO:0002215 GO:0043695 ! capable of detection of pheromone
-relationship: RO:0002292 http://flybase.org/reports/FBgn0034023 ! expresses Ir52a
-relationship: RO:0002292 http://flybase.org/reports/FBgn0050469 ! expresses Ir52b
-property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
-property_value: http://purl.org/dc/terms/date "2026-12-16T10:00:00Z" xsd:dateTime
-
-[Term]
 id: FBbt:00053758
 name: Gr64e neuron of the adult pharynx
 def: "Gustatory receptor neuron of the adult pharynx that expresses Gr64e (Chen and Dahanukar, 2017; Tastekin et al., 2026)." [FlyBase:FBrf0237413, FlyBase:FBrf0266311]
@@ -130253,6 +130243,15 @@ relationship: RO:0002292 http://flybase.org/reports/FBgn0259187 ! expresses Ir60
 relationship: RO:0013007 FBbt:00004146 ! has sensory dendrite in adult labral sense organ
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2026-12-16T10:00:00Z" xsd:dateTime
+
+[Term]
+id: FBbt:00053761
+name: ascending sugar-sensing neuron of the leg
+def: "Sensory neuron that responds to sugars, innervates a taste bristle in the leg and ascends to the subesophageal zone (Tastekin et al., 2026). It expresses Gr61a (Tastekin et al., 2026)." [FlyBase:FBrf0266311]
+comment: Tastekin et al. (2026) divide the sugar-sensing neurons of the leg into this ascending type, LgAG2, to which they assign Gr61a-GAL4 expression, and the segmental type LgLG4 (FBbt:20011239), to which they assign Gr64f-GAL4 and Ir56b-GAL4 expression and which terminates in the leg neuropils. In MANC these cells fall within SAch01 (FBbt:20011228), which also covers LgAG3-9.
+synonym: "LgAG2" EXACT [FlyBase:FBrf0266311]
+property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
+property_value: http://purl.org/dc/terms/date "2026-12-22T12:00:00Z" xsd:dateTime
 
 [Term]
 id: FBbt:00057000
@@ -188823,6 +188822,38 @@ property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002
 property_value: http://purl.org/dc/terms/date "2024-05-10T12:00:00Z" xsd:dateTime
 is_obsolete: true
 replaced_by: FBbt:20011189
+
+[Term]
+id: FBbt:20011233
+name: obsolete adult SNch05 neuron
+def: "Adult chemosensory neuron of the SNch05 group (Takemura et al., 2024; Marin et al., 2024). It receives input in the leg and sends output to the leg neuropil (Takemura et al., 2024; Marin et al., 2024). Its predicted neurotransmitter is glutamate (Eckstein et al., 2024). There are approximately 240 of these cells per organism (Takemura et al., 2024; Marin et al., 2024)." [doi:10.7554/eLife.96084.1, doi:10.7554/eLife.97766.1, doi:10.7554/eLife.97769.1, FlyBase:FBrf0259490]
+comment: Uncharacterized putative cell type from Marin et al. (2024), based on MANC v1.2.1 data (Takemura et al., 2024) from NeuPrint. Obsoleted: Tastekin et al. (2026) - FlyBase:FBrf0266311 assign all of these cells to their LgLG1 type, the pheromone-sensing neurons of the leg (FBbt:00052294). SNch05 accounts for most but not all of the LgLG1 cells, the remainder falling in MANC SNch07 and in cells MANC leaves unnamed.
+property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
+property_value: http://purl.org/dc/terms/date "2024-05-10T12:00:00Z" xsd:dateTime
+is_obsolete: true
+replaced_by: FBbt:00052294
+
+[Term]
+id: FBbt:20011234
+name: Ir52a neuron of leg tarsal taste bristle
+def: "Gustatory receptor neuron that innervates a tarsal taste bristle of the leg and expresses Ir52a and Ir52b (Luo et al., 2024; Tastekin et al., 2026). It can detect pheromones, but does not express fruitless (Luo et al., 2024). It terminates in the leg neuropils of the thoracic neuromeres without ascending to the brain (Tastekin et al., 2026)." [FlyBase:FBrf0261101, FlyBase:FBrf0266311]
+comment: Tastekin et al. (2026) show the correspondence of LgLG2 to the fruitless-negative, Ir52a- and Ir52b-expressing neurons described by Luo et al. (2024), by matching EM morphologies to light images of cells expressing Ir52a-GAL4.
+synonym: "LgLG2" EXACT [FlyBase:FBrf0266311]
+is_a: FBbt:00047769 ! leg taste bristle segmental tarsal chemosensory neuron
+relationship: RO:0002215 GO:0043695 ! capable of detection of pheromone
+relationship: RO:0002292 http://flybase.org/reports/FBgn0034023 ! expresses Ir52a
+relationship: RO:0002292 http://flybase.org/reports/FBgn0050469 ! expresses Ir52b
+property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
+property_value: http://purl.org/dc/terms/date "2026-12-16T10:00:00Z" xsd:dateTime
+
+[Term]
+id: FBbt:20011239
+name: segmental sugar-sensing neuron of the leg
+def: "Sensory neuron that responds to sugars, innervates a taste bristle in the leg and terminates in the leg neuropils of the thoracic neuromeres without ascending to the brain (Tastekin et al., 2026). It expresses Gr64f and Ir56b (Tastekin et al., 2026)." [FlyBase:FBrf0266311]
+comment: Tastekin et al. (2026) divide the sugar-sensing neurons of the leg into the ascending type LgAG2 (FBbt:00053761), to which they assign Gr61a-GAL4 expression, and this segmental type, to which they assign Gr64f-GAL4 and Ir56b-GAL4 expression. This type corresponds exactly to MANC SNch11 (Takemura et al., 2024); the two names are used for the same set of cells. Cell type identified in multiple EM datasets (Marin et al., 2024; Berg et al., 2026).
+synonym: "LgLG4" EXACT [FlyBase:FBrf0266311]
+property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
+property_value: http://purl.org/dc/terms/date "2026-12-22T12:00:00Z" xsd:dateTime
 
 [Term]
 id: FBbt:20011330

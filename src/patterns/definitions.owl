@@ -7,8 +7,8 @@ Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 
 
 Ontology(<http://purl.obolibrary.org/obo/fbbt/patterns/definitions.owl>
-<http://purl.obolibrary.org/obo/fbbt/releases/2026-12-17/patterns/definitions.owl>
-Annotation(owl:versionInfo "2026-12-17")
+<http://purl.obolibrary.org/obo/fbbt/releases/2026-12-22/patterns/definitions.owl>
+Annotation(owl:versionInfo "2026-12-22")
 
 Declaration(Class(<http://flybase.org/reports/FBgn0004652>))
 Declaration(Class(<http://flybase.org/reports/FBgn0023523>))
@@ -4000,6 +4000,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00047756>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00047757>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00047767>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00047768>))
+Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00047769>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00047770>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00047771>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00047772>))
@@ -6474,7 +6475,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00053747>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00053748>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00053749>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00053750>))
-Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00053757>))
+Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00053761>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00058016>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00058017>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00058018>))
@@ -8953,6 +8954,8 @@ Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_10005349>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_10005369>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_20003767>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_20003824>))
+Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_20011234>))
+Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_20011239>))
 Declaration(Class(<http://purl.obolibrary.org/obo/GO_0002790>))
 Declaration(Class(<http://purl.obolibrary.org/obo/GO_0003022>))
 Declaration(Class(<http://purl.obolibrary.org/obo/GO_0003031>))
@@ -34816,9 +34819,8 @@ SubClassOf(<http://purl.obolibrary.org/obo/FBbt_00052290> ObjectSomeValuesFrom(<
 
 # Class: <http://purl.obolibrary.org/obo/FBbt_00052294> (<http://purl.obolibrary.org/obo/FBbt_00052294>)
 
-EquivalentClasses(<http://purl.obolibrary.org/obo/FBbt_00052294> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/FBbt_00005106> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002215> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/GO_0043695> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/GO_0007600>))) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0013007> <http://purl.obolibrary.org/obo/FBbt_00007409>)))
-SubClassOf(<http://purl.obolibrary.org/obo/FBbt_00052294> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002100> <http://purl.obolibrary.org/obo/FBbt_00004640>))
-SubClassOf(<http://purl.obolibrary.org/obo/FBbt_00052294> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002215> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/GO_0009593> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/GO_0007600>))))
+SubClassOf(<http://purl.obolibrary.org/obo/FBbt_00052294> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002215> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/GO_0009593> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/GO_0050909>))))
+SubClassOf(<http://purl.obolibrary.org/obo/FBbt_00052294> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002215> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/GO_0043695> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/GO_0007600>))))
 
 # Class: <http://purl.obolibrary.org/obo/FBbt_00052298> (<http://purl.obolibrary.org/obo/FBbt_00052298>)
 
@@ -39269,10 +39271,9 @@ AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/FBbt_00053750> "N
 EquivalentClasses(<http://purl.obolibrary.org/obo/FBbt_00053750> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/FBbt_00047105> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002202> <http://purl.obolibrary.org/obo/FBbt_00001391>)))
 SubClassOf(<http://purl.obolibrary.org/obo/FBbt_00053750> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002100> <http://purl.obolibrary.org/obo/FBbt_00007114>))
 
-# Class: <http://purl.obolibrary.org/obo/FBbt_00053757> (<http://purl.obolibrary.org/obo/FBbt_00053757>)
+# Class: <http://purl.obolibrary.org/obo/FBbt_00053761> (<http://purl.obolibrary.org/obo/FBbt_00053761>)
 
-SubClassOf(<http://purl.obolibrary.org/obo/FBbt_00053757> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002215> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/GO_0009593> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/GO_0050909>))))
-SubClassOf(<http://purl.obolibrary.org/obo/FBbt_00053757> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002215> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/GO_0043695> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/GO_0007600>))))
+EquivalentClasses(<http://purl.obolibrary.org/obo/FBbt_00053761> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/FBbt_00047768> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002215> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/GO_0009593> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/GO_0050916>)))))
 
 # Class: <http://purl.obolibrary.org/obo/FBbt_00058016> (<http://purl.obolibrary.org/obo/FBbt_00058016>)
 
@@ -49500,6 +49501,15 @@ SubClassOf(<http://purl.obolibrary.org/obo/FBbt_20003767> ObjectSomeValuesFrom(<
 EquivalentClasses(<http://purl.obolibrary.org/obo/FBbt_20003824> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/FBbt_00007383> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002202> <http://purl.obolibrary.org/obo/FBbt_00050038>) ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0013005> <http://purl.obolibrary.org/obo/FBbt_00003932>)))
 SubClassOf(<http://purl.obolibrary.org/obo/FBbt_20003824> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002101> <http://purl.obolibrary.org/obo/FBbt_00003985>))
 SubClassOf(<http://purl.obolibrary.org/obo/FBbt_20003824> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002215> <http://purl.obolibrary.org/obo/GO_0014055>))
+
+# Class: <http://purl.obolibrary.org/obo/FBbt_20011234> (<http://purl.obolibrary.org/obo/FBbt_20011234>)
+
+SubClassOf(<http://purl.obolibrary.org/obo/FBbt_20011234> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002215> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/GO_0009593> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/GO_0050909>))))
+SubClassOf(<http://purl.obolibrary.org/obo/FBbt_20011234> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002215> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/GO_0043695> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/GO_0007600>))))
+
+# Class: <http://purl.obolibrary.org/obo/FBbt_20011239> (<http://purl.obolibrary.org/obo/FBbt_20011239>)
+
+EquivalentClasses(<http://purl.obolibrary.org/obo/FBbt_20011239> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/FBbt_00047769> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002215> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/GO_0009593> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/GO_0050916>)))))
 
 
 AnnotationAssertion(<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> <http://purl.obolibrary.org/obo/FBbt_00001404> "lineage NB1-3 neuroblast")
