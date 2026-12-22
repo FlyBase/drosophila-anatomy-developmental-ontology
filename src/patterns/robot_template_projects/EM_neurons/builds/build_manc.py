@@ -29,6 +29,12 @@ def _src(*parts):
     return os.path.normpath(os.path.join(here, "..", "sources", "manc", *parts))
 
 
+def _shared(*parts):
+    """Path to a file in sources/shared/ (maps used by more than one dataset)."""
+    here = os.path.dirname(os.path.abspath(__file__))
+    return os.path.normpath(os.path.join(here, "..", "sources", "shared", *parts))
+
+
 def cv_lookup(term, mapping):
     try:
         fbbt_id = mapping.loc[term, "FBbt_id"]
@@ -89,12 +95,12 @@ def build_template():
     hemilineage_notch_FBbt_map = pd.read_csv(_src("hemilineage_notch_FBbt_map.tsv"), sep="\t", index_col="term")
     hemilineage_nb_FBbt_map = pd.read_csv(_src("hemilineage_nb_FBbt_map.tsv"), sep="\t", index_col="term")
     birthtime_FBbt_map = pd.read_csv(_src("birthtime_FBbt_map.tsv"), sep="\t", index_col="term")
-    nerve_FBbt_map = pd.read_csv(_src("nerve_FBbt_map.tsv"), sep="\t", index_col="term")
+    nerve_FBbt_map = pd.read_csv(_shared("nerve_FBbt_map.tsv"), sep="\t", index_col="term")
     neuromere_FBbt_map = pd.read_csv(_src("neuromere_FBbt_map.tsv"), sep="\t", index_col="term")
     region_FBbt_map = pd.read_csv(_src("region_FBbt_map.tsv"), sep="\t", index_col="term")
     region_FBbt_map.loc["multi", "FBbt_name"] = "multiple regions"
     tract_FBbt_map = pd.read_csv(_src("tract_FBbt_map.tsv"), sep="\t", index_col="term")
-    nt_go_map = pd.read_csv(_src("nt_GO_map.tsv"), sep="\t", index_col="term")
+    nt_go_map = pd.read_csv(_shared("nt_GO_map.tsv"), sep="\t", index_col="term")
     # Brain soma locations for DN types from the male CNS (fetch/fetch_manc_dn_soma.py);
     # MANC itself has no brain, so DNs otherwise get no soma location.
     dn_soma_path = _src("dn_soma_male_cns.tsv")
@@ -267,6 +273,11 @@ def build_template():
             soma_text = "Its soma is" if cell_count == 1 else "Their somas are"
             definition_components.append(f"{soma_text} in the {region} (Berg et al., 2026).")
             row["Def_xrefs"] += "|doi:10.1016/j.cell.2026.08.015"
+
+        if "asserted_parents" in new_cell_FBbt_ids.columns:
+            extra = new_cell_FBbt_ids["asserted_parents"][i]
+            if isinstance(extra, str) and extra.strip():
+                Parents_list.extend(extra.split("|"))
 
         row["Parents"] = "|".join([x for x in Parents_list if isinstance(x, str)])
         row["Projection_bundles"] = "|".join([x for x in projection_bundles if isinstance(x, str)])

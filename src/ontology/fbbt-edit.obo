@@ -34902,7 +34902,7 @@ relationship: RO:0002150 FBbt:00004048 ! continuous with adult stomodeal nerve
 [Term]
 id: FBbt:00004022
 name: dorsal cibarial sense organ neuron
-def: "Gustatory receptor neuron that innervates the dorsal cibarial sense organ of the adult pharynx." [FlyBase:FBrf0074012, FlyBase:FBrf0208984]
+def: "Gustatory receptor neuron that innervates the dorsal cibarial sense organ of the adult pharynx. There are 6 of these cells per organ, in 2 sensilla (Chen and Dahanukar, 2017)." [FlyBase:FBrf0074012, FlyBase:FBrf0208984, FlyBase:FBrf0237413]
 subset: cur
 synonym: "DCSO GRN" EXACT [FlyBase:FBrf0200422]
 
@@ -34914,6 +34914,7 @@ subset: cur
 synonym: "cibarial pump muscle 11 motor neuron" EXACT []
 synonym: "cibarial pump muscle neuron" RELATED []
 synonym: "MN11" EXACT [FlyBase:FBrf0218050]
+synonym: "MN11D" EXACT [FlyBase:FBrf0266311]
 synonym: "pharyngeal motor neuron" BROAD [FlyBase:FBrf0105335]
 synonym: "proboscis motor neuron mn11D" EXACT [FlyBase:FBrf0246028]
 synonym: "procurrent nerve" RELATED []
@@ -73173,8 +73174,10 @@ property_value: http://purl.org/dc/terms/date "2018-10-03T13:44:21Z" xsd:dateTim
 id: FBbt:00047768
 name: leg taste bristle ascending tarsal chemosensory neuron
 def: "Gustatory neuron that innervates a tarsal taste bristle and ascends via the cervical connective to the brain. This includes all gustatory receptor-expressing leg taste bristle chemosensory neurons that do not express Gr5a (Kwon et al., 2014, Thoma et al., 2016, Tsubouchi et al., 2017)." [FlyBase:FBrf0225914, FlyBase:FBrf0231007, FlyBase:FBrf0237124]
+comment: Tastekin et al. (2026) - FlyBase:FBrf0266311 call this class the leg ascending gustatory receptor neurons (lgAGRNs), defined as those that project directly to the subesophageal zone via the cervical connective, and divide it into nine connectivity types, LgAG1-9.
 synonym: "atGRN" EXACT [FlyBase:FBrf0231007]
 synonym: "leg gustatory sensillum primary neuron of brain" EXACT [FlyBase:FBrf0237124]
+synonym: "lgAGRN" EXACT [FlyBase:FBrf0266311]
 synonym: "Lgs1NB" EXACT [FlyBase:FBrf0237124]
 relationship: RO:0002131 FBbt:00003624 ! overlaps adult brain
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
@@ -73184,7 +73187,9 @@ property_value: http://purl.org/dc/terms/date "2018-10-03T13:47:29Z" xsd:dateTim
 id: FBbt:00047769
 name: leg taste bristle segmental tarsal chemosensory neuron
 def: "Gustatory neuron of the adult that innervates a tarsal taste bristle, projects to the ventral part of a single leg neuropil, and does not ascend to the brain (Thoma et al., 2016, Tsubouchi et al., 2017). This includes all leg taste bristle chemosensory neurons that express Gr5a (Kwon et al., 2014, Thoma et al., 2016)." [FlyBase:FBrf0225914, FlyBase:FBrf0231007, FlyBase:FBrf0237124]
+comment: Tastekin et al. (2026) - FlyBase:FBrf0266311 call this class the leg local gustatory receptor neurons (lgLGRNs), defined as those that terminate in the leg neuropils of the three thoracic neuromeres, and divide it into eight types, LgLG1-8. LgLG1-4 are found in all legs, while LgLG5-8 are foreleg-specific. They note that the male-specific taste bristles of the foreleg house neurons with bilateral projections, in contrast to the other leg taste bristles.
 synonym: "leg gustatory sensillum primary neuron of thorax" EXACT []
+synonym: "lgLGRN" EXACT [FlyBase:FBrf0266311]
 synonym: "Lgs1NT" EXACT [FlyBase:FBrf0237124]
 synonym: "non-ascending leg taste bristle chemosensory neuron" EXACT [FlyBase:FBrf0237124]
 synonym: "stGRN" EXACT [FlyBase:FBrf0231007]
@@ -76158,7 +76163,10 @@ property_value: http://purl.org/dc/terms/date "2018-12-14T11:51:27Z" xsd:dateTim
 [Term]
 id: FBbt:00048014
 name: adult Ir56d neuron of labellar taste peg
-def: "Adult Ir56d-expressing neuron that innervates labellar taste pegs. It responds to carbonated solutions and short- and medium-chain fatty acids and projects to anterior maxillary sensory zone 1 (AMS1) of the subesophageal zone (Tauber et al., 2017; Sanchez-Alcaniz et al., 2018)." [FlyBase:FBrf0237287, FlyBase:FBrf0240321]
+def: "Adult Ir56d-expressing neuron that innervates labellar taste pegs. It responds to carbonated solutions and short- and medium-chain fatty acids and projects to anterior maxillary sensory zone 1 (AMS1) of the subesophageal zone (Tauber et al., 2017; Sanchez-Alcaniz et al., 2018). Its projections have a claw-like pattern (Tastekin et al., 2026)." [FlyBase:FBrf0237287, FlyBase:FBrf0240321, FlyBase:FBrf0266311]
+comment: Tastekin et al. (2026) match these cells to the claw taste peg gustatory receptor neuron (claw tpGRN) type, whose projections match both Ir56d-GAL4 and Gr64e-GAL4 patterns. They propose that the additional row of taste pegs found in females is innervated exclusively by these cells.
+synonym: "claw tpGRN" EXACT [FlyBase:FBrf0266311]
+synonym: "ctpGRN" EXACT [FlyBase:FBrf0266311]
 synonym: "E409 neuron" RELATED [FlyBase:FBrf0200608, FlyBase:FBrf0240321]
 intersection_of: FBbt:00048013 ! adult ionotropic receptor neuron Ir56d
 intersection_of: RO:0013007 FBbt:00004163 ! has sensory dendrite in labellar taste peg
@@ -76394,7 +76402,7 @@ property_value: http://purl.org/dc/terms/date "2019-01-15T09:41:01Z" xsd:dateTim
 [Term]
 id: FBbt:00048037
 name: Ir60b neuron of adult labral sensillum 7
-def: "Chemosensory neuron that has a dendrite in sensillum 7 of the adult labral sense organ and expresses Ionotropic receptor 60b. It responds specifically to sucrose and glucose and inhibits feeding. There is one (bilateral) pair of these neurons." [FlyBase:FBrf0235240]
+def: "Chemosensory neuron that has a dendrite in sensillum 7 of the adult labral sense organ and expresses Ionotropic receptor 60b (Joseph et al., 2017). It also expresses Ir94f and Ir94h (Joseph et al., 2017). It responds specifically to sucrose and glucose and inhibits feeding (Joseph et al., 2017). There is one (bilateral) pair of these neurons per organism (Joseph et al., 2017)." [FlyBase:FBrf0235240]
 synonym: "L7-7" EXACT [FlyBase:FBrf0237413]
 intersection_of: FBbt:00048036 ! sweet taste neuron of adult labral sensillum 7
 intersection_of: RO:0002292 http://flybase.org/reports/FBgn0259185 ! expresses Ir60b
@@ -76405,9 +76413,11 @@ property_value: http://purl.org/dc/terms/date "2019-01-15T09:52:49Z" xsd:dateTim
 [Term]
 id: FBbt:00048038
 name: Gr43a neuron of adult labral sensillum 7
-def: "Chemosensory neuron that has a dendrite in sensillum 7 of the adult labral sense organ and expresses Gustatory receptor 43a and other sweet taste receptors. It responds to a variety of sugars and promotes feeding. There are two (bilateral) pairs of these neurons." [FlyBase:FBrf0227933, FlyBase:FBrf0235240]
+def: "Chemosensory neuron that has a dendrite in sensillum 7 of the adult labral sense organ and co-expresses Gustatory receptor 43a and Gustatory receptor 64e, along with other members of the sweet receptor clade (LeDue et al., 2015). It responds to a variety of sugars and promotes feeding. There are two (bilateral) pairs of these neurons per organism." [FlyBase:FBrf0227933, FlyBase:FBrf0235240]
+comment: Tastekin et al. (2026) - FlyBase:FBrf0266311 include these cells, together with the ventral cibarial sense organ neurons V1 and V2, in their PhG1 type.
 synonym: "L7-1" NARROW [FlyBase:FBrf0237413]
 synonym: "L7-2" NARROW [FlyBase:FBrf0237413]
+is_a: FBbt:00053758 ! Gr64e neuron of the adult pharynx
 intersection_of: FBbt:00048036 ! sweet taste neuron of adult labral sensillum 7
 intersection_of: RO:0002292 http://flybase.org/reports/FBgn0041243 ! expresses Gr43a
 relationship: RO:0002216 GO:2000253 ! capable of part of positive regulation of feeding behavior
@@ -77491,7 +77501,7 @@ property_value: http://purl.org/dc/terms/date "2021-01-29T15:52:27Z" xsd:dateTim
 [Term]
 id: FBbt:00048143
 name: Gr2a neuron of adult labral sensillum 7
-def: "Chemosensory neuron that has a dendrite in sensillum 7 of the adult labral sense organ and expresses Gustatory receptor 2a, as well as other taste receptors (Chen and Dahanukar, 2017). Its axon terminals are in the subesophageal zone (Kim et al., 2017). It is involved in the aversive response to high salt concentrations (Kim et al., 2017). There is one (bilateral) pair of these neurons (Chen and Dahanukar, 2017)." [FlyBase:FBrf0235764, FlyBase:FBrf0237413]
+def: "Chemosensory neuron that has a dendrite in sensillum 7 of the adult labral sense organ and expresses Gustatory receptor 2a, as well as other taste receptors (Chen and Dahanukar, 2017). Its axon terminals are in the subesophageal zone (Kim et al., 2017). It is involved in the aversive response to high salt concentrations (Kim et al., 2017). There is one (bilateral) pair of these neurons per organism (Chen and Dahanukar, 2017)." [FlyBase:FBrf0235764, FlyBase:FBrf0237413]
 synonym: "L7-3" EXACT [FlyBase:FBrf0237413]
 is_a: FBbt:00100044 ! high salt/bitter-sensing neuron
 intersection_of: FBbt:00100098 ! chemosensory neuron of adult labral sensillum 7
@@ -77503,8 +77513,9 @@ property_value: http://purl.org/dc/terms/date "2019-02-11T15:31:36Z" xsd:dateTim
 [Term]
 id: FBbt:00048144
 name: ventral cibarial sense organ neuron V1
-def: "Gustatory receptor neuron that innervates the ventral cibarial sense organ of the adult pharynx. There is one of these cells, which is unique among pharyngeal sense organ neurons in expressing Gr64c; it also expresses Gr43a, Gr64d and Gr64e (Chen and Dahanukar, 2017)." [FlyBase:FBrf0237413]
+def: "Gustatory receptor neuron that innervates the ventral cibarial sense organ of the adult pharynx. There is one (bilateral) pair of these cells per organism, which is unique among pharyngeal sense organ neurons in expressing Gr64c; it also expresses Gr43a, Gr64d and Gr64e (Chen and Dahanukar, 2017)." [FlyBase:FBrf0237413]
 synonym: "VCSO V1" EXACT [FlyBase:FBrf0237413]
+is_a: FBbt:00053758 ! Gr64e neuron of the adult pharynx
 intersection_of: FBbt:00110883 ! ventral cibarial sense organ neuron
 intersection_of: RO:0002292 http://flybase.org/reports/FBgn0045477 ! expresses Gr64c
 relationship: RO:0002292 http://flybase.org/reports/FBgn0035486 ! expresses Gr64d
@@ -77516,8 +77527,9 @@ property_value: http://purl.org/dc/terms/date "2019-02-12T09:17:14Z" xsd:dateTim
 [Term]
 id: FBbt:00048145
 name: ventral cibarial sense organ neuron V2
-def: "Gustatory receptor neuron that innervates the ventral cibarial sense organ of the adult pharynx. There is one of these cells, which is unique among pharyngeal sense organ neurons in expressing Ir94h; it also expresses Gr43a, Gr64d and Gr64e (Chen and Dahanukar, 2017)." [FlyBase:FBrf0237413]
+def: "Gustatory receptor neuron that innervates the ventral cibarial sense organ of the adult pharynx. There is one (bilateral) pair of these cells per organism, which is unique among pharyngeal sense organ neurons in expressing Ir94h; it also expresses Gr43a, Gr64d and Gr64e (Chen and Dahanukar, 2017)." [FlyBase:FBrf0237413]
 synonym: "VCSO V2" EXACT [FlyBase:FBrf0237413]
+is_a: FBbt:00053758 ! Gr64e neuron of the adult pharynx
 intersection_of: FBbt:00110883 ! ventral cibarial sense organ neuron
 intersection_of: RO:0002292 http://flybase.org/reports/FBgn0039080 ! expresses Ir94h
 relationship: RO:0002292 http://flybase.org/reports/FBgn0035486 ! expresses Gr64d
@@ -77529,7 +77541,7 @@ property_value: http://purl.org/dc/terms/date "2019-02-12T09:31:41Z" xsd:dateTim
 [Term]
 id: FBbt:00048146
 name: ventral cibarial sense organ neuron V3
-def: "Gustatory receptor neuron that innervates the ventral cibarial sense organ of the adult pharynx. There is one of these cells, which expresses Ir20a, Ir76b and Ir25a (Chen and Dahanukar, 2017)." [FlyBase:FBrf0237413]
+def: "Gustatory receptor neuron that innervates the ventral cibarial sense organ of the adult pharynx. There is one (bilateral) pair of these cells per organism, which expresses Ir20a, Ir76b and Ir25a (Chen and Dahanukar, 2017)." [FlyBase:FBrf0237413]
 synonym: "VCSO V3" EXACT [FlyBase:FBrf0237413]
 is_a: FBbt:00110883 ! ventral cibarial sense organ neuron
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
@@ -77538,7 +77550,7 @@ property_value: http://purl.org/dc/terms/date "2019-02-12T09:34:47Z" xsd:dateTim
 [Term]
 id: FBbt:00048147
 name: ventral cibarial sense organ neuron V4
-def: "Gustatory receptor neuron that innervates the ventral cibarial sense organ of the adult pharynx. There is one of these cells, which is unique among ventral cibarial sense organ neurons in expressing ppk28; it also expresses Ir20a and Ir25a (Chen and Dahanukar, 2017)." [FlyBase:FBrf0237413]
+def: "Gustatory receptor neuron that innervates the ventral cibarial sense organ of the adult pharynx. There is one (bilateral) pair of these cells per organism, which is unique among ventral cibarial sense organ neurons in expressing ppk28; it also expresses Ir20a and Ir25a (Chen and Dahanukar, 2017)." [FlyBase:FBrf0237413]
 synonym: "VCSO V4" EXACT [FlyBase:FBrf0237413]
 intersection_of: FBbt:00110883 ! ventral cibarial sense organ neuron
 intersection_of: RO:0002292 http://flybase.org/reports/FBgn0030795 ! expresses ppk28
@@ -77548,17 +77560,20 @@ property_value: http://purl.org/dc/terms/date "2019-02-12T09:36:02Z" xsd:dateTim
 [Term]
 id: FBbt:00048148
 name: ventral cibarial sense organ neuron V5
-def: "Gustatory receptor neuron that innervates the ventral cibarial sense organ of the adult pharynx. There is one of these cells, which is unique among pharyngeal sense organ neurons in expressing Gr22d; it also expresses a range of other Gustatory receptors and a few Ionotropic receptors (Chen and Dahanukar, 2017)." [FlyBase:FBrf0237413]
+def: "Gustatory receptor neuron that innervates the ventral cibarial sense organ of the adult pharynx. There is one (bilateral) pair of these cells per organism, which is unique among pharyngeal sense organ neurons in expressing Gr22d; it also expresses a range of other Gustatory receptors, including Gr77a, and a few Ionotropic receptors (Chen and Dahanukar, 2017)." [FlyBase:FBrf0237413]
+comment: Tastekin et al. (2026) - FlyBase:FBrf0266311 name these cells PhG15, which they match to the Gr77a-GAL4 projection pattern by visual comparison of confocal images. In the male CNS they are strongly connected to the motor neurons MN13 and MNx03.
+synonym: "PhG15" EXACT [FlyBase:FBrf0266311]
 synonym: "VCSO V5" EXACT [FlyBase:FBrf0237413]
 intersection_of: FBbt:00110883 ! ventral cibarial sense organ neuron
 intersection_of: RO:0002292 http://flybase.org/reports/FBgn0045498 ! expresses Gr22d
+relationship: RO:0002292 http://flybase.org/reports/FBgn0045474 ! expresses Gr77a
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2019-02-12T09:43:10Z" xsd:dateTime
 
 [Term]
 id: FBbt:00048149
 name: ventral cibarial sense organ neuron V6
-def: "Gustatory receptor neuron that innervates the ventral cibarial sense organ of the adult pharynx. There is one of these cells, which is unique among pharyngeal sense organ neurons in expressing Gr9a; it also expresses a range of other Gustatory receptors, as well as Ir11a and Ir25a (Chen and Dahanukar, 2017). It is involved in the detection of L-canavanine (Chen and Dahanukar, 2017)." [FlyBase:FBrf0237413]
+def: "Gustatory receptor neuron that innervates the ventral cibarial sense organ of the adult pharynx. There is one (bilateral) pair of these cells per organism, which is unique among pharyngeal sense organ neurons in expressing Gr9a; it also expresses a range of other Gustatory receptors, as well as Ir11a and Ir25a (Chen and Dahanukar, 2017). It is involved in the detection of L-canavanine (Chen and Dahanukar, 2017)." [FlyBase:FBrf0237413]
 synonym: "VCSO V6" EXACT [FlyBase:FBrf0237413]
 intersection_of: FBbt:00110883 ! ventral cibarial sense organ neuron
 intersection_of: RO:0002292 http://flybase.org/reports/FBgn0052693 ! expresses Gr9a
@@ -77568,7 +77583,7 @@ property_value: http://purl.org/dc/terms/date "2019-02-12T09:45:05Z" xsd:dateTim
 [Term]
 id: FBbt:00048150
 name: ventral cibarial sense organ neuron V7
-def: "Gustatory receptor neuron that innervates the ventral cibarial sense organ of the adult pharynx. There is one of these cells, which expresses a range of Gustatory receptors, as well as Ir11a and Ir25a (Chen and Dahanukar, 2017)." [FlyBase:FBrf0237413]
+def: "Gustatory receptor neuron that innervates the ventral cibarial sense organ of the adult pharynx. There is one (bilateral) pair of these cells per organism, which expresses a range of Gustatory receptors, as well as Ir11a and Ir25a (Chen and Dahanukar, 2017)." [FlyBase:FBrf0237413]
 synonym: "VCSO V7" EXACT [FlyBase:FBrf0237413]
 is_a: FBbt:00110883 ! ventral cibarial sense organ neuron
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
@@ -77577,7 +77592,7 @@ property_value: http://purl.org/dc/terms/date "2019-02-12T09:50:06Z" xsd:dateTim
 [Term]
 id: FBbt:00048151
 name: ventral cibarial sense organ neuron V8
-def: "Gustatory receptor neuron that innervates the ventral cibarial sense organ of the adult pharynx. There is one of these cells, which expresses Gr93d and Ir25a (Chen and Dahanukar, 2017)." [FlyBase:FBrf0237413]
+def: "Gustatory receptor neuron that innervates the ventral cibarial sense organ of the adult pharynx. There is one (bilateral) pair of these cells per organism, which expresses Gr93d and Ir25a (Chen and Dahanukar, 2017)." [FlyBase:FBrf0237413]
 synonym: "VCSO V8" EXACT [FlyBase:FBrf0237413]
 is_a: FBbt:00110883 ! ventral cibarial sense organ neuron
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
@@ -77587,6 +77602,7 @@ property_value: http://purl.org/dc/terms/date "2019-02-12T09:51:54Z" xsd:dateTim
 id: FBbt:00048152
 name: bitter-sensing neuron of labellar taste bristle
 def: "Gustatory receptor neuron of the labellum that responds to bitter stimuli and innervates a bitter-sensitive (short or intermediate) taste bristle. All of these cells express Gr66a, usually in combination with Gr32a, Gr33a and Gr89a (Weiss et al., 2011). Some of them also respond to high, aversive concentrations of salts (Liman et al., 2014; Freeman and Dahanukar, 2015; Jaeger et al., 2018). A subset also express TRPA1 and respond to hydrogen peroxide (Guntur et al., 2017)." [FlyBase:FBrf0212834, FlyBase:FBrf0229299, FlyBase:FBrf0229608, FlyBase:FBrf0234674, FlyBase:FBrf0240353, FlyBase:FBrf0248270]
+comment: Tastekin et al. (2026) - FlyBase:FBrf0266311 divide these cells into four connectivity types, LB1a-d, which they report as consistent with the four known functional classes found in most S- and I-type bristles. The correspondence between these connectivity types and the bristle-based subtypes of this term is not known.
 synonym: "bitter-sensing neuron of the labellum" EXACT []
 synonym: "Gr66a neuron of the labellum" EXACT []
 synonym: "labellar taste bristle type B gustatory receptor neuron" EXACT [FlyBase:FBrf0248270]
@@ -78214,9 +78230,10 @@ property_value: http://purl.org/dc/terms/date "2019-02-12T15:00:00Z" xsd:dateTim
 [Term]
 id: FBbt:00048209
 name: bitter-sensing neuron of the leg
-def: "Sensory neuron that responds to bitter stimuli and innervates a taste bristle in the leg. These are characterized by expression of gustatory receptors Gr33a, Gr39a.a, Gr58c and Gr89a (Ling et al., 2014)." [FlyBase:FBrf0225125]
-comment: Gr expression determined by an exhaustive Gr-GAL4 expression screen of all Gr genes (although Gr68a expression could not be reliably mapped) in neurons of all tarsal taste bristles of all legs (Ling et al., 2014).
+def: "Sensory neuron that responds to bitter stimuli and innervates a taste bristle in the leg. These are characterized by expression of gustatory receptors Gr33a, Gr39a.a, Gr58c and Gr89a (Ling et al., 2014). They also express Gr32a and have unbranched projections in the subesophageal zone (Tastekin et al., 2026)." [FlyBase:FBrf0225125, FlyBase:FBrf0266311]
+comment: Gr expression determined by an exhaustive Gr-GAL4 expression screen of all Gr genes (although Gr68a expression could not be reliably mapped) in neurons of all tarsal taste bristles of all legs (Ling et al., 2014). Tastekin et al. (2026) match these cells to the LgAG1 type of their leg ascending gustatory receptor neuron classification, based on the Gr33a-GAL4 expression pattern and its uniquely unbranched subesophageal zone projections. They are found in all legs and sense secreted cuticular hydrocarbons that inhibit conspecific male and interspecies courtship. Their top reciprocal partner is AN05B023a, a GABAergic neuron that inhibits the courtship-promoting neuron PPN1 (AN05B102a), which the authors propose as the route by which these cells suppress courtship. These are the ascending bitter-sensing cells, and are distinct from the ppk23-expressing leg pheromone-sensing neurons.
 synonym: "category IIIS neuron" BROAD [FlyBase:FBrf0225914]
+synonym: "LgAG1" EXACT [FlyBase:FBrf0266311]
 is_a: FBbt:00048301 ! adult ascending neuron
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2019-02-21T12:21:19Z" xsd:dateTime
@@ -78225,7 +78242,7 @@ property_value: http://purl.org/dc/terms/date "2019-02-21T12:21:19Z" xsd:dateTim
 id: FBbt:00048210
 name: sugar-sensing neuron of the leg
 def: "Sensory neuron that responds to sugars and innervates a taste bristle in the leg. These are characterized by expression of gustatory receptors Gr61a and Gr64f, with varying combinations of other Gr64 genes, Gr5a and Gr43a (Ling et al., 2014)." [FlyBase:FBrf0225125]
-comment: Gr expression determined by an exhaustive Gr-GAL4 expression screen of all Gr genes (although Gr68a expression could not be reliably mapped) in neurons of all tarsal taste bristles of all legs (Ling et al., 2014).
+comment: Gr expression determined by an exhaustive Gr-GAL4 expression screen of all Gr genes (although Gr68a expression could not be reliably mapped) in neurons of all tarsal taste bristles of all legs (Ling et al., 2014). Tastekin et al. (2026) - FlyBase:FBrf0266311 assign Gr61a-GAL4 expression to their LgAG2 type, which ascends to the subesophageal zone, and Gr64f-GAL4 and Ir56b-GAL4 expression to their LgLG4 type, which terminates in the leg neuropils. This suggests that the Gr61a- and Gr64f-expressing cells covered by this term differ in whether they ascend to the brain.
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
 property_value: http://purl.org/dc/terms/date "2019-02-21T13:47:00Z" xsd:dateTime
 
@@ -103169,6 +103186,7 @@ property_value: http://purl.org/dc/terms/date "2021-03-29T14:15:57Z" xsd:dateTim
 id: FBbt:00051181
 name: proboscis muscle 1 motor neuron
 def: "Motor neuron that innervates proboscis muscle 1, which retracts the rostrum (McKellar et al., 2020). Its soma is found in a ventral part of the cell body rind of the subesophageal zone (McKellar et al., 2020). It arborizes in the ventral subesophageal zone and travels to the proboscis via the labial nerve (McKellar et al., 2020)." [FlyBase:FBrf0246028]
+synonym: "MN1" EXACT [FlyBase:FBrf0266311]
 synonym: "proboscis motor neuron mn1" EXACT [FlyBase:FBrf0246028]
 is_a: FBbt:00005123 ! motor neuron
 relationship: RO:0002101 FBbt:00004028 ! fasciculates with adult labial nerve
@@ -103180,6 +103198,8 @@ property_value: http://purl.org/dc/terms/date "2021-03-29T15:39:45Z" xsd:dateTim
 id: FBbt:00051182
 name: proboscis muscle 2 dorsal motor neuron
 def: "Motor neuron that innervates proboscis muscle 2 dorsal, which retracts the rostrum (McKellar et al., 2020). Its soma is found in a ventral part of the cell body rind of the subesophageal zone (McKellar et al., 2020). It arborizes in the ventral subesophageal zone and travels to the proboscis via the labial nerve (McKellar et al., 2020)." [FlyBase:FBrf0246028]
+comment: Tastekin et al. (2026) - FlyBase:FBrf0266311 call this cell MN2Da. They apply the name MN2D to this cell together with MN2Db, a previously undescribed type whose target muscle they did not determine.
+synonym: "MN2Da" EXACT [FlyBase:FBrf0266311]
 synonym: "proboscis motor neuron mn2D" EXACT [FlyBase:FBrf0246028]
 is_a: FBbt:00005123 ! motor neuron
 relationship: RO:0002101 FBbt:00004028 ! fasciculates with adult labial nerve
@@ -103191,6 +103211,7 @@ property_value: http://purl.org/dc/terms/date "2021-03-29T15:44:22Z" xsd:dateTim
 id: FBbt:00051183
 name: proboscis muscle 2 ventral motor neuron
 def: "Motor neuron that innervates proboscis muscle 2 ventral, which retracts the rostrum (McKellar et al., 2020). Its soma is found in a ventral part of the cell body rind of the subesophageal zone (McKellar et al., 2020). It arborizes in the ventral subesophageal zone and travels to the proboscis via the labial nerve (McKellar et al., 2020)." [FlyBase:FBrf0246028]
+synonym: "MN2V" EXACT [FlyBase:FBrf0266311]
 synonym: "proboscis motor neuron mn2V" EXACT [FlyBase:FBrf0246028]
 is_a: FBbt:00005123 ! motor neuron
 relationship: RO:0002101 FBbt:00004028 ! fasciculates with adult labial nerve
@@ -103202,6 +103223,7 @@ property_value: http://purl.org/dc/terms/date "2021-03-29T15:45:20Z" xsd:dateTim
 id: FBbt:00051184
 name: proboscis muscle 3 medial motor neuron
 def: "Motor neuron that innervates medial fibers of proboscis muscle 3, which flexes the haustellum (McKellar et al., 2020). Its soma is found in a dorsal part of the cell body rind of the subesophageal zone and it arborizes in the ventral subesophageal zone (McKellar et al., 2020)." [FlyBase:FBrf0246028]
+synonym: "MN3M" EXACT [FlyBase:FBrf0266311]
 synonym: "proboscis motor neuron mn3M" EXACT [FlyBase:FBrf0246028]
 is_a: FBbt:00005123 ! motor neuron
 relationship: RO:0013009 FBbt:00051196 ! sends synaptic output to cell muscle cell of proboscis muscle 3 medial fiber
@@ -103212,6 +103234,7 @@ property_value: http://purl.org/dc/terms/date "2021-03-29T15:47:01Z" xsd:dateTim
 id: FBbt:00051185
 name: proboscis muscle 3 lateral motor neuron
 def: "Motor neuron that innervates lateral fibers of proboscis muscle 3, which flexes the haustellum (McKellar et al., 2020). Its soma is found in a dorsal part of the cell body rind of the subesophageal zone (McKellar et al., 2020). It arborizes in the ventral subesophageal zone and travels to the proboscis via the pharyngeal nerve (McKellar et al., 2020)." [FlyBase:FBrf0246028]
+synonym: "MN3L" EXACT [FlyBase:FBrf0266311]
 synonym: "proboscis motor neuron mn3L" EXACT [FlyBase:FBrf0246028]
 is_a: FBbt:00005123 ! motor neuron
 relationship: RO:0002101 FBbt:00004021 ! fasciculates with adult pharyngeal nerve
@@ -103223,6 +103246,8 @@ property_value: http://purl.org/dc/terms/date "2021-03-29T15:50:29Z" xsd:dateTim
 id: FBbt:00051186
 name: proboscis muscle 4 motor neuron
 def: "Motor neuron that innervates proboscis muscle 4, which extends the haustellum (McKellar et al., 2020). Its soma is found in a ventral part of the cell body rind of the subesophageal zone (McKellar et al., 2020). It arborizes in the ventral subesophageal zone and travels to the proboscis via the labial nerve (McKellar et al., 2020)." [FlyBase:FBrf0246028]
+comment: Tastekin et al. (2026) - FlyBase:FBrf0266311 call this cell MN4a. They apply the name MN4 to this cell together with MN4b, a previously undescribed type whose target muscle they did not determine.
+synonym: "MN4a" EXACT [FlyBase:FBrf0266311]
 synonym: "proboscis motor neuron mn4" EXACT [FlyBase:FBrf0246028]
 is_a: FBbt:00005123 ! motor neuron
 relationship: RO:0002101 FBbt:00004028 ! fasciculates with adult labial nerve
@@ -103234,6 +103259,7 @@ property_value: http://purl.org/dc/terms/date "2021-03-29T15:57:39Z" xsd:dateTim
 id: FBbt:00051187
 name: proboscis muscle 5 motor neuron
 def: "Motor neuron that innervates proboscis muscle 5, which opens the pharynx in the haustellum (McKellar et al., 2020). Its soma is found in a dorsal part of the cell body rind of the subesophageal zone (McKellar et al., 2020). It arborizes in the ventral subesophageal zone and travels to the proboscis via the pharyngeal nerve (McKellar et al., 2020)." [FlyBase:FBrf0246028]
+synonym: "MN5" EXACT [FlyBase:FBrf0266311]
 synonym: "proboscis motor neuron mn5" EXACT [FlyBase:FBrf0246028]
 is_a: FBbt:00005123 ! motor neuron
 relationship: RO:0002101 FBbt:00004021 ! fasciculates with adult pharyngeal nerve
@@ -103247,6 +103273,7 @@ name: proboscis muscle 6 motor neuron
 def: "Motor neuron that innervates proboscis muscle 6, which extends the labellum (McKellar et al., 2020). Its soma is found in a ventral part of the cell body rind of the subesophageal zone (McKellar et al., 2020). It arborizes in the ventral subesophageal zone and travels to the proboscis via the labial nerve (McKellar et al., 2020)." [FlyBase:FBrf0246028]
 comment: FlyWire CB0858 mapped to MN6 in Shiu et al. (2024) - FBrf0260565 supplement.
 synonym: "adult CB0858 neuron" EXACT [FlyBase:FBrf0260565]
+synonym: "MN6" EXACT [FlyBase:FBrf0266311]
 synonym: "proboscis motor neuron mn6" EXACT [FlyBase:FBrf0246028]
 is_a: FBbt:00005123 ! motor neuron
 relationship: RO:0002101 FBbt:00004028 ! fasciculates with adult labial nerve
@@ -103259,6 +103286,7 @@ property_value: http://purl.org/dc/terms/date "2021-03-30T05:37:46Z" xsd:dateTim
 id: FBbt:00051189
 name: proboscis muscle 7 motor neuron
 def: "Motor neuron that innervates proboscis muscle 7, which opens the labellum (McKellar et al., 2020). Its soma is found in a ventral part of the cell body rind of the subesophageal zone (McKellar et al., 2020). It arborizes in the ventral subesophageal zone and travels to the proboscis via the labial nerve (McKellar et al., 2020)." [FlyBase:FBrf0246028]
+synonym: "MN7" EXACT [FlyBase:FBrf0266311]
 synonym: "proboscis motor neuron mn7" EXACT [FlyBase:FBrf0246028]
 is_a: FBbt:00005123 ! motor neuron
 relationship: RO:0002101 FBbt:00004028 ! fasciculates with adult labial nerve
@@ -103272,6 +103300,7 @@ name: proboscis muscle 8 motor neuron
 def: "Motor neuron that innervates proboscis muscle 8, which opens the pharynx in the haustellum (McKellar et al., 2020). Its soma is found in a ventral part of the cell body rind of the subesophageal zone (McKellar et al., 2020). It arborizes in the ventral subesophageal zone and travels to the proboscis via the labial nerve (McKellar et al., 2020)." [FlyBase:FBrf0246028]
 comment: FlyWire CB0911 mapped to MN8 in Shiu et al. (2024) - FBrf0260565 supplement.
 synonym: "adult CB0911 neuron" EXACT [FlyBase:FBrf0260565]
+synonym: "MN8" EXACT [FlyBase:FBrf0266311]
 synonym: "proboscis motor neuron mn8" EXACT [FlyBase:FBrf0246028]
 is_a: FBbt:00005123 ! motor neuron
 relationship: RO:0002101 FBbt:00004028 ! fasciculates with adult labial nerve
@@ -103284,6 +103313,7 @@ property_value: http://purl.org/dc/terms/date "2021-03-30T05:40:21Z" xsd:dateTim
 id: FBbt:00051191
 name: proboscis muscle 10 motor neuron
 def: "Motor neuron that innervates proboscis muscle 10, which opens the pharynx at its junction with the esophagus (Rajashekhar and Singh, 1994; McKellar et al., 2020). Its soma is found in a dorsal part of the cell body rind of the subesophageal zone (McKellar et al., 2020). It arborizes in the dorsal subesophageal zone and exits the brain via the pharyngeal nerve (McKellar et al., 2020)." [FlyBase:FBrf0246028]
+synonym: "MN10" EXACT [FlyBase:FBrf0266311]
 synonym: "proboscis motor neuron mn10" EXACT [FlyBase:FBrf0246028]
 is_a: FBbt:00005123 ! motor neuron
 relationship: RO:0002101 FBbt:00004021 ! fasciculates with adult pharyngeal nerve
@@ -103295,6 +103325,7 @@ property_value: http://purl.org/dc/terms/date "2021-03-30T05:41:59Z" xsd:dateTim
 id: FBbt:00051192
 name: proboscis muscle 11 ventral motor neuron
 def: "Motor neuron that innervates proboscis muscle 11 ventral, which opens the pharynx in the rostrum (McKellar et al., 2020). Its soma is found in a dorsal part of the cell body rind of the subesophageal zone (McKellar et al., 2020). It arborizes in the dorsal subesophageal zone and exits the brain via the pharyngeal nerve (McKellar et al., 2020)." [FlyBase:FBrf0246028]
+synonym: "MN11V" EXACT [FlyBase:FBrf0266311]
 synonym: "proboscis motor neuron mn11V" EXACT [FlyBase:FBrf0246028]
 is_a: FBbt:00005123 ! motor neuron
 relationship: RO:0002101 FBbt:00004021 ! fasciculates with adult pharyngeal nerve
@@ -103317,6 +103348,7 @@ property_value: http://purl.org/dc/terms/date "2021-03-30T05:44:47Z" xsd:dateTim
 id: FBbt:00051194
 name: proboscis muscle 13 motor neuron
 def: "Motor neuron that innervates proboscis muscle 13, which opens the junction between the salivary duct and the pharynx in the rostrum (McKellar et al., 2020). Its soma is found in a ventral part of the cell body rind of the subesophageal zone (McKellar et al., 2020). It arborizes in the dorsal subesophageal zone, with its dendrites extending to the esophageal foramen, and exits the brain via the labial nerve (McKellar et al., 2020)." [FlyBase:FBrf0246028]
+synonym: "MN13" EXACT [FlyBase:FBrf0266311]
 synonym: "proboscis motor neuron mn13" EXACT [FlyBase:FBrf0246028]
 is_a: FBbt:00005123 ! motor neuron
 relationship: RO:0002101 FBbt:00004028 ! fasciculates with adult labial nerve
@@ -115872,8 +115904,10 @@ property_value: http://purl.org/dc/terms/date "2022-05-24T10:31:54Z" xsd:dateTim
 [Term]
 id: FBbt:00052186
 name: Ir94e neuron of large labellar taste bristle
-def: "Labellar gustatory receptor neuron that expresses Ir94e (Jaeger et al., 2018). There is one of these in each large taste bristle of the labellum and it is responsive to low concentrations of salt (Jaeger et al., 2018) and compounds found on male genitals (Taisz et al., 2023)." [FlyBase:FBrf0240353, FlyBase:FBrf0256726]
+def: "Labellar gustatory receptor neuron that expresses Ir94e (Jaeger et al., 2018). There is one of these in each large taste bristle of the labellum and it is responsive to low concentrations of salt (Jaeger et al., 2018) and compounds found on male genitals (Taisz et al., 2023). Its projections are mostly ipsilateral, with a single distinctive dorsolateral branch (Tastekin et al., 2026)." [FlyBase:FBrf0240353, FlyBase:FBrf0256726, FlyBase:FBrf0266311]
+comment: Tastekin et al. (2026) match these cells to the LB1e type of their labellar bristle gustatory receptor neuron classification, based on the resemblance of the Ir94e-GAL4 projection pattern to LB1e. Although these cells mediate attraction to low salt, LB1e clusters with the canonical bitter-sensing labellar gustatory receptor neurons by downstream connectivity and shares their synaptic partners, which the authors relate to the mild aversion to amino acids such as glutamate.
 synonym: "labellar taste bristle type E gustatory receptor neuron" EXACT [FlyBase:FBrf0248270]
+synonym: "LB1e" EXACT [FlyBase:FBrf0266311]
 synonym: "type E GRN of labellum" EXACT [FlyBase:FBrf0248270]
 is_a: FBbt:00100043 ! low salt-sensing neuron of labellar taste bristle
 intersection_of: FBbt:00005106 ! neuron
@@ -117127,7 +117161,7 @@ property_value: http://purl.org/dc/terms/date "2022-08-22T15:48:51Z" xsd:dateTim
 id: FBbt:00052294
 name: adult pheromone-sensing neuron of leg
 def: "Gustatory neuron of the leg that detects pheromones (Thistle et al., 2012). It expresses ppk23, which is necessary, but not sufficient, for pheromone detection (Thistle et al., 2012). In each bristle where these cells are found, generally one cell will respond to male pheromones and a second will respond to female pheromones (Thistle et al., 2012; Kallman et al., 2015)." [FlyBase:FBrf0218411, FlyBase:FBrf0218960, FlyBase:FBrf0230436]
-comment: Distinct from the Gr68a and Gr32a cells (Thistle et al., 2012; Toda et al., 2012).
+comment: Distinct from the Gr68a and Gr32a cells (Thistle et al., 2012; Toda et al., 2012). Tastekin et al. (2026) - FlyBase:FBrf0266311 match these cells to the LgLG1 type of their leg local gustatory receptor neuron classification, which has the courtship-promoting neuron PPN1 as its top downstream partner. They subtype LgLG1 into LgLG1a and LgLG1b by predicted neurotransmitter release, acetylcholine or glutamate, and assign these to the ppk25-negative and ppk25-positive populations respectively by elimination. These subtypes may correspond to the male and female pheromone-sensing neurons of the leg, but their projection fields overlap, cells without a neurotransmitter prediction are left unassigned, and the relative numbers of the two subtypes are not consistent between connectomes.
 subset: cur
 synonym: "leg ppk23 neuron" EXACT [FlyBase:FBrf0218411]
 relationship: RO:0002292 http://flybase.org/reports/FBgn0030844 ! expresses ppk23
@@ -119289,9 +119323,11 @@ property_value: http://purl.org/dc/terms/date "2023-01-25T12:56:47Z" xsd:dateTim
 id: FBbt:00052561
 name: high salt-sensing neuron of labellar taste bristle
 def: "Gustatory receptor neuron that innervates a taste bristle of the labellum and responds to high concentrations of cations, including sodium and potassium (Montell, 2021). These neurons can be found innervating short and large sensilla and they express ppk23 (Montell, 2021)." [FlyBase:FBrf0248270]
+comment: Tastekin et al. (2026) - FlyBase:FBrf0266311 match these cells to the LB3d type of their labellar bristle gustatory receptor neuron classification. They report that LB3d putatively matches the glutamatergic Ir7c-GAL4 and ppk23-GAL4 neurons involved in high salt avoidance, and that it is morphologically similar to Ir47a-GAL4 neurons, which overlap with ppk23-GAL4 expression. Although LB3d is aversive, its downstream connectivity overlaps with that of appetitive labellar subtypes, and the authors suggest it may inhibit neurons in attractive circuits by glutamatergic signaling.
 synonym: "cation-sensing GRN of labellum" EXACT [FlyBase:FBrf0248270]
 synonym: "cation-sensing gustatory receptor neuron of labellum" EXACT [FlyBase:FBrf0248270]
 synonym: "labellar taste bristle type D gustatory receptor neuron" EXACT [FlyBase:FBrf0248270]
+synonym: "LB3d" EXACT [FlyBase:FBrf0266311]
 synonym: "type D GRN of labellum" EXACT [FlyBase:FBrf0248270]
 is_a: FBbt:00100044 ! high salt/bitter-sensing neuron
 relationship: RO:0002292 http://flybase.org/reports/FBgn0030844 ! expresses ppk23
@@ -130158,6 +130194,67 @@ property_value: http://purl.org/dc/terms/date "2026-12-10T12:00:00Z" xsd:dateTim
 property_value: IAO:0000233 "https://github.com/FlyBase/drosophila-anatomy-developmental-ontology/issues/2267" xsd:anyURI
 
 [Term]
+id: FBbt:00053756
+name: dorsal labellar taste peg chemosensory neuron
+def: "Chemosensory neuron that innervates a labellar taste peg and has dorsal projections that are absent from other labellar taste peg chemosensory neurons (Tastekin et al., 2026). It expresses Gr5a and Ir60d (Tastekin et al., 2026)." [FlyBase:FBrf0266311]
+comment: Tastekin et al. (2026) identified two labellar taste peg gustatory receptor neuron types by clustering on downstream connectivity in both male and female brains, and named this one the dorsal taste peg GRN (dtpGRN) after its dorsal projections. They matched it to the Gr5a-GAL4 and Ir60d-GAL4 expression patterns by visual comparison of confocal images. Counts of this type were the same in the male and female datasets, in contrast to the claw taste peg GRNs, which they propose account for the additional row of taste pegs in females. Two other independent Ir60d-GAL4 lines give different results: Koh et al. (2014) - FlyBase:FBrf0226011 detect no expression in any adult taste organ with their line, and Sanchez-Alcaniz et al. (2018) - FlyBase:FBrf0240321 report labellar taste bristle rather than taste peg neurons, although they agree with Tastekin et al. (2026) in also finding expression in the labral sense organ.
+synonym: "dorsal tpGRN" EXACT [FlyBase:FBrf0266311]
+synonym: "dtpGRN" EXACT [FlyBase:FBrf0266311]
+is_a: FBbt:00048028 ! labellar taste peg chemosensory neuron
+relationship: RO:0002292 http://flybase.org/reports/FBgn0003747 ! expresses Gr5a
+relationship: RO:0002292 http://flybase.org/reports/FBgn0259187 ! expresses Ir60d
+property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
+property_value: http://purl.org/dc/terms/date "2026-12-16T10:00:00Z" xsd:dateTime
+
+[Term]
+id: FBbt:00053757
+name: Ir52a neuron of leg tarsal taste bristle
+def: "Gustatory receptor neuron that innervates a tarsal taste bristle of the leg and terminates in the leg neuropils of the thoracic neuromeres without ascending to the brain (Tastekin et al., 2026). It expresses Ir52a and Ir52b and can detect pheromones, but does not express fruitless (Luo et al., 2024; Tastekin et al., 2026)." [FlyBase:FBrf0261101, FlyBase:FBrf0266311]
+comment: Tastekin et al. (2026) show the correspondence of LgLG2 to the fruitless-negative, Ir52a- and Ir52b-expressing neurons described by Luo et al. (2024), by matching EM morphologies to light images of cells expressing Ir52a-GAL4.
+synonym: "LgLG2" EXACT [FlyBase:FBrf0266311]
+is_a: FBbt:00047769 ! leg taste bristle segmental tarsal chemosensory neuron
+relationship: RO:0002215 GO:0043695 ! capable of detection of pheromone
+relationship: RO:0002292 http://flybase.org/reports/FBgn0034023 ! expresses Ir52a
+relationship: RO:0002292 http://flybase.org/reports/FBgn0050469 ! expresses Ir52b
+property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
+property_value: http://purl.org/dc/terms/date "2026-12-16T10:00:00Z" xsd:dateTime
+
+[Term]
+id: FBbt:00053758
+name: Gr64e neuron of the adult pharynx
+def: "Gustatory receptor neuron of the adult pharynx that expresses Gr64e (Chen and Dahanukar, 2017; Tastekin et al., 2026)." [FlyBase:FBrf0237413, FlyBase:FBrf0266311]
+comment: Tastekin et al. (2026) name these cells PhG1, which they match to the Gr64e-GAL4 projection pattern by visual comparison of confocal images. The eight cells they assign to PhG1 correspond to the four bilateral pairs of Gr64e-expressing pharyngeal neurons mapped by Chen and Dahanukar (2017): L7-1 and L7-2 of the labral sense organ, and V1 and V2 of the ventral cibarial sense organ. Tastekin et al. (2026) divide PhG1 into three subtypes, PhG1a, PhG1b and PhG1c, which are not distinguished by receptor expression and are not matched to individual sense organ neurons.
+synonym: "PhG1" EXACT [FlyBase:FBrf0266311]
+is_a: FBbt:00110886 ! gustatory receptor neuron of the adult pharynx
+relationship: RO:0002292 http://flybase.org/reports/FBgn0045476 ! expresses Gr64e
+property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
+property_value: http://purl.org/dc/terms/date "2026-12-16T10:00:00Z" xsd:dateTime
+
+[Term]
+id: FBbt:00053759
+name: Ir67c neuron of adult labral sensillum 7
+def: "Chemosensory neuron that has a dendrite in sensillum 7 of the adult labral sense organ and expresses Ir67c (Chen and Dahanukar, 2017). There is one (bilateral) pair of these neurons per organism (Chen and Dahanukar, 2017)." [FlyBase:FBrf0237413]
+comment: Tastekin et al. (2026) - FlyBase:FBrf0266311 name these cells PhG13, which they match to the Ir67c-GAL4 projection pattern by visual comparison of confocal images. Chen and Dahanukar (2017) map Ir67c to the L7-6 neuron of labral sensillum 7, and both studies find a single bilateral pair. Their outputs are potentially sexually dimorphic: they connect to AN05B035, a potentially male-specific ascending neuron. They group with the leg ascending types LgAG3 and LgAG8 in a putative aversive cluster that shares GNG016 as a top downstream partner and converges on Scapula, a cell type known to mediate aversion.
+synonym: "L7-6" EXACT [FlyBase:FBrf0237413]
+synonym: "PhG13" EXACT [FlyBase:FBrf0266311]
+intersection_of: FBbt:00100098 ! chemosensory neuron of adult labral sensillum 7
+intersection_of: RO:0002292 http://flybase.org/reports/FBgn0052058 ! expresses Ir67c
+property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
+property_value: http://purl.org/dc/terms/date "2026-12-16T10:00:00Z" xsd:dateTime
+
+[Term]
+id: FBbt:00053760
+name: Ir60d neuron of the adult pharynx
+def: "Gustatory receptor neuron of the adult pharynx that expresses Ir60d (Tastekin et al., 2026). It has its dendrite in the labral sensillum (Sanchez-Alcaniz et al., 2018; Tastekin et al., 2026)." [FlyBase:FBrf0240321, FlyBase:FBrf0266311]
+comment: Tastekin et al. (2026) name these cells PhG16, which they match to the Ir60d-GAL4 projection pattern by visual comparison of confocal images. These cells are weakly connected to feeding and ingestion motor neurons compared with other pharyngeal gustatory receptor neurons, which the authors suggest may indicate a role in other behaviors such as learning.
+synonym: "PhG16" EXACT [FlyBase:FBrf0266311]
+is_a: FBbt:00110886 ! gustatory receptor neuron of the adult pharynx
+relationship: RO:0002292 http://flybase.org/reports/FBgn0259187 ! expresses Ir60d
+relationship: RO:0013007 FBbt:00004146 ! has sensory dendrite in adult labral sense organ
+property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0002-1373-1705
+property_value: http://purl.org/dc/terms/date "2026-12-16T10:00:00Z" xsd:dateTime
+
+[Term]
 id: FBbt:00057000
 name: early-mid elongation-stage spermatid
 def: "An elongating spermatid, 200-500 micrometers in length and in which nuclear shaping has begun. The two parts of the mitochondrial derivative become unequal in size." [FlyBase:FBrf0064778]
@@ -132096,6 +132193,7 @@ property_value: IAO:0000233 "https://github.com/FlyBase/drosophila-anatomy-devel
 id: FBbt:00058156
 name: sugar-sensing neuron of labellar taste bristle
 def: "A sugar-sensing neuron that innervates a taste bristle of the labellum (Montell, 2009). There is one such neuron in each sensillum of the labellum and they all express Gr5a and Gr64f (Weiss et al., 2011)." [FlyBase:FBrf0208984, FlyBase:FBrf0212834, FlyBase:FBrf0240353]
+comment: Tastekin et al. (2026) - FlyBase:FBrf0266311 divide these cells into connectivity types including LB3b and LB3c, which differ in their downstream partners rather than in the bristles they innervate, so their correspondence to the bristle-based subtypes of this term is not known. They match LB3b to both Gr64f-GAL4 and Ir56b-GAL4 expression, and note that Ir56b neurons overlap with sugar receptor-expressing neurons.
 subset: cur
 synonym: "category IS neuron" BROAD [FlyBase:FBrf0225914]
 synonym: "Gr64f neuron" BROAD [FlyBase:FBrf0240353]
@@ -146144,8 +146242,10 @@ property_value: http://purl.org/dc/terms/date "2010-03-09T11:09:32Z" xsd:dateTim
 id: FBbt:00100042
 name: water-sensing neuron of labellar taste bristle
 def: "A water-sensing neuron that innervates a sensillum of the labellum (Montell, 2009). One of these neurons is found innervating every L-type sensillum and some S-type sensilla, but they are absent from I-type sensilla (Jaeger et al., 2018). They express the osmosensitive ion channel ppk28 (Freeman and Dahanukar, 2015)." [FlyBase:FBrf0208984, FlyBase:FBrf0229608, FlyBase:FBrf0248270]
+comment: Tastekin et al. (2026) - FlyBase:FBrf0266311 match these cells to the LB3a type of their labellar bristle gustatory receptor neuron classification, based on the ppk28-GAL4 projection pattern. They note that reconstruction of this subtype in the male CNS volume was affected by segmentation difficulties.
 subset: cur
 synonym: "labellar taste bristle type C gustatory receptor neuron" EXACT [FlyBase:FBrf0248270]
+synonym: "LB3a" EXACT [FlyBase:FBrf0266311]
 synonym: "type C GRN of labellum" EXACT [FlyBase:FBrf0248270]
 synonym: "W cell" BROAD [FlyBase:FBrf0208984]
 synonym: "water-sensing neuron of the labellum" EXACT []
@@ -146722,7 +146822,7 @@ property_value: http://purl.org/dc/terms/date "2010-03-11T04:35:16Z" xsd:dateTim
 [Term]
 id: FBbt:00100098
 name: chemosensory neuron of adult labral sensillum 7
-def: "Chemosensory neuron that innervates chemosensory labral sensillum 7 of the adult labral sense organ. There are eight of these cells." [FlyBase:FBrf0074012, FlyBase:FBrf0167539]
+def: "Chemosensory neuron that innervates chemosensory labral sensillum 7 of the adult labral sense organ. There are eight of these cells per sensillum." [FlyBase:FBrf0074012, FlyBase:FBrf0167539]
 synonym: "chemosensory neuron of adult labial sensillum 7" EXACT []
 property_value: http://purl.org/dc/terms/contributor https://www.researchgate.net/scientific-contributions/Simon-Reeve-2162827703
 property_value: http://purl.org/dc/terms/date "2010-03-11T04:39:43Z" xsd:dateTime
@@ -164552,7 +164652,7 @@ property_value: http://purl.org/dc/terms/date "2014-05-06T14:51:08Z" xsd:dateTim
 [Term]
 id: FBbt:00110883
 name: ventral cibarial sense organ neuron
-def: "Gustatory receptor neuron that innervates the ventral cibarial sense organ of the adult pharynx." [FlyBase:FBrf0074012, FlyBase:FBrf0167539, FlyBase:FBrf0208984]
+def: "Gustatory receptor neuron that innervates the ventral cibarial sense organ of the adult pharynx. There are 8 of these cells per organ, in 3 sensilla (Chen and Dahanukar, 2017)." [FlyBase:FBrf0074012, FlyBase:FBrf0167539, FlyBase:FBrf0208984, FlyBase:FBrf0237413]
 subset: cur
 synonym: "VCSO GRN" EXACT [FlyBase:FBrf0200422]
 property_value: http://purl.org/dc/terms/contributor https://orcid.org/0000-0001-5948-3092
@@ -169774,6 +169874,7 @@ subset: cur
 synonym: "adult CB0701 neuron" EXACT [FlyBase:FBrf0260565]
 synonym: "cibarial pump muscle 9 motor neuron" EXACT []
 synonym: "E49 motor neuron" EXACT [FlyBase:FBrf0206709]
+synonym: "MN9" EXACT [FlyBase:FBrf0266311]
 synonym: "proboscis motor neuron mn9" EXACT [FlyBase:FBrf0246028]
 is_a: FBbt:00005123 ! motor neuron
 relationship: RO:0002101 FBbt:00004021 ! fasciculates with adult pharyngeal nerve
@@ -169790,6 +169891,7 @@ def: "Motor neuron that innervates proboscis muscle 12 dorsal, which opens the p
 subset: cur
 synonym: "cibarial pump muscle 12 motor neuron" EXACT []
 synonym: "MN12" EXACT [FlyBase:FBrf0218050]
+synonym: "MN12D" EXACT [FlyBase:FBrf0266311]
 synonym: "proboscis motor neuron mn12D" EXACT [FlyBase:FBrf0246028]
 is_a: FBbt:00005123 ! motor neuron
 relationship: RO:0000053 PATO:0000618 ! has characteristic bilateral

@@ -48,17 +48,14 @@ def curation_path(connectome, *parts):
 # ---------------------------------------------------------------------------
 # Neurotransmitters
 # ---------------------------------------------------------------------------
-# Canonical neurotransmitter name -> GO "neurotransmitter secretion" CV.
-# Lookup is case-insensitive so both 'gaba' (flywire) and 'GABA' (optic_lobe)
-# resolve.
-NT_TO_GO = {
-    "acetylcholine": "GO:0014055",
-    "glutamate": "GO:0061535",
-    "gaba": "GO:0061534",
-    "serotonin": "GO:0060096",
-    "dopamine": "GO:0061527",
-    "octopamine": "GO:0061540",
-}
+# Canonical neurotransmitter name -> GO "neurotransmitter secretion" CV,
+# read from sources/shared/nt_GO_map.tsv so every builder uses one list.
+# Lookup is case-insensitive so both 'gaba' (flywire) and 'GABA'
+# (optic_lobe, male_cns) resolve.
+NT_GO_MAP = os.path.normpath(os.path.join(_LIB_DIR, "..", "sources", "shared", "nt_GO_map.tsv"))
+_nt = pd.read_csv(NT_GO_MAP, sep="\t").set_index("term")
+NT_TO_GO = _nt["FBbt_id"].to_dict()
+NT_TO_DISPLAY = _nt["display"].to_dict()
 
 
 def neurotransmitter_go(name):
@@ -74,6 +71,19 @@ def neurotransmitter_go(name):
     except (TypeError, ValueError):
         pass
     return NT_TO_GO.get(str(name).strip().lower(), "")
+
+
+def neurotransmitter_display(name):
+    """Return the house spelling of a neurotransmitter name (e.g. 'gaba' ->
+    'GABA'), or the name as given when it is not in the map."""
+    if name is None:
+        return ""
+    try:
+        if pd.isna(name):
+            return ""
+    except (TypeError, ValueError):
+        pass
+    return NT_TO_DISPLAY.get(str(name).strip().lower(), str(name))
 
 
 # ---------------------------------------------------------------------------
@@ -301,6 +311,10 @@ if __name__ == "__main__":
     assert name_lister(["b", "a", "c"], sort=True) == "a, b and c"
     assert neurotransmitter_go("GABA") == "GO:0061534"
     assert neurotransmitter_go("gaba") == "GO:0061534"
+    assert neurotransmitter_go("tyramine") == "GO:0061546"
+    assert neurotransmitter_display("gaba") == "GABA"
+    assert neurotransmitter_display("GABA") == "GABA"
+    assert neurotransmitter_display("unknown nt") == "unknown nt"
     assert neurotransmitter_go("") == ""
     assert neurotransmitter_go(None) == ""
     assert extract_uris("SC RO:0002100 some FBbt:00003625") == ["RO:0002100", "FBbt:00003625"]

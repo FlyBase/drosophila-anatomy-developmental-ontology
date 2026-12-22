@@ -7,8 +7,8 @@ Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 
 
 Ontology(<http://purl.obolibrary.org/obo/fbbt/patterns/definitions.owl>
-<http://purl.obolibrary.org/obo/fbbt/releases/2026-12-08/patterns/definitions.owl>
-Annotation(owl:versionInfo "2026-12-08")
+<http://purl.obolibrary.org/obo/fbbt/releases/2026-12-17/patterns/definitions.owl>
+Annotation(owl:versionInfo "2026-12-17")
 
 Declaration(Class(<http://flybase.org/reports/FBgn0004652>))
 Declaration(Class(<http://flybase.org/reports/FBgn0023523>))
@@ -6474,6 +6474,7 @@ Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00053747>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00053748>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00053749>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00053750>))
+Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00053757>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00058016>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00058017>))
 Declaration(Class(<http://purl.obolibrary.org/obo/FBbt_00058018>))
@@ -39267,6 +39268,11 @@ AnnotationAssertion(Annotation(<http://www.geneontology.org/formats/oboInOwl#has
 AnnotationAssertion(rdfs:label <http://purl.obolibrary.org/obo/FBbt_00053750> "NB6-2 Notch OFF hemilineage primary neuron")
 EquivalentClasses(<http://purl.obolibrary.org/obo/FBbt_00053750> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/FBbt_00047105> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002202> <http://purl.obolibrary.org/obo/FBbt_00001391>)))
 SubClassOf(<http://purl.obolibrary.org/obo/FBbt_00053750> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002100> <http://purl.obolibrary.org/obo/FBbt_00007114>))
+
+# Class: <http://purl.obolibrary.org/obo/FBbt_00053757> (<http://purl.obolibrary.org/obo/FBbt_00053757>)
+
+SubClassOf(<http://purl.obolibrary.org/obo/FBbt_00053757> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002215> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/GO_0009593> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/GO_0050909>))))
+SubClassOf(<http://purl.obolibrary.org/obo/FBbt_00053757> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/RO_0002215> ObjectIntersectionOf(<http://purl.obolibrary.org/obo/GO_0043695> ObjectSomeValuesFrom(<http://purl.obolibrary.org/obo/BFO_0000050> <http://purl.obolibrary.org/obo/GO_0007600>))))
 
 # Class: <http://purl.obolibrary.org/obo/FBbt_00058016> (<http://purl.obolibrary.org/obo/FBbt_00058016>)
 

@@ -110,6 +110,27 @@ def fetch_hemilineage(client, types, out_type_col,
     return client.fetch_custom(query)
 
 
+def fetch_peripheral_annotations(client, types, out_type_col):
+    """Fetch the sense organ and nerve annotations of peripheral neurons.
+
+    Sensory and motor neurons carry ``subclass`` (the sense organ or muscle
+    group), ``entryNerve`` (sensory) and ``exitNerve`` (motor). A type found in
+    more than one segment enters through more than one nerve, so every distinct
+    value is returned and the builder joins them.
+
+    Returns columns: <out_type_col>, superclass, subclass, entry_nerve, exit_nerve.
+    """
+    type_list = sorted({t for t in types if isinstance(t, str) and t})
+    query = (
+        "MATCH (n:Neuron) WHERE n.type IN %s AND "
+        "(EXISTS(n.entryNerve) OR EXISTS(n.exitNerve) OR EXISTS(n.subclass)) "
+        "RETURN DISTINCT n.type AS %s, n.superclass AS superclass, "
+        "n.subclass AS subclass, n.entryNerve AS entry_nerve, n.exitNerve AS exit_nerve"
+        % (type_list, out_type_col)
+    )
+    return client.fetch_custom(query)
+
+
 def data_path(*parts):
     """Absolute path inside EM_neurons/data/ (created if needed)."""
     here = os.path.dirname(os.path.abspath(__file__))
