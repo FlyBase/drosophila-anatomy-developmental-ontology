@@ -300,7 +300,7 @@ To set this up, create a [GitHub token](https://github.com/settings/tokens/new) 
 
 After merging a new release on GitHub, run `sh run.sh make public_release` on the command line.
 
-This will automatically create a draft release with the correct tag, title, release notes, and attached release assets. Check that the draft is OK, edit the release notes if desired, then publish the release.
+This will automatically create and publish a release with the correct tag, title, release notes, and attached release assets (since ODK 1.7 the release is no longer a draft). Check that it is OK and edit the release notes if desired.
 
 ### Manual Release
 
