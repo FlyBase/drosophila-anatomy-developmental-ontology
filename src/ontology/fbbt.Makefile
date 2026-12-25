@@ -203,6 +203,10 @@ $(MAPPINGDIR)/fbbt.sssom.tsv: $(foreach set, $(MAPPING_SETS), $(MAPPINGDIR)/$(se
 		--rule 'object==GO:*     -> assign("object_source", "http://purl.obolibrary.org/obo/go.owl")' \
 		--output $@
 
+# fbbt.sssom.tsv is generated and not in git; build it before the ODK
+# validate_mappings step (part of make test since ODK 1.7) checks it.
+validate-sssom-fbbt: $(MAPPINGDIR)/fbbt.sssom.tsv
+
 $(COMPONENTSDIR)/mappings_xrefs.owl: $(MAPPINGDIR)/fbbt.sssom.tsv $(SCRIPTSDIR)/sssom2xrefs.rules | all_robot_plugins
 	$(ROBOT) sssom:inject --create --sssom $(MAPPINGDIR)/fbbt.sssom.tsv \
 		              --ruleset $(SCRIPTSDIR)/sssom2xrefs.rules \
@@ -243,7 +247,7 @@ MAIN_FILES += fly_anatomy.obo fbbt-cedar.obo
 all_assets: fly_anatomy.obo fbbt-cedar.obo
 
 # Ensure the synonyms with EM source are published along with the other artefacts
-RELEASE_ASSETS_AFTER_RELEASE += ../../EM_synonyms.owl ../../EM_neuropil_synonyms.owl
+RELEASED_ASSETS += ../../EM_synonyms.owl ../../EM_neuropil_synonyms.owl
 
 ######################################################################################
 ### Update image_annotation.owl
