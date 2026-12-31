@@ -302,7 +302,7 @@ check-connectome-curation:
 
 # Regenerate components/EM_neurons.owl from the template cache + registry.
 .PHONY: refresh-EM-neurons
-refresh-EM-neurons: | $(COMPONENTSDIR)
+refresh-EM-neurons: | $(COMPONENTSDIR) $(TMPDIR)
 	python3 $(EM_DIR)/build_EM_neurons.py --out $(TMPDIR)/EM_neurons.tsv
 	$(ROBOT) template --template $(TMPDIR)/EM_neurons.tsv \
 		annotate --ontology-iri "$(URIBASE)/fbbt/components/EM_neurons.owl" \
@@ -341,7 +341,7 @@ refresh-EM-data:
 # Regenerate the EM_synonyms.owl release asset (dataset-tagged name_in_* synonyms
 # for every FBbt term with a 1:1 connectome-curation mapping).
 .PHONY: refresh-EM-synonyms
-refresh-EM-synonyms: check-connectome-curation
+refresh-EM-synonyms: check-connectome-curation | $(TMPDIR)
 	python3 $(EM_SYNONYMS_DIR)/EM_synonym_template.py $(TMPDIR)/EM_synonyms.tsv
 	$(ROBOT) template --template $(TMPDIR)/EM_synonyms.tsv \
 		annotate --ontology-iri "$(URIBASE)/fbbt/EM_synonyms.owl" --output ../../EM_synonyms.owl
